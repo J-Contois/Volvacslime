@@ -4,11 +4,11 @@
 |---|---|
 | Status | Draft (living document) |
 | Owner | game-designer (the user decides every design choice) |
-| Last updated | 2026-11-13 |
+| Last updated | 2026-12-07 |
 | Source of truth for | The current design of the whole game, with every decided choice applied |
 | Related | [Bible](../PROJECT_BIBLE.md) (pitch, pillars, scope), [decision log](decisions/README.md), [slime character](slime-character.md), [consistency review](reviews/gdd-consistency-review.md), [original GDD v0.3](../reference/GDD_source_v0.3.txt) |
 
-**Summary.** A slime abandoned in a manor turned lab experiments on matter with six verbs to escape, or to understand where it comes from. Mass is its single resource, temperature changes its state, and digesting objects reveals the story. This document is the user's GDD v0.3 with every decided choice applied (see the decision log); everything else is still a proposal or to prototype. The project is in the concept phase.
+**Summary.** A slime abandoned in a manor turned lab aspirates, tastes and digests matter to escape, or to understand where it comes from. Mass is its single resource, temperature changes its state, and digesting objects reveals the story. This document is the user's GDD v0.3 with every decided choice applied (see the decision log); everything else is still a proposal or to prototype, and the project is in the concept phase.
 
 How to read: every rule carries a tag, **confirmed** (validated by the user), **proposed** (to decide) or **to prototype** (a starting point to prove), and cites its source: a decision (DEC-NN), a review item (C, D, N, G) or a line of the original GDD (GDD l.N). Details live in the decision records and, later, the design briefs; this document summarizes and links them. It is updated in the same run as any decision or brief that changes the design.
 
@@ -16,8 +16,13 @@ How to read: every rule carries a tag, **confirmed** (validated by the user), **
 
 Pitch and pillars: see the [bible](../PROJECT_BIBLE.md#pitch-proposed). Tone: unsettling and poetic world, attaching but not cute creature ([DEC-05](decisions/DEC-05-tone.md)).
 
+### Pillar 5 (confirmed, user 2026-12-07)
+"An abandoned place that tells a story: decayed lab, traces of the incident, story told with very few words and no recorded voice."
+
+The user chose « Très peu de mots, sans voix »: « "Laboratoire délabré, traces de l'incident, histoire racontée avec très peu de mots et sans voix enregistrée" ; le pilier devient confirmé. »
+
 ### Premise (confirmed)
-After a catastrophe and the immediate abandonment by its creator, a slime is alone in a human-scale building. Doors, handles and furniture are huge for it. The slime is an unregistered prototype: it was not on the evacuation list, and its creator left without it.
+After a catastrophe and the immediate abandonment by its creator, a slime is alone in a human-scale building. Doors, handles and furniture are huge for it: the world is built at real scale and the slime is small in it (24 cm at the normal step, [DEC-12](decisions/DEC-12-world-scale-and-slime-size.md), decided). The slime is an unregistered prototype: it was not on the evacuation list, and its creator left without it.
 
 ### The catastrophe (proposed)
 The basement pumping and cooling system failed. The building locked itself (confinement protocol) and the staff evacuated in a hurry. The place is a lab installed in an old manor: converted domestic rooms mixed with technical installations (pumps, boiler room, server room).
@@ -39,25 +44,25 @@ Explore the building; every object the slime swallows is at once a tool, a clue 
 
 ## 2. Core gameplay
 
-### Verbs (to prototype)
+### Verbs (ranking decided, [DEC-13](decisions/DEC-13-verb-hierarchy.md); behaviour to prototype)
 
-| Verb | Behaviour | Design rules |
-|---|---|---|
-| Aspirate | Hold to pull objects from a cone in front of the slime; absorbed if smaller than the free belly mass | Size and weight limit what can be aspirated; a too-heavy object can be pulled or dragged; a fixed object resists |
-| Keep | Store an object in the belly; kept objects float, visible through the body | Belly capacity depends on mass |
-| Taste | Reveal an object's properties without destroying it | Output format open: the sheets show a binary like or reject (N2, G4) |
-| Digest | Destroy a kept object for mass plus at most one bonus ([DEC-04](decisions/DEC-04-digestion-output.md)) | Takes time, cannot be cancelled, some objects are toxic |
-| Spit | Release a kept object in a jet with adjustable force; it keeps its properties | Damage by mass, speed and material (glass, metal, ice) |
-| Throw | Launch an object with a visible trajectory, slower but more precise than spitting | Reach switches, break windows, draw attention |
+| Verb | Rank | Behaviour | Design rules |
+|---|---|---|---|
+| Aspirate | Core | Hold to pull objects from a cone in front of the slime; absorbed if smaller than the free belly mass | Gives nothing by itself ([DEC-04](decisions/DEC-04-digestion-output.md)); size and weight limit what can be aspirated; a too-heavy object can be pulled or dragged; a fixed object resists |
+| Taste | Core | Reveal an object's properties without destroying it | The body likes or rejects and shows a property sign, with no text or interface ([DEC-14](decisions/DEC-14-taste-output.md)) |
+| Digest | Core | Destroy a kept object for mass plus at most one bonus ([DEC-04](decisions/DEC-04-digestion-output.md)) | Takes time, cannot be cancelled; a toxic object removes mass and tasting rejects it beforehand |
+| Keep | Secondary | Store an object in the belly; kept objects float, visible through the body | Gives nothing by itself; belly capacity depends on mass |
+| Spit | Secondary | Release a kept object in a jet with adjustable force; it keeps its properties | Damage by mass, speed and material (glass, metal, ice); spitting mass is the same verb |
+| Throw | Secondary | Launch an object with a visible trajectory, slower but more precise than spitting | Reach switches, break windows, draw attention |
 
-Aspirate, spit and throw must be precise, fast and satisfying before any other system (GDD l.252). Which verbs are "core" is open (C3). Spitting mass at will as an anti-softlock is proposed by the sheets and may merge with "split" (N5).
+**Prototype order** (decided, [DEC-13](decisions/DEC-13-verb-hierarchy.md)): aspirate, spit and throw are tuned first because everything depends on them, then taste and digest; the verb ranking describes the game, not the production. Spitting lets the slime shrink back after growing ([DEC-16](decisions/DEC-16-drinking-water.md)); merging "split" with spitting mass is the last item of the cut order ([DEC-06](decisions/DEC-06-duration-and-cuts.md), decided).
 
 ### Core systems (to prototype)
 
 | System | Principle |
 |---|---|
-| Mass and cohesion | Mass is the single resource: life, size, belly capacity and strength. Cohesion is effort energy, spent by acting and recovered at rest (keeping it as a second resource is open, C7) |
-| Keep, taste, digest | Keep stores, taste reveals, digest destroys for mass plus at most one bonus ([DEC-04](decisions/DEC-04-digestion-output.md)) |
+| Mass and cohesion | Mass is the single resource: life, size, belly capacity and strength. Cohesion is effort energy, spent by acting and recovered at rest; it stays in the design and the mass prototype decides whether it must be merged (user, 2026-12-07; C7, T4) |
+| Keep, taste, digest | Keep stores, taste reveals, digest destroys for mass (a toxic object removes it) plus at most one bonus; only digesting pays for an object ([DEC-04](decisions/DEC-04-digestion-output.md)) |
 | Objects and substances | Solids are aspirated, thrown and placed; liquids and powders are stored in reserve, spat and mixed |
 | States of matter | Four states by temperature: frozen, gelatinous (normal), hot liquid, burning; automatic return to gelatinous ([DEC-01](decisions/DEC-01-temperature-states.md)) |
 | Reactions between properties | Each object carries properties; rules stored in data make them react, for example cold + humid gives gel |
@@ -74,10 +79,10 @@ The player reads an object's material by eye (shiny metal, translucent ice, wood
 
 ## 3. Camera and controls
 
-Low and close camera that adapts to the slime's mass (confirmed): the player must see the body shrink, grow, freeze or spread. Rules, all to prototype:
-- **Distance by mass:** the bigger the slime, the further the camera and the wider the field of view (size model: [DEC-02](decisions/DEC-02-size-model.md); whether the camera follows the step or the swell is TODO(question), T14).
+Low and close camera that adapts to the slime's mass (confirmed): the player must see the body shrink, grow, freeze or spread. Intent (decided, [DEC-12](decisions/DEC-12-world-scale-and-slime-size.md)): the camera stays inside the world, low, looking up, so the slime reads as "tiny in a giant place" (as in Grounded, Pikmin 4 or Stray); it is not a dollhouse or tilt-shift view from above. Rules, to prototype unless marked decided:
+- **Distance by mass:** the bigger the slime, the further the camera and the wider the field of view, but never so far or so wide that the low "tiny in a giant place" reading is lost; values are open (size model: [DEC-02](decisions/DEC-02-size-model.md); whether the camera follows the step or the swell is TODO(question), T14).
 - **Collision:** the camera moves in under furniture, in a duct or a keyhole, then goes very close (almost first person) in tiny passages.
-- **Aim mode:** a held input moves the camera over the shoulder with a reticle, for precise aspiration or throws, and shows the trajectory. The reticle appears only in aim mode (proposed, [DEC-08](decisions/DEC-08-interface-elements.md)).
+- **Aim mode:** a held input moves the camera over the shoulder, for precise aspiration or throws. The reticle and the trajectory appear only in aim mode (decided, [DEC-08](decisions/DEC-08-interface-elements.md)).
 - **Comfort:** slight camera lag, adjustable impact shake, option to reduce it.
 
 Controls: input actions exist for aspirate, interact, jump, move and look ([repository](../knowledge/repository-overview.md)). The full scheme (keyboard and mouse, gamepad on PC) is open (G6).
@@ -88,8 +93,8 @@ Three nested loops, each fun on its own (to prototype).
 
 **30 seconds, try something**
 1. Spot an interesting object (readable: shiny metal, ice cube, puddle, glue).
-2. Aspirate it. Whether aspirating already gives its property, or only digesting does, is open (N6; proposal in [DEC-04](decisions/DEC-04-digestion-output.md): only digesting).
-3. Use it: spit, throw, drop, or combine it with another property in the belly.
+2. Aspirate it. Aspirating and keeping give nothing; only digesting pays ([DEC-04](decisions/DEC-04-digestion-output.md), decided).
+3. Use it: taste, digest, spit, throw or drop it; there is no combining in the belly in the vertical slice ([DEC-17](decisions/DEC-17-belly-crafting.md)).
 4. Watch the world react (breaks, conducts, freezes, sticks, burns) and draw a conclusion.
 
 **One room, 5 to 15 minutes**
@@ -117,16 +122,21 @@ Look, sizes, animations and rig: see the [character spec](slime-character.md).
 | Inventory | Belly capacity depends on mass | Big: stores more but no longer fits small passages |
 | Size and strength | More mass, more force to move objects | Heavier: slower and louder |
 
-At minimum mass only a small drop remains, which rebuilds at a rest point: a soft game over without loss of progress. Whether drinking water is a mass source, and the unlimited water of the flooded basement, are open (D8).
+At minimum mass only a small drop remains, which rebuilds at a rest point: a soft game over without loss of progress.
+
+**Water (decided, [DEC-16](decisions/DEC-16-drinking-water.md)).** Drinking gives mass and unlimited water is allowed: growing blocks narrow passages, and spitting lets the slime come back. Washing in water also adds mass ([DEC-03](decisions/DEC-03-dirt-and-robots.md)). Whether this cancels hunger is open (C9).
 
 ### Size model (decided, [DEC-02](decisions/DEC-02-size-model.md); step values to prototype)
 Mass is continuous; the body size follows it in two layers:
 - **Swell:** mass drives a slight visible swell of the body inside the current step, so hunger and small damage stay readable.
 - **Steps:** the size that decides what fits (openings, belly volume class, objects pushed) changes only when mass crosses a threshold, with hysteresis so the slime does not flip between steps near a threshold.
 - **No room, no growth:** a step increase is refused when there is no space; the slime stays in its current step and the player gets "too tight" feedback.
-- **Slice:** three steps (small, normal, large). The five sheet steps (x0.5 to x2.5, [character spec](slime-character.md)) stay values to tune later.
+- **Slice:** three steps (small, normal, large). The two larger sheet steps (x2 and x2.5, [character spec](slime-character.md)) stay values to tune later.
+- **One body:** the steps are one model scaled uniformly; different proportions may come later by bones (T22).
 
-Step values, thresholds, hysteresis and swell amplitude are to prototype after the cage measurement (T27) and the x10 world scale question (N7).
+**Size and world scale (decided, [DEC-12](decisions/DEC-12-world-scale-and-slime-size.md)).** The world is built at real scale (x1), not x10. The slime is 24 x 24 x 16 cm at the normal step (dome height = 0.66 x width, pivot on the ground, front +X); the three slice steps are small 12 x 12 x 8, normal 24 x 24 x 16 and large 36 x 36 x 24 cm (sheet factors x0.5, x1, x1.5). The user confirmed 24 cm after a disposable visual test of three proxy sizes (8, 24 and 80 cm) in the lab. What fits an opening needs its own fit width and height per step, because an Unreal capsule cannot be wider than tall: TODO(question), unreal-engineer.
+
+Mass thresholds, hysteresis and swell amplitude are to prototype on these step values, with the cage measurement (T27).
 
 ### States (decided, [DEC-01](decisions/DEC-01-temperature-states.md); behaviour to prototype)
 
@@ -140,10 +150,14 @@ Step values, thresholds, hysteresis and swell amplitude are to prototype after t
 The transition is progressive over a few seconds and the player can trigger it on purpose: freeze to break a window, then heat up to pass under a door. The slime returns to gelatinous by itself so it never stays stuck. Thresholds and times: parameters in [DEC-01](decisions/DEC-01-temperature-states.md).
 
 ### Body signals (decided, [DEC-09](decisions/DEC-09-body-signals.md))
-No gauge on screen: the body is the dashboard. Core colour = temperature, core intensity = dirt, size = mass, core rhythm and jelly softness = cohesion.
+No gauge on screen: the body is the dashboard. Core colour = temperature, continuous core intensity = dirt, size = mass, core rhythm and jelly softness = cohesion. A brief core flash signals an event (like, digested) and must not be confused with the intensity.
 
-### Dirt (partly decided, [DEC-03](decisions/DEC-03-dirt-and-robots.md))
-A coating on the body (clean, dust, soot, mud) that dims the core. Dirt does not reduce suction. Mud's heat insulation and stealth uses are to confirm.
+### Reactions, taste signs and voice
+- **Taste** (decided, [DEC-14](decisions/DEC-14-taste-output.md); signs to prototype): the body likes or rejects and shows a sign of the property, for example the jelly sticks or crackles.
+- **Voice** (decided, [DEC-15](decisions/DEC-15-slime-voice.md)): jelly noises and small vocalisations accompany the reactions, without words.
+
+### Dirt (decided, [DEC-03](decisions/DEC-03-dirt-and-robots.md); values to prototype)
+Dust, soot and mud are substances that coat the body. Mud insulates against heat and soot dims the core. The slime washes in water, which adds mass, or by becoming liquid. Dirt does not reduce suction. There is no threat for now: the dimmed core is a visual signal of dirt, and stealth is set aside until the pre-production playtest. What dirties and the effect of dust are open.
 
 ## 6. Mechanics and systems
 
@@ -153,14 +167,16 @@ All systems plug into mass and temperature, so the player reads the slime's stat
 |---|---|---|
 | Life | Falls, crushing, acid, fire and brittle frost remove mass | Body size; no health bar |
 | Hunger | Mass drops slowly; organic matter and some liquids restore it; toxic matter reduces it | Body size ([DEC-09](decisions/DEC-09-body-signals.md) drops the GDD's "duller and flatter") |
-| Cohesion | Jumping, long aspiration and strong throws spend it; at zero the slime spreads, slows and jumps little; it comes back at rest | Core rhythm and softness; no reticle gauge (proposed, [DEC-08](decisions/DEC-08-interface-elements.md)) |
+| Cohesion | Jumping, long aspiration and strong throws spend it; at zero the slime spreads, slows and jumps little; it comes back at rest | Core rhythm and softness; no gauge ([DEC-08](decisions/DEC-08-interface-elements.md)) |
 | Temperature | Each zone has an ambient temperature and each object its own; the slime exchanges heat by contact and changes state at thresholds | Core colour, body shape, frost or vapour |
-| Inventory | The belly is a volume limited by mass; objects float in it, visible through the body | Objects in the body; scroll to choose, no wheel by default (proposed, [DEC-08](decisions/DEC-08-interface-elements.md)) |
+| Inventory | The belly is a volume limited by mass; objects float in it, visible through the body | The player scrolls through them; the chosen one is highlighted inside the body ([DEC-08](decisions/DEC-08-interface-elements.md)) |
+
+**Interface (decided, [DEC-08](decisions/DEC-08-interface-elements.md)).** Nothing is displayed permanently. The reticle and trajectory appear only in aim mode, the fragment archive is in the pause menu, and an accessibility display is optional. A selection wheel or a cohesion fallback after playtest, and the recipe notebook, are open.
 
 Per-system design briefs will be written in `docs/design/briefs/` (ticket T10) and linked here.
 
-### Properties and crafting (proposed)
-Each object carries one or more properties: hot, cold, humid, conductive, sticky (user list), plus flammable, magnetic, acid, heavy, fragile (GDD). Crafting combines two objects or properties in the belly. The rule matters, not the catalogue: recipes are discovered by experiment and recorded in a notebook (pause menu, proposed in [DEC-08](decisions/DEC-08-interface-elements.md)).
+### Properties and crafting (proposed unless a decision is cited)
+Each object carries one or more properties: hot, cold, humid, conductive, sticky (user list), plus flammable, magnetic, acid, heavy, fragile (GDD). In the vertical slice there is no combination in the belly: reactions happen in the world, for example water + cable (decided, [DEC-17](decisions/DEC-17-belly-crafting.md)). Belly crafting, reconsidered after a playtest, would combine two objects or properties. The rule matters, not the catalogue: recipes are discovered by experiment and recorded in a notebook (the notebook is open in [DEC-08](decisions/DEC-08-interface-elements.md)).
 
 | Combination | Result | Use |
 |---|---|---|
@@ -169,13 +185,13 @@ Each object carries one or more properties: hot, cold, humid, conductive, sticky
 | Ice + metal | Cold, hard projectile | Break a window or a lock |
 | Alcohol + spark | Flammable substance (danger) | Burn an obstacle, at the risk of losing mass |
 
-Whether digesting gives a temporary property is part of [DEC-04](decisions/DEC-04-digestion-output.md) (parked for the vertical slice).
+A property can be the digestion bonus, after the vertical slice only, and it is temporary ([DEC-04](decisions/DEC-04-digestion-output.md), decided); its duration is open.
 
 ### Mutations (proposed, cut candidate)
-Permanent abilities gained by digesting a rare object (a magnet gives magnetism, a spring a super jump, a suction cup ceiling grip). Each mutation takes belly space, so the player chooses which to keep. Second in the proposed cut order ([DEC-06](decisions/DEC-06-duration-and-cuts.md)).
+Permanent abilities gained by digesting a rare object (a magnet gives magnetism, a spring a super jump, a suction cup ceiling grip). Each mutation takes belly space, so the player chooses which to keep. Second in the cut order ([DEC-06](decisions/DEC-06-duration-and-cuts.md), decided).
 
 ### Build (proposed, cut candidate)
-Building by assembly: stick and freeze objects into stairs, bridges, crate towers or dams, with no build menu. First in the proposed cut order: sticking and freezing would stay as reactions only ([DEC-06](decisions/DEC-06-duration-and-cuts.md), Q17).
+Building by assembly: stick and freeze objects into stairs, bridges, crate towers or dams, with no build menu. First in the cut order ([DEC-06](decisions/DEC-06-duration-and-cuts.md), decided). Proposed: if cut, sticking and freezing stay as reactions only. What "build" covers is open (Q17).
 
 ### Save (proposed)
 Automatic save at each room change, manual save at rest points. Saved: the player's state (mass, inventory, mutations, recipes, memories) and the key world objects; debris positions are not kept.
@@ -194,14 +210,14 @@ The building is an abandoned manor lab where each zone is a biome with its own t
 | Server room | Hot | Metal, cables, components | Discharges, overheating | Electricity, technical mutations |
 | Creator's lab | Variable | Samples, files, memories | Security systems | Heart of the lore, access to the endings |
 
-The proposed cut keeps 3 or 4 biomes, one state of matter each ([DEC-06](decisions/DEC-06-duration-and-cuts.md)).
+Reducing the biomes to 3 or 4 is fifth in the cut order ([DEC-06](decisions/DEC-06-duration-and-cuts.md), decided); one state of matter per remaining biome is proposed.
 
 **First level: the cage** ([DEC-10](decisions/DEC-10-cage-and-phases.md), decided). The cage is the first version of the vertical slice; rooms of the real building come after it. Its place in the building is open (N8).
 
 **Level design principles (proposed)**
 - **One biome, one idea:** each zone teaches one rule of matter before combining it with others.
 - **Loops and shortcuts:** the hall is the hub the player often returns to; a shortcut opened by a hard room rewards the effort.
-- **Human scale:** furniture, doors and handles are huge for the slime, which builds the mood and the secret paths (under doors, in ducts). The world is built at x10 in engine; its technical effects are open (D4, N7).
+- **Human scale:** furniture, doors and handles are huge for the slime, which builds the mood and the secret paths (under doors, in ducts). The world is built at real scale (x1) and the slime is small in it, seen by a low camera ([DEC-12](decisions/DEC-12-world-scale-and-slime-size.md), decided); the x10 world of the sheets is dropped (D4, N7).
 - **Rest zones:** one rest point per biome, visually marked, with a little food nearby.
 
 Level documents will live in `docs/levels/` and be linked here.
@@ -238,19 +254,20 @@ The lore goes through the core mechanic: digesting an object brings back a memor
 
 **Premise of the lore (proposed).** The slime is a prototype of "memory matter", a substance that keeps what it absorbs. Its creator abandoned it after the catastrophe, either believing it lost or wanting it gone. If the slime remembers what it digests, digesting becomes an investigation.
 
-**Memory fragments (proposed; 1 to 3 in the vertical slice, [DEC-04](decisions/DEC-04-digestion-output.md))**
+**Memory fragments (decided, [DEC-04](decisions/DEC-04-digestion-output.md)).** The vertical slice has 1 to 3 fragments. A fragment is a short written sentence or a diagram from the creator, never a long text, with no recorded voice. The other kinds below come from the original GDD and are still proposed.
 
-| Object type | Fragment revealed |
-|---|---|
-| Photo, frame | A short, silent scene from the past, seen from the room |
-| Badge, access card | A name, a role, access to a zone |
-| Notebook, file | One sentence or diagram from the creator, never a long text |
-| Recording, audio device | A few seconds of voice |
-| Sample, lab subject | Information on the project and on other subjects |
+| Object type | Fragment revealed | Tag |
+|---|---|---|
+| Notebook, file | One sentence or diagram from the creator, never a long text | Decided |
+| Photo, frame | A short, silent scene from the past, seen from the room | Proposed |
+| Badge, access card | A name, a role, access to a zone | Proposed |
+| Sample, lab subject | Information on the project and on other subjects | Proposed |
 
-Fragments are sorted by theme in an archive (the creator, the project, the catastrophe, the other subjects, the slime itself); the player rebuilds the story in any order. The archive is an off-game pause-menu screen (proposed, [DEC-08](decisions/DEC-08-interface-elements.md)). Fragment format: open in [DEC-04](decisions/DEC-04-digestion-output.md).
+Fragments are sorted by theme in an archive (the creator, the project, the catastrophe, the other subjects, the slime itself); the player rebuilds the story in any order. The archive is in the pause menu ([DEC-08](decisions/DEC-08-interface-elements.md), decided).
 
-**Endings (proposed; the cut keeps 1 or 2, [DEC-06](decisions/DEC-06-duration-and-cuts.md))**
+**Creator presence (decided, [DEC-18](decisions/DEC-18-creator-presence.md)).** The creator appears only through traces: notes, diagrams, objects and photos. No human character is modeled or animated, which also limits what the proposed photo scene can show (TODO(question)).
+
+**Endings (proposed; reducing them to 1 or 2 is fourth in the cut order, [DEC-06](decisions/DEC-06-duration-and-cuts.md), decided)**
 
 | Ending | Indicative condition | Idea |
 |---|---|---|
@@ -259,7 +276,7 @@ Fragments are sorted by theme in an archive (the creator, the project, the catas
 | Find the creator | Enough fragments and the creator's trail | Confrontation, forgiveness or rejection |
 | Take their place | All mutations and the full archive | The slime becomes what it was made to replace |
 
-Exact conditions are set with the story (G11). Whether the slime speaks or makes sounds, and whether the creator appears on screen, are open (Q18).
+Exact conditions are set with the story (G11). How "Find the creator" plays out without a character on screen is TODO(question) ([DEC-18](decisions/DEC-18-creator-presence.md)). The slime makes sounds without words ([DEC-15](decisions/DEC-15-slime-voice.md), decided).
 
 ## 10. Technical direction
 
@@ -282,15 +299,17 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 
 ## 11. Scope and cut list
 
-- **Duration:** proposed ceiling of 3 to 4 hours ([DEC-06](decisions/DEC-06-duration-and-cuts.md), to confirm).
-- **Cut order** (first cut first): build system, mutations, combat and robots, endings down to 1 or 2, biomes down to 3 or 4; split merged with spit mass. Kept: verbs, mass, states, data-driven reactions, digestion into fragments.
-- **Optional content:** the game must be complete without it. Combat stays minimal and property-based (freeze, stick, electrocute), never an enemy health bar. Enemies would be few and readable (security robots, pests, escaped samples); robots are proposed out of the vertical slice ([DEC-03](decisions/DEC-03-dirt-and-robots.md)).
+- **Duration** (decided, [DEC-06](decisions/DEC-06-duration-and-cuts.md)): ceiling of 3 to 4 hours, reviewed after the vertical slice and when the school dates are known (Q6).
+- **Cut order** (decided, [DEC-06](decisions/DEC-06-duration-and-cuts.md), first cut first): build by assembly, permanent mutations, combat and robots, endings down to 1 or 2, biomes down to 3 or 4, split merged with spit mass. Kept: verbs, mass, states, reactions, fragments.
+- **Robots:** out of the vertical slice ([DEC-03](decisions/DEC-03-dirt-and-robots.md), decided).
+- **Optional content:** the game must be complete without it. Combat stays minimal and property-based (freeze, stick, electrocute), never an enemy health bar. Enemies would be few and readable (security robots, pests, escaped samples).
 - **Phases:** the project is in the concept phase; the first GDD phase maps to pre-production. Both gates are in the [roadmap](../planning/roadmap.md).
 
 ## 12. Open design questions
 
-- Decisions waiting for the user: [DEC-03](decisions/DEC-03-dirt-and-robots.md) dirt and robots, [DEC-06](decisions/DEC-06-duration-and-cuts.md) duration and cuts, [DEC-08](decisions/DEC-08-interface-elements.md) interface, plus the details of [DEC-04](decisions/DEC-04-digestion-output.md) and the "Look" reaction rule of [DEC-07](decisions/DEC-07-no-explicit-help.md).
-- Review items still open: see the [consistency review](reviews/gdd-consistency-review.md) (notably C3 verbs, C7 cohesion, C9 hunger, D8 water as mass, N6 property from aspirating, G4 taste, G12 threats and failure states).
+- No decision record waits for the user.
+- Parameters left open inside decided records: the duration ceiling review and the split merge ([DEC-06](decisions/DEC-06-duration-and-cuts.md)), the "Find the creator" ending and the photo scene ([DEC-18](decisions/DEC-18-creator-presence.md)), dirt and stealth ([DEC-03](decisions/DEC-03-dirt-and-robots.md)), other fragment kinds and toxic values ([DEC-04](decisions/DEC-04-digestion-output.md)), drinking rules ([DEC-16](decisions/DEC-16-drinking-water.md)), belly crafting after the slice ([DEC-17](decisions/DEC-17-belly-crafting.md)), the "Look" reaction ([DEC-07](decisions/DEC-07-no-explicit-help.md)), recipe notebook and playtest fallbacks ([DEC-08](decisions/DEC-08-interface-elements.md)), core flash ([DEC-09](decisions/DEC-09-body-signals.md)), spit mass ([DEC-13](decisions/DEC-13-verb-hierarchy.md)), taste signs ([DEC-14](decisions/DEC-14-taste-output.md)), sounds ([DEC-15](decisions/DEC-15-slime-voice.md)).
+- Review items still open: see the [consistency review](reviews/gdd-consistency-review.md) (notably C7 cohesion merge, to prototype, C9 hunger, G4 taste input and risk, G12 threats and failure states).
 - Project questions (Q5 to Q19): see the [bible](../PROJECT_BIBLE.md#open-questions).
 
 ## Glossary
@@ -298,9 +317,10 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 | Term | Meaning |
 |---|---|
 | Biome | A zone of the building with its own temperature, resources, rules and dangers |
-| Coating | The dirt on the slime's body: clean, dust, soot or mud |
+| Coating | Dust, soot or mud on the slime's body, or none (clean) |
 | Cohesion | Effort energy, read from the core rhythm and the jelly softness |
-| Core | The emissive heart of the slime; colour = temperature, intensity = dirt |
+| Core | The emissive heart of the slime; colour = temperature, intensity = dirt, brief flash = event |
+| Core verbs | Aspirate, taste and digest |
 | Fragment | A memory revealed by digesting a story object |
 | Mass | The single resource: life, hunger, belly capacity, size and strength |
 | Property | A tag on an object (hot, cold, humid, conductive, sticky, ...) that reacts by data rules |
@@ -312,15 +332,25 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 | Change | Cause |
 |---|---|
 | Pitch replaced by the user's pitch (aspirate, taste, digest; escape or understand origins) | Bible, proposed (C2) |
-| Six verbs (aspirate, keep, taste, digest, spit, throw) instead of three | Bible glossary, core verbs open (C3) |
+| Six verbs instead of three: aspirate, taste and digest as core; keep, spit and throw as secondary; spitting mass is the spit verb | [DEC-13](decisions/DEC-13-verb-hierarchy.md) |
 | Pillar 1 reads "the body is the dashboard"; pillar 4 "free to experiment" added | Bible (C4), [DEC-07](decisions/DEC-07-no-explicit-help.md) |
 | Four states (frozen, gelatinous, hot liquid, burning) instead of liquid, frozen, vapor; vapor and vent flight removed; only hot liquid passes grids | [DEC-01](decisions/DEC-01-temperature-states.md) |
-| Body signals defined; hunger no longer makes the body dull | [DEC-09](decisions/DEC-09-body-signals.md) |
-| Dirt added as a coating, without suction penalty | [DEC-03](decisions/DEC-03-dirt-and-robots.md) (partly decided) |
-| Size follows mass in two layers: continuous swell inside a step, three size steps in the slice that decide what fits, hysteresis, growth refused without room (the GDD assumed continuous scaling; the sheets showed five steps) | [DEC-02](decisions/DEC-02-size-model.md) |
-| Digestion gives mass plus at most one bonus | [DEC-04](decisions/DEC-04-digestion-output.md) (agreed in principle) |
+| Body signals defined, with a brief core flash for events; hunger no longer makes the body dull | [DEC-09](decisions/DEC-09-body-signals.md) |
+| Dirt added as coating substances (mud insulates, soot dims the core), without suction penalty; robots out of the vertical slice; stealth set aside until the pre-production playtest | [DEC-03](decisions/DEC-03-dirt-and-robots.md) |
+| Size follows mass in two layers: continuous swell inside a step, three size steps in the slice made of one scaled body, hysteresis, growth refused without room (the GDD assumed continuous scaling; the sheets showed five steps) | [DEC-02](decisions/DEC-02-size-model.md) |
+| World built at real scale (x1) instead of the sheets' x10; slime 24 x 24 x 16 cm at the normal step (steps 12, 24, 36 cm) instead of 80 x 80 x 53 cm; low camera inside the world, "tiny in a giant place" | [DEC-12](decisions/DEC-12-world-scale-and-slime-size.md) (decided, confirmed after the visual size test) |
+| Digestion gives mass (a toxic object removes it) plus at most one bonus; aspirating and keeping give nothing; properties are temporary and come after the slice | [DEC-04](decisions/DEC-04-digestion-output.md) |
+| Memory fragments are a short sentence or a diagram; the recorded voice fragment is removed | [DEC-04](decisions/DEC-04-digestion-output.md) |
+| Drinking gives mass, with unlimited water balanced by size and spitting | [DEC-16](decisions/DEC-16-drinking-water.md) |
+| No combination in the belly in the vertical slice; reactions happen in the world | [DEC-17](decisions/DEC-17-belly-crafting.md) |
+| Tasting shows like or reject plus a property sign in the body, with no text | [DEC-14](decisions/DEC-14-taste-output.md) |
+| Nothing permanent on screen and no gauge: the belly wheel and reticle gauge are replaced by scrolling and body reading | [DEC-08](decisions/DEC-08-interface-elements.md) |
+| The slime makes sounds without words | [DEC-15](decisions/DEC-15-slime-voice.md) |
 | Tone set: unsettling and poetic, not cute | [DEC-05](decisions/DEC-05-tone.md) |
 | No explicit help; clues in the world only | [DEC-07](decisions/DEC-07-no-explicit-help.md) |
 | The cage is the first level and first version of the vertical slice | [DEC-10](decisions/DEC-10-cage-and-phases.md) |
 | World Partition instead of one persistent level with per-room sublevels | [DEC-11](decisions/DEC-11-world-partition.md) |
 | GDD open questions on tone, platform and duration answered or moved to decisions | Bible, [DEC-05](decisions/DEC-05-tone.md), [DEC-06](decisions/DEC-06-duration-and-cuts.md) |
+| Duration capped at 3 to 4 hours (the GDD left 3 to 4 or 10 and more open), with a fixed cut order | [DEC-06](decisions/DEC-06-duration-and-cuts.md) |
+| The creator appears only through traces, with no human character (open question in the GDD) | [DEC-18](decisions/DEC-18-creator-presence.md) |
+| Pillar 5 added: an abandoned place that tells a story with very few words and no recorded voice | User, 2026-12-07 (section 1) |

@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft (proposed milestones, dates unknown) |
 | Owner | producer |
-| Last updated | 2026-11-13 |
+| Last updated | 2026-12-07 |
 | Source of truth for | Milestones, the concept exit gate and the pre-production exit gate |
 | Related | [Bible](../PROJECT_BIBLE.md), [backlog](backlog.md), [risks](risks.md), [DEC-10](../design/decisions/DEC-10-cage-and-phases.md) |
 
@@ -23,7 +23,7 @@
 ## Concept exit gate (current)
 
 - Studio rule: the user approves the pillars and the pitch.
-- Proposed for this project: the open design decisions (DEC-03, DEC-06, DEC-08, DEC-04 details; DEC-02 is decided) are settled; the living GDD is validated by the user; the sheets v1 are reviewed against the decisions (T6).
+- Proposed for this project: the open design decisions are settled (no decision record waits for the user; some parameters stay open inside decided records, see the [decision log](../design/decisions/README.md)); the living GDD is validated by the user; the sheets v1 are reviewed against the decisions (T6).
 - Checked by the producer (T28); the user decides the move to pre-production.
 
 ## Pre-production exit gate

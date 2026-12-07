@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft |
 | Owner | producer |
-| Last updated | 2026-11-13 |
+| Last updated | 2026-12-07 |
 | Source of truth for | Phase, pitch, pillars, audience, platform, team, budgets, conventions and open project questions |
 | Related | [Documentation index](README.md), [decision log](design/decisions/README.md), [GDD](design/gdd.md), [roadmap](planning/roadmap.md) |
 
@@ -18,11 +18,11 @@ Content tags: **confirmed** (validated by the user), **proposed** (to decide), *
 
 | Done (confirmed) | Remaining in concept |
 |---|---|
-| GDD foundations: premise, verbs, pillars 1 to 4 | Approve the pitch, pillar 5 and the audience (all proposed) |
-| Temperature model, tone, no explicit help, body signals, World Partition, size model ([decision log](design/decisions/README.md)) | Settle the open decisions: dirt and robots, duration and cuts, interface, digestion details |
-| Slime art direction "Specimen", materials validated in a Blender test | Validate the living [GDD](design/gdd.md) and close the open review items (T20) |
-| Slime sheets v1, a base to modify ([character spec](design/slime-character.md)) | Review the sheets against the decisions (T6) |
-| Idea tests in Unreal (aspiration, Chaos stone, first cage) | Concept gate review (T28), then the user decides to move to pre-production |
+| GDD foundations: premise, verbs, pillars 1 to 5 | Approve the pitch and the audience (both proposed) |
+| Every design decision, including duration and cut order ([decision log](design/decisions/README.md)) | Validate the living [GDD](design/gdd.md) and close the open review items (T20) |
+| Slime art direction "Specimen", materials validated in a Blender test | Review the sheets against the decisions (T6) |
+| Slime sheets v1, a base to modify ([character spec](design/slime-character.md)) | Concept gate review (T28), then the user decides to move to pre-production |
+| Idea tests in Unreal (aspiration, Chaos stone, first cage) | - |
 
 Next phase, pre-production (not started): prototype mass, the six verbs, states and dirt; build the cage greybox, first version of the vertical slice ([DEC-10](design/decisions/DEC-10-cage-and-phases.md)); then model the main character from the sheets (T21 to T27).
 
@@ -42,14 +42,14 @@ Any idea that serves none of the pillars is rejected or parked.
 | 2 | Matter responds: properties react by rules in data, not by scripts | confirmed |
 | 3 | Understand by digesting: lore and progression through taste and digestion, not notes to collect | confirmed |
 | 4 | Free to experiment: no explicit help, clues in the world, several solutions per obstacle | confirmed ([DEC-07](design/decisions/DEC-07-no-explicit-help.md)) |
-| 5 | An abandoned place that tells a story: decayed lab, traces of the incident, wordless story | proposed |
+| 5 | An abandoned place that tells a story: decayed lab, traces of the incident, story told with very few words and no recorded voice | confirmed |
 
 ## Audience and tone
 
 - Tone: unsettling and poetic world, attaching but not cute creature ([DEC-05](design/decisions/DEC-05-tone.md)).
 - Age: 12+ (PEGI 12 targeted), no violence or gore. Proposed.
 - Players: confirmed or curious players. Proposed.
-- References (proposed): Grounded (scale), Luigi's Mansion (building as puzzle, suction), Little Nightmares and Inside (small character, hostile place, no UI), Kirby (swallow and absorb, mechanics only). The GDD also lists "Moi quand je me réincarne en slime"; merging the lists is open (C14).
+- References (proposed): Grounded (scale), Pikmin 4 (scale only), Luigi's Mansion (building as puzzle, suction), Little Nightmares and Inside (small character, hostile place, no UI), Kirby (swallow and absorb, mechanics only). The GDD also lists "Moi quand je me réincarne en slime"; merging the lists is open (C14).
 
 ## Platform
 
@@ -63,7 +63,7 @@ Any idea that serves none of the pillars is rejected or parked.
 | Team | One person, Blueprint and C++; missing 2D and 3D art, animation, sound (GDD). Academic "fil rouge" project. Who makes final art and sound: TODO(question) Q5 |
 | Deadlines | TODO(question) Q6. The GDD sets no durations |
 | Budgets | Frame time, memory, triangles, texture size, build size: TODO(question) Q7 (ticket T2) |
-| Duration | Proposal 3 to 4 hours ([DEC-06](design/decisions/DEC-06-duration-and-cuts.md)) |
+| Duration | Ceiling of 3 to 4 hours, decided, with a fixed cut order and a later review of the ceiling ([DEC-06](design/decisions/DEC-06-duration-and-cuts.md)) |
 
 ## Documentation
 
@@ -93,8 +93,7 @@ Design questions are tracked as decisions in the [decision log](design/decisions
 | Q7 | Budgets and minimum hardware | Open (T2) |
 | Q8 | Art direction conventions and naming: "Specimen" look rules, folder and asset naming | Open |
 | Q10 | Git LFS for `.uasset`, `.umap`, `.blend` and textures? (the GDD requires versioning from day one) | Open (T11) |
-| Q17 | "Build": assembly by sticking and freezing, or base customization? | Open (DEC-06) |
-| Q18 | Does the slime speak, make sounds or stay mute; does the creator appear on screen? | Open (G9) |
+| Q17 | "Build": assembly by sticking and freezing, or base customization? | Open (DEC-06 cuts build by assembly first but does not say what "build" covers) |
 | Q19 | Title "Volvacslime" confirmed? GDD version number and revision history to fix | Open (C1) |
 
-Closed here: Q9 (see Documentation), Q11 (the pending config changes were the editor agent setup, committed 2026-11-13), Q21 (the slime mesh in `Characters/Slime` is a test, see Phase). Moved to the decision log: Q12 (DEC-05), Q13 (DEC-06), Q14 (DEC-07), Q15 (DEC-08), Q16 (DEC-09), Q20 (DEC-10).
+Closed here: Q9 (see Documentation), Q11 (the pending config changes were the editor agent setup, committed 2026-11-13), Q21 (the slime mesh in `Characters/Slime` is a test, see Phase), Q18 (creator: [DEC-18](design/decisions/DEC-18-creator-presence.md); slime: [DEC-15](design/decisions/DEC-15-slime-voice.md)). Moved to the decision log: Q12 (DEC-05), Q13 (DEC-06), Q14 (DEC-07), Q15 (DEC-08), Q16 (DEC-09), Q20 (DEC-10).

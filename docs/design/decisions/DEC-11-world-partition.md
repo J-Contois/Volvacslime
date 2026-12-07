@@ -26,7 +26,7 @@ World Partition, "to optimize generation and playability as much as possible" (u
 | Option | Principle | Benefits | Risks |
 |---|---|---|---|
 | A. Persistent level and per-room sublevels (original GDD) | One sublevel per room, streamed by volumes | Simple, explicit control per room | Manual streaming setup; less engine help for large spaces |
-| B. World Partition (chosen) | Grid-based automatic streaming, data layers, HLODs | Engine-managed streaming and HLODs; already set up in the project | Built for open worlds: cell size and data layers must fit small, dense rooms at x10 scale |
+| B. World Partition (chosen) | Grid-based automatic streaming, data layers, HLODs | Engine-managed streaming and HLODs; already set up in the project | Built for open worlds: cell size and data layers must fit small, dense rooms at real scale |
 
 ## Recommendation
 Not applicable: decided by the user.

@@ -3,12 +3,12 @@
 | Field | Value |
 |---|---|
 | Status | Decided |
-| Decided by | user, 2026-11-13 |
+| Decided by | user, 2026-11-13 (size model) and 2026-12-07 (one body scaled) |
 | Owner | game-designer |
-| Last updated | 2026-11-13 |
-| Related | [GDD](../gdd.md) sections 3, 5 and 10, review items D3, D4, N7; tickets T4, T14, T21, T22, T26, T27 |
+| Last updated | 2026-12-07 |
+| Related | [GDD](../gdd.md) sections 3, 5 and 10, [sheets review](../reviews/slime-sheets-v1-review.md) choice 2, review items D3, D4, N7; tickets T4, T14, T21, T22, T26, T27 |
 
-**Summary.** The slime's mass stays continuous and drives a slight visible swell inside the current size step; the size that decides what fits changes only at step thresholds, with hysteresis. The vertical slice uses three steps (small, normal, large); the five sheet steps remain values to tune later.
+**Summary.** The slime's mass stays continuous and drives a slight visible swell inside the current size step; the size that decides what fits changes only at step thresholds, with hysteresis. The vertical slice uses three steps (small, normal, large) made of one body scaled uniformly; the five sheet steps remain values to tune later.
 
 ## Question
 The GDD scales the slime with its mass; the sheets show five steps (x0.5 to x2.5). The user asked: continuous scaling, only two or three steps (eating changes mass by grams), "or a better way".
@@ -23,12 +23,17 @@ Option C, the hybrid, as proposed. The user: « Je suis pour ta proposition "Hyb
 5. Growth into a larger step is refused when there is no room: the slime stays in its current step and the player gets "too tight" feedback.
 6. The vertical slice has three steps: small, normal, large. The five sheet steps (x0.5, x1, x1.5, x2, x2.5) stay values to tune later; they are not part of the slice.
 
+**How the steps are made.** User, 2026-12-07, chose « Un corps, mis à l'échelle »:
+
+« Un seul modèle agrandi ou réduit uniformément. Des proportions différentes pourront venir plus tard par les os (T22). »
+
 Content tags: the model is confirmed; step values, thresholds, hysteresis and swell amplitude are to prototype.
 
 ## Still open
-- Step values and mass thresholds, after the cage measurement (T27) and the world scale question (N7, which stays open).
+- Mass thresholds, after the cage measurement (T27). The step sizes and the world scale are set by [DEC-12](DEC-12-world-scale-and-slime-size.md) (decided, 2026-11-14).
 - Hysteresis width and swell amplitude: to prototype.
-- Which of the five sheet steps the three slice steps map to: TODO(question), after T27.
+- Whether different proportions per step are wanted later, by bones (T22).
+- Which of the five sheet steps the three slice steps map to: answered in [DEC-12](DEC-12-world-scale-and-slime-size.md), x0.5, x1 and x1.5 (12, 24 and 36 cm).
 
 ## Options considered
 
@@ -48,4 +53,4 @@ Not applicable: decided by the user, who chose the recommended option C with thr
 Does the player know, before trying, whether the slime will fit through an opening?
 
 ## Impact
-T4 (mass and size), T14 (camera), T21 and T22 (mesh and rig), T26 (integration). QA covers the step boundaries (hysteresis, growth refused in a tight spot). Prerequisite for the values: settle the x10 world scale (N7) with the unreal-engineer and the level-designer.
+T4 (mass and size), T14 (camera), T21 and T22 (mesh and rig), T26 (integration). QA covers the step boundaries (hysteresis, growth refused in a tight spot). The step values and the world scale (x1) come from [DEC-12](DEC-12-world-scale-and-slime-size.md).
