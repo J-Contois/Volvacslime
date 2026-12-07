@@ -19,7 +19,7 @@ Between the GDD and the user's answers, or inside the GDD.
 | Id | Topic | Detail | Suggested handling | Status |
 |---|---|---|---|---|
 | C1 | GDD version | Cover says 0.1, history stops at 0.2, file is named v0.3 | User fixes version and history | Open (Q19) |
-| C2 | Pitch | GDD: swallow, mix, throw to find the exit; user: aspirate, taste, digest, escape or understand origins | Adopt the user pitch and update the GDD | Open (T20) |
+| C2 | Pitch | GDD: swallow, mix, throw to find the exit; user: aspirate, taste, digest, escape or understand origins | Adopt the user pitch and update the GDD | Closed: user, 2026-12-07, « Minuscule dans le labo » (bible, Pitch) |
 | C3 | Verbs | GDD names 3 base verbs but its tables add Digest, Keep and Taste | Unify as aspirate, keep, taste, digest, spit, throw; decide which are core | Closed by [DEC-13](../decisions/DEC-13-verb-hierarchy.md), prototype order included |
 | C4 | Pillar 1 wording | GDD "the body is the resource"; user "the body is the dashboard" (size, state, dirt, core glow) | Keep the user wording | Open |
 | C5 | Pillar 4 and world clues | Clues versus "no hints" | Clues in the world, no explicit help | Closed by DEC-07 |
@@ -31,7 +31,7 @@ Between the GDD and the user's answers, or inside the GDD.
 | C11 | Phases | GDD roadmap: 5 phases, 4 gates; studio: 7 phases; only the first GDD phase is detailed | Map GDD phases to studio phases | Partly covered by DEC-10 |
 | C12 | Playtest size | GDD gate: 2 outside testers; earlier backlog assumed 5+ | 2 for the first gate, more later | Open (proposed) |
 | C13 | Team | GDD: one person without art, animation, sound; user: slime art and materials validated in Blender | Confirm who made the art and who makes the rest | Open (Q5) |
-| C14 | References | GDD and user references differ (Grounded, Little Nightmares, Inside added) | Merge the list | Open |
+| C14 | References | GDD and user references differ (Grounded, Little Nightmares, Inside added) | Merge the list | Closed: user, 2026-12-07, « Jeux seulement »; the anime of the GDD is dropped (bible) |
 | C15 | Tone | Cute or unsettling | Unsettling and poetic, attaching not cute | Closed by DEC-05 |
 | C16 | Scope | Seven biomes, mutations, build, split, four endings, save, combat for a solo academic project | Cage-first slice and a cut list | Closed by [DEC-06](../decisions/DEC-06-duration-and-cuts.md) (ceiling and cut order) and DEC-10 |
 | C17 | Existing implementation | Repo aspiration uses a collision channel; GDD asks cone detection, belly volume by mass, six verbs | Review in the aspiration prototype | Open (T5) |

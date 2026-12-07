@@ -14,7 +14,7 @@ How to read: every rule carries a tag, **confirmed** (validated by the user), **
 
 ## 1. Vision
 
-Pitch and pillars: see the [bible](../PROJECT_BIBLE.md#pitch-proposed). Tone: unsettling and poetic world, attaching but not cute creature ([DEC-05](decisions/DEC-05-tone.md)).
+Pitch and pillars: see the [bible](../PROJECT_BIBLE.md#pitch). Tone: unsettling and poetic world, attaching but not cute creature ([DEC-05](decisions/DEC-05-tone.md)).
 
 ### Pillar 5 (confirmed, user 2026-12-07)
 "An abandoned place that tells a story: decayed lab, traces of the incident, story told with very few words and no recorded voice."
@@ -331,7 +331,7 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 
 | Change | Cause |
 |---|---|
-| Pitch replaced by the user's pitch (aspirate, taste, digest; escape or understand origins) | Bible, proposed (C2) |
+| Pitch replaced by the user's pitch (tiny slime in a huge lab; aspirate, taste, digest; escape or understand origins) | Bible, confirmed (C2) |
 | Six verbs instead of three: aspirate, taste and digest as core; keep, spit and throw as secondary; spitting mass is the spit verb | [DEC-13](decisions/DEC-13-verb-hierarchy.md) |
 | Pillar 1 reads "the body is the dashboard"; pillar 4 "free to experiment" added | Bible (C4), [DEC-07](decisions/DEC-07-no-explicit-help.md) |
 | Four states (frozen, gelatinous, hot liquid, burning) instead of liquid, frozen, vapor; vapor and vent flight removed; only hot liquid passes grids | [DEC-01](decisions/DEC-01-temperature-states.md) |

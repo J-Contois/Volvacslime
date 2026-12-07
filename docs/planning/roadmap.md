@@ -14,7 +14,7 @@
 
 | Id | Name | Playable goal | Notes |
 |---|---|---|---|
-| M0 | Concept: foundations lock | Pitch, pillars, audience and platform approved; open design decisions settled; living GDD validated | Current milestone; concept exit gate below |
+| M0 | Concept: foundations lock | Pitch, pillars, audience and platform approved; open design decisions settled; living GDD validated | Current milestone; pitch, pillars, audience and platform approved on 2026-12-07; concept exit gate below |
 | M1 | Slime and mass | Slime body scales with mass; Substrate decision on the slime material | Pre-production; riskiest rendering and art items first |
 | M2 | Aspirate, keep, taste, digest | In the greybox cage the player aspirates, keeps, tastes, digests, spits and throws | Pre-production; may reuse the aspiration test components |
 | M3 | States and reactions | The four temperature states and property reactions work from data; dirt prototype | Pre-production; core of pillars 1 and 2 |
@@ -22,7 +22,7 @@
 
 ## Concept exit gate (current)
 
-- Studio rule: the user approves the pillars and the pitch.
+- Studio rule: the user approves the pillars and the pitch (done on 2026-12-07).
 - Proposed for this project: the open design decisions are settled (no decision record waits for the user; some parameters stay open inside decided records, see the [decision log](../design/decisions/README.md)); the living GDD is validated by the user; the sheets v1 are reviewed against the decisions (T6).
 - Checked by the producer (T28); the user decides the move to pre-production.
 

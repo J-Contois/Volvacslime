@@ -8,7 +8,7 @@
 | Source of truth for | Phase, pitch, pillars, audience, platform, team, budgets, conventions and open project questions |
 | Related | [Documentation index](README.md), [decision log](design/decisions/README.md), [GDD](design/gdd.md), [roadmap](planning/roadmap.md) |
 
-**Summary.** Volvacslime is a solo, PC, third-person puzzle game in the concept phase: a lab slime aspirates, tastes and digests matter to change size, state and properties. The GDD v0.3 is a base, not validated design; this bible wins over every other document.
+**Summary.** Volvacslime is a solo, PC, third-person puzzle game in the concept phase: a tiny lab slime aspirates, tastes and digests matter to grow and understand it. The GDD v0.3 is a base, not validated design; this bible wins over every other document.
 
 Content tags: **confirmed** (validated by the user), **proposed** (to decide), **to prototype** (accepted as a starting point, to prove; may change). Unknowns are marked `TODO(question)`.
 
@@ -18,19 +18,19 @@ Content tags: **confirmed** (validated by the user), **proposed** (to decide), *
 
 | Done (confirmed) | Remaining in concept |
 |---|---|
-| GDD foundations: premise, verbs, pillars 1 to 5 | Approve the pitch and the audience (both proposed) |
-| Every design decision, including duration and cut order ([decision log](design/decisions/README.md)) | Validate the living [GDD](design/gdd.md) and close the open review items (T20) |
-| Slime art direction "Specimen", materials validated in a Blender test | Review the sheets against the decisions (T6) |
-| Slime sheets v1, a base to modify ([character spec](design/slime-character.md)) | Concept gate review (T28), then the user decides to move to pre-production |
+| GDD foundations: premise, verbs, pillars 1 to 5, pitch, audience and platform | Validate the living [GDD](design/gdd.md) and close the open review items (T20) |
+| Every design decision, including duration and cut order ([decision log](design/decisions/README.md)) | Review the sheets against the decisions (T6) |
+| Slime art direction "Specimen", materials validated in a Blender test | Concept gate review (T28), then the user decides to move to pre-production |
+| Slime sheets v1, a base to modify ([character spec](design/slime-character.md)) | - |
 | Idea tests in Unreal (aspiration, Chaos stone, first cage) | - |
 
 Next phase, pre-production (not started): prototype mass, the six verbs, states and dirt; build the cage greybox, first version of the vertical slice ([DEC-10](design/decisions/DEC-10-cage-and-phases.md)); then model the main character from the sheets (T21 to T27).
 
-## Pitch (proposed)
+## Pitch
 
-"A lab slime, abandoned after an incident, aspirates, tastes and digests the matter around it to change size, state and properties, and finds by itself how to escape, or to understand where it comes from."
+**Confirmed (user, 2026-12-07).** "A third-person puzzle game: you are a tiny slime forgotten in an abandoned lab where everything is huge. You aspirate, taste and digest matter to grow and to understand it, then find your own way out, or find out where you come from."
 
-Chaos destruction is a means, not the core. The core is experimentation on matter: states and temperature, mass as a resource, taste and digestion as access to lore, a sandbox without explicit help. The GDD pitch ("swallowing, mixing and throwing matter to find the exit") is superseded if the user approves (C2).
+Chaos destruction is a means, not the core. The core is experimentation on matter: states and temperature, mass as a resource, taste and digestion as access to lore, a sandbox without explicit help. This pitch replaces the one of the GDD ("swallowing, mixing and throwing matter to find the exit", C2).
 
 ## Pillars
 
@@ -47,13 +47,13 @@ Any idea that serves none of the pillars is rejected or parked.
 ## Audience and tone
 
 - Tone: unsettling and poetic world, attaching but not cute creature ([DEC-05](design/decisions/DEC-05-tone.md)).
-- Age: 12+ (PEGI 12 targeted), no violence or gore. Proposed.
-- Players: confirmed or curious players. Proposed.
-- References (proposed): Grounded (scale), Pikmin 4 (scale only), Luigi's Mansion (building as puzzle, suction), Little Nightmares and Inside (small character, hostile place, no UI), Kirby (swallow and absorb, mechanics only). The GDD also lists "Moi quand je me réincarne en slime"; merging the lists is open (C14).
+- Age: 12+ (PEGI 12 targeted), no violence or gore. Confirmed (user, 2026-12-07).
+- Players: experienced or curious players. Confirmed (user, 2026-12-07).
+- References, games only (confirmed, user 2026-12-07; C14): Grounded (scale), Pikmin 4 (scale only), Luigi's Mansion (building as puzzle, suction), Little Nightmares and Inside (small character, hostile place, no UI), Kirby (swallow and absorb, mechanics only).
 
 ## Platform
 
-- PC only (confirmed), Windows as the single target (proposed). No console. Solo, 3D, Unreal Engine 5.8.
+- PC only, with Windows as the single target (confirmed, user 2026-12-07). No console. Solo, 3D, Unreal Engine 5.8.
 - Graphics recommendations, not applied (ticket T3): keep Lumen, disable hardware ray tracing, keep Substrate pending the slime material test (T1), disable the ChaosVehicles plugin (Chaos physics and Geometry Collection stay).
 
 ## Team, schedule and budgets

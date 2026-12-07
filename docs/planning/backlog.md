@@ -34,7 +34,7 @@ Concept phase (now): T2, T6, T10, T11, T20, T28; T21 was done as a user-approved
 |---|---|---|---|---|
 | producer (with unreal-engineer input) | S | Backlog | - | - |
 
-- **Context:** PC is confirmed and Windows proposed; there is no minimum spec and no budget.
+- **Context:** PC with Windows as the single target is confirmed; there is no minimum spec and no budget.
 - **Acceptance criteria:**
   - [ ] The bible lists the minimum spec, frame-time target, memory, texture and active-fragment budgets.
   - [ ] Provisional asset budgets per category (main character, prop, environment piece: triangles, material slots, texture resolution), validated by the user, used to compare modeling proposals.
