@@ -4,7 +4,7 @@ Unreal Engine 5.8 third-person puzzle game (a lab slime that aspirates, tastes a
 
 ## Source of truth
 
-Read `docs/PROJECT_BIBLE.md` before any work. It holds the phase (concept), pillars, scope, decisions and open questions. If it conflicts with anything else, the bible wins. If it is missing or incomplete for the task, say so and stop instead of guessing.
+Read `docs/PROJECT_BIBLE.md` before any work. It holds the phase (pre-production), pillars, scope, decisions and open questions. If it conflicts with anything else, the bible wins. If it is missing or incomplete for the task, say so and stop instead of guessing.
 
 - The user's GDD (`docs/reference/GDD_source_v0.3.txt`) and slime sheets (`docs/reference/slime_sheets/`) are in French and are a base, not validated design: follow the status legend of the bible (confirmed, proposed, to prototype).
 - The current design is the living GDD `docs/design/gdd.md`; design decisions and their status are in `docs/design/decisions/README.md`. Never treat a decision that is not "Decided" as settled.
@@ -17,7 +17,7 @@ Technical documents live in the repository; `docs/README.md` gives the folder of
 
 - The user validates every idea, every phase change and every sensitive action.
 - Everything written to the repository (code, comments, docs, commits, issues, PRs) is in English.
-- Concept phase: work in Unreal is idea testing only; tests and prototypes are disposable and labeled as such.
+- Pre-production phase: work in Unreal is prototyping; prototypes and tests are disposable and labeled as such.
 
 ## Hard rules
 
