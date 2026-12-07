@@ -1,14 +1,33 @@
-# Slime sheets v1, mesh scope - Review report
+# Slime sheets v1 - Review report
 
 | Field | Value |
 |---|---|
-| Status | Draft |
+| Status | Approved |
 | Owner | game-designer (the user decides each choice) |
 | Last updated | 2026-12-07 |
-| Source of truth for | What the sheets v1 mean for the slime base mesh, and the choices the user must make before modeling |
+| Source of truth for | What is kept and what changes in the sheets v1, and what they mean for the slime base mesh |
 | Related | [Character spec](../slime-character.md), [slime sheets](../../reference/slime_sheets/), [consistency review](gdd-consistency-review.md), [DEC-02](../decisions/DEC-02-size-model.md), [DEC-05](../decisions/DEC-05-tone.md), [DEC-09](../decisions/DEC-09-body-signals.md), [backlog](../../planning/backlog.md) T6 and T21 |
 
-**Summary.** Mesh scope only, for a disposable prototype base mesh (user exception of 2026-11-14 for a school render; not a phase change). The sheets are enough to model the base mesh now with the sheet proportions; the size is 24 x 24 x 16 cm at the normal step, decided in [DEC-12](../decisions/DEC-12-world-scale-and-slime-size.md), and a uniform scale applies it. All seven choices are answered. The debris placement (choice 3) was the most important, because the sheet 1 back view contradicts the face and profile views.
+**Summary.** The user confirmed on 2026-12-07 what is kept and what changes in the sheets v1 (T6, first section). The rest of this report is the mesh review done for a disposable prototype base mesh (user exception of 2026-11-14 for a school render; not a phase change). The sheets are enough to model the base mesh now with the sheet proportions; the size is 24 x 24 x 16 cm at the normal step, decided in [DEC-12](../decisions/DEC-12-world-scale-and-slime-size.md), and a uniform scale applies it. All seven choices are answered. The debris placement (choice 3) was the most important, because the sheet 1 back view contradicts the face and profile views.
+
+## Changes to the sheets v1 (T6)
+
+User, 2026-12-07: « Oui, je confirme ». The sheets in `docs/reference/` stay as received; where they differ from this table, this table and the decision records win.
+
+| Topic | Kept or changed |
+|---|---|
+| Look, layers, eyes, fixed debris, drips | Kept |
+| Mouth, objects by size, reactions, animation base | Kept |
+| Size and world scale | Changed: 24 cm wide at the normal step in a real-scale world, instead of 80 cm in a x10 world ([DEC-12](../decisions/DEC-12-world-scale-and-slime-size.md)) |
+| Size steps | Changed: three steps of 12, 24 and 36 cm in the slice, one body scaled uniformly ([DEC-02](../decisions/DEC-02-size-model.md)) |
+| Robots and stealth | Changed: no robots in the slice and stealth set aside ([DEC-03](../decisions/DEC-03-dirt-and-robots.md)) |
+| Eyes | Changed: small, without big highlights ([DEC-05](../decisions/DEC-05-tone.md)) |
+| Core | Added: brief event flash ([DEC-09](../decisions/DEC-09-body-signals.md)) |
+| Taste | Added: signs of the property in the body ([DEC-14](../decisions/DEC-14-taste-output.md)) |
+| Debris placement | Fixed: follow the face and profile views of sheet 1 (choice 3) |
+| Burning state | To redraw later (N9) |
+
+## Mesh review
 
 Scope: shape, size and proportions, eyes, fixed debris, floor drips. Rig, mouth morph, materials, animations and mechanics are out of scope. Figures marked "read" are measured on the sheet 1 drawings, approximate (about 1 cm), for the artist to confirm. They are in the sheet's own units, for an 80 cm wide slime: at 24 cm wide (uniform scale 0.3, [DEC-12](../decisions/DEC-12-world-scale-and-slime-size.md)) every length below is multiplied by 0.3, for example the eye spacing of 16 cm becomes 4.8 cm.
 

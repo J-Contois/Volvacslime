@@ -8,24 +8,20 @@
 | Source of truth for | Phase, pitch, pillars, audience, platform, team, budgets, conventions and open project questions |
 | Related | [Documentation index](README.md), [decision log](design/decisions/README.md), [GDD](design/gdd.md), [roadmap](planning/roadmap.md) |
 
-**Summary.** Volvacslime is a solo, PC, third-person puzzle game in the concept phase: a tiny lab slime aspirates, tastes and digests matter to grow and understand it. The living GDD (version 1.0) is validated, the original GDD v0.3 is an archive, and this bible wins over every other document.
+**Summary.** Volvacslime is a solo, PC, third-person puzzle game in pre-production: a tiny lab slime aspirates, tastes and digests matter to grow and understand it. The living GDD (version 1.0) is validated, the original GDD v0.3 is an archive, and this bible wins over every other document.
 
 Content tags: **confirmed** (validated by the user), **proposed** (to decide), **to prototype** (accepted as a starting point, to prove; may change). Unknowns are marked `TODO(question)`.
 
 ## Phase
 
-**Concept (confirmed, user 2026-11-13).** The goal of this phase is to know what the game is: the project is validating ideas, and no game feature is developed yet. Everything in the Unreal project today (aspiration components, Chaos stone, test slime mesh, level design test, first cage) is an idea test, not production content. Such tests are disposable and labeled as such. Exit gate and milestones: [roadmap](planning/roadmap.md).
+**Pre-production (confirmed, user 2026-12-07).** The concept exit gate was met ([concept gate review](planning/concept-gate-review.md)). The goal of this phase is to prove the game with prototypes: they are disposable and labeled as such. Everything made in Unreal during concept (aspiration components, Chaos stone, test slime mesh, level design test, first cage, Specimen prototype, asset showcase) stays disposable, not production content. Exit gate and milestones: [roadmap](planning/roadmap.md).
 
-| Done (confirmed) | Remaining in concept |
+| First work | Then |
 |---|---|
-| GDD foundations: premise, verbs, pillars 1 to 5, pitch, audience and platform | Review the sheets against the decisions (T6) |
-| Every design decision, including duration and cut order ([decision log](design/decisions/README.md)) | Concept gate review (T28), then the user decides to move to pre-production |
-| Living [GDD](design/gdd.md) 1.0 validated (2026-12-07); remaining review items accepted as risks for pre-production | - |
-| Slime art direction "Specimen", materials validated in a Blender test | - |
-| Slime sheets v1, a base to modify ([character spec](design/slime-character.md)) | - |
-| Idea tests in Unreal (aspiration, Chaos stone, first cage) | - |
+| Hardware target and budgets (T2), design brief on mass, verbs and states (T10), repository conventions and Git LFS (T11) | Prototype mass and size, the verbs, states, reactions and dirt (T4, T5, T7 to T9) |
+| School deadlines (Q6), needed to date the milestones | Cage greybox, first version of the vertical slice ([DEC-10](design/decisions/DEC-10-cage-and-phases.md), T13) |
 
-Next phase, pre-production (not started): prototype mass, the six verbs, states and dirt; build the cage greybox, first version of the vertical slice ([DEC-10](design/decisions/DEC-10-cage-and-phases.md)); then model the main character from the sheets (T21 to T27).
+Slime production from the sheets (T22 to T27) stays scheduled later.
 
 ## Pitch
 

@@ -9,7 +9,7 @@
 | Source of truth for | The current design of the whole game, with every decided choice applied |
 | Related | [Bible](../PROJECT_BIBLE.md) (pitch, pillars, scope), [decision log](decisions/README.md), [slime character](slime-character.md), [consistency review](reviews/gdd-consistency-review.md), [original GDD v0.3](../reference/GDD_source_v0.3.txt) |
 
-**Summary.** A slime abandoned in a manor turned lab aspirates, tastes and digests matter to escape, or to understand where it comes from. Mass is its main resource and cohesion its effort energy, temperature changes its state, and digesting objects reveals the story. This document is the user's GDD v0.3 with every decided choice applied (see the decision log); everything else is still a proposal or to prototype (validating the document does not decide those rules), and the project is in the concept phase.
+**Summary.** A slime abandoned in a manor turned lab aspirates, tastes and digests matter to escape, or to understand where it comes from. Mass is its main resource and cohesion its effort energy, temperature changes its state, and digesting objects reveals the story. This document is the user's GDD v0.3 with every decided choice applied (see the decision log); everything else is still a proposal or to prototype (validating the document does not decide those rules), and the project is in pre-production.
 
 How to read: every rule carries a tag, **confirmed** (validated by the user), **proposed** (to decide) or **to prototype** (a starting point to prove), and cites its source: a decision (DEC-NN), a review item (C, D, N, G) or a line of the original GDD (GDD l.N). Details live in the decision records and, later, the design briefs; this document summarizes and links them. It is updated in the same run as any decision or brief that changes the design.
 
@@ -304,7 +304,7 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 - **Cut order** (decided, [DEC-06](decisions/DEC-06-duration-and-cuts.md), first cut first): build by assembly, permanent mutations, combat and robots, endings down to 1 or 2, biomes down to 3 or 4, split merged with spit mass. Kept: verbs, mass, states, reactions, fragments.
 - **Robots:** out of the vertical slice ([DEC-03](decisions/DEC-03-dirt-and-robots.md), decided).
 - **Optional content:** the game must be complete without it. Combat stays minimal and property-based (freeze, stick, electrocute), never an enemy health bar. Enemies would be few and readable (security robots, pests, escaped samples).
-- **Phases:** the studio phases are the reference (C11); the project is in the concept phase and the first GDD phase maps to pre-production. Both gates are in the [roadmap](../planning/roadmap.md).
+- **Phases:** the studio phases are the reference (C11); the project is in pre-production, which the first GDD phase maps to. Both gates are in the [roadmap](../planning/roadmap.md).
 
 ## 12. Open design questions
 

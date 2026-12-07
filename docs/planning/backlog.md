@@ -8,13 +8,13 @@
 | Source of truth for | Tickets: context, acceptance criteria, owner, size, dependencies |
 | Related | [Roadmap](roadmap.md), [risks](risks.md), [decision log](../design/decisions/README.md) |
 
-**Summary.** The project is in the concept phase: tickets T2, T6, T10, T11, T20 and T28 belong to it. The other prototype tickets start in pre-production, riskiest first, and seven slime production tickets are scheduled later. Every mechanic is to prototype; prototypes are disposable and labeled. Chaos destruction is a means, not the core.
+**Summary.** The project is in pre-production since 2026-12-07: T2, T10 and T11, opened in concept, come first, then the prototype tickets, riskiest first, and seven slime production tickets are scheduled later. Every mechanic is to prototype; prototypes are disposable and labeled. Chaos destruction is a means, not the core.
 
 Ticket format: a heading `TNN - Title`, one table row (Owner, Size, Status, Depends on, Waits for decision), then Context and Acceptance criteria. Sizes: S (days), M (one to two weeks), L (more). Gameplay tickets get test coverage in T15.
 
 ## Concept and pre-production tickets
 
-Concept phase (now): T2, T6, T10, T11, T20, T28; T21 was done as a user-approved exception (see T21). Disposable test scene: see T29. Every other ticket of this section starts after the concept gate.
+Concept (closed on 2026-12-07): T6, T20 and T28 are done; T21 was done as a user-approved exception (see T21). Pre-production (now): T2, T10 and T11 first. Disposable test scene: see T29.
 
 ### T1 - Substrate test on the slime material
 
@@ -92,12 +92,12 @@ Concept phase (now): T2, T6, T10, T11, T20, T28; T21 was done as a user-approved
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| blender-artist (asset sheet only); the user decides | S | Ready | - | - |
+| blender-artist (asset sheet only); the user decides | S | Done | - | - |
 
-- **Context:** the six sheets in `docs/reference/slime_sheets/` are validated as a base to modify; the character spec is in `docs/design/slime-character.md`. The status of each sheet discrepancy is in the [consistency review](../design/reviews/gdd-consistency-review.md): D1 to D11 are settled, and cohesion (D12, C7) is kept in the design, with the mass prototype (T4) deciding whether to merge it. The burning dome needs a redraw (N9). The [mesh-scope sheets review](../design/reviews/slime-sheets-v1-review.md) covers the base mesh only.
+- **Context:** the six sheets in `docs/reference/slime_sheets/` are validated as a base to modify; the character spec is in `docs/design/slime-character.md`. The status of each sheet discrepancy is in the [consistency review](../design/reviews/gdd-consistency-review.md): D1 to D11 are settled, and cohesion (D12, C7) is kept in the design, with the mass prototype (T4) deciding whether to merge it. The burning dome needs a redraw (N9). The [sheets review](../design/reviews/slime-sheets-v1-review.md) records what is kept and changed, confirmed on 2026-12-07.
 - **Acceptance criteria:**
-  - [ ] The user reviews the remaining discrepancies and confirms what is kept.
-  - [ ] A short "sheets v1 review" note records the changes.
+  - [x] The user reviews the remaining discrepancies and confirms what is kept.
+  - [x] A short "sheets v1 review" note records the changes.
 ### T7 - Prototype: temperature and states
 
 | Owner | Size | Status | Depends on | Waits for decision |
@@ -267,12 +267,12 @@ Concept phase (now): T2, T6, T10, T11, T20, T28; T21 was done as a user-approved
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| producer | S | Backlog | T6, T20 | - |
+| producer | S | Done | T6, T20 | - |
 
-- **Context:** the project moved back to the concept phase on 2026-11-13 (user). The concept exit gate is in the roadmap.
+- **Context:** the project moved back to the concept phase on 2026-11-13 and moved to pre-production on 2026-12-07 (user). The concept exit gate is in the roadmap.
 - **Acceptance criteria:**
-  - [ ] Checklist reported to the user: pitch, pillars and audience approved; open design decisions settled; living GDD validated; sheets reviewed.
-  - [ ] The user decides whether the project moves to pre-production.
+  - [x] Checklist reported to the user ([concept gate review](concept-gate-review.md)): pitch, pillars and audience approved; open design decisions settled; living GDD validated; sheets reviewed.
+  - [x] The user decides whether the project moves to pre-production (yes, 2026-12-07).
 
 ## Slime production tickets (scheduled later)
 

@@ -33,7 +33,7 @@
 | `techart/` | technical-artist | Asset sheets for materials, VFX, lighting; rendering cost reports | [asset-sheet](templates/asset-sheet.md) |
 | `qa/` | qa-engineer | Test plans, bug reports, test pass and playtest reports | [test-plan](templates/test-plan.md), [bug-report](templates/bug-report.md), [test-pass-report](templates/test-pass-report.md), [playtest-report](templates/playtest-report.md) |
 | `ideas/` | idea-scout | Idea batches and the user's decisions | [idea-batch](templates/idea-batch.md) |
-| `planning/` | producer | `roadmap.md`, `backlog.md`, `risks.md`, external briefs | [external-brief](templates/external-brief.md) |
+| `planning/` | producer | `roadmap.md`, `backlog.md`, `risks.md`, phase gate reviews, external briefs | [external-brief](templates/external-brief.md), [review-report](templates/review-report.md) |
 | `knowledge/` | technical-writer (build-engineer for build docs) | Architecture, onboarding, repository overview, changelog | [knowledge-page](templates/knowledge-page.md) |
 | `release/` | build-engineer | Release checklists | [release-checklist](templates/release-checklist.md) |
 | `audio/` | audio-designer | Audio specs, mixing notes, briefs for composers and sound designers | [external-brief](templates/external-brief.md) |
