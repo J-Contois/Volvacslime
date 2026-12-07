@@ -1,0 +1,1 @@
+- [No shell for docs check](tooling-no-shell.md) — check_docs.py cannot run here; self-check its rules by hand and report it
