@@ -25,7 +25,7 @@ User, 2026-12-07, chose « Sons, sans paroles »:
 This record is about the slime; the format of the creator's memory fragments is in [DEC-04](DEC-04-digestion-output.md).
 
 ## Still open
-- The list of sounds per reaction, and who makes them (Q5).
+- The list of sounds per reaction (made by the user, from free libraries or with outside help if needed; bible, Team).
 - Keeping every sound paired with a visible reaction for players who cannot hear it (to confirm).
 
 ## Options considered

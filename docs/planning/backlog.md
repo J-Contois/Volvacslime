@@ -255,13 +255,13 @@ Concept phase (now): T2, T6, T10, T11, T20, T28; T21 was done as a user-approved
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| game-designer; the user decides | S | In progress | - | - |
+| game-designer; the user decides | S | Done | - | - |
 
-- **Context:** the living GDD `docs/design/gdd.md` replaces the original GDD as the current design; the original stays untouched in `docs/reference/`. Decisions and their status are in the [decision log](../design/decisions/README.md). Items still open in the [consistency review](../design/reviews/gdd-consistency-review.md) remain.
+- **Context:** the living GDD `docs/design/gdd.md` replaces the original GDD as the current design; the original stays untouched in `docs/reference/`. Decisions and their status are in the [decision log](../design/decisions/README.md). The GDD was validated as version 1.0 on 2026-12-07; the items still open in the [consistency review](../design/reviews/gdd-consistency-review.md) are accepted risks for pre-production.
 - **Acceptance criteria:**
-  - [ ] Each user decision recorded in a decision record and applied to the living GDD in the same run.
-  - [ ] Every open review item closed by a user decision or marked as accepted risk.
-  - [ ] Version and title of the original GDD confirmed by the user (C1, Q19).
+  - [x] Each user decision recorded in a decision record and applied to the living GDD in the same run.
+  - [x] Every open review item closed by a user decision or marked as accepted risk.
+  - [x] Version and title of the original GDD confirmed by the user (C1, Q19).
 
 ### T28 - Concept gate review
 

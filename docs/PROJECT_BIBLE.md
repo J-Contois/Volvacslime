@@ -8,7 +8,7 @@
 | Source of truth for | Phase, pitch, pillars, audience, platform, team, budgets, conventions and open project questions |
 | Related | [Documentation index](README.md), [decision log](design/decisions/README.md), [GDD](design/gdd.md), [roadmap](planning/roadmap.md) |
 
-**Summary.** Volvacslime is a solo, PC, third-person puzzle game in the concept phase: a tiny lab slime aspirates, tastes and digests matter to grow and understand it. The GDD v0.3 is a base, not validated design; this bible wins over every other document.
+**Summary.** Volvacslime is a solo, PC, third-person puzzle game in the concept phase: a tiny lab slime aspirates, tastes and digests matter to grow and understand it. The living GDD (version 1.0) is validated, the original GDD v0.3 is an archive, and this bible wins over every other document.
 
 Content tags: **confirmed** (validated by the user), **proposed** (to decide), **to prototype** (accepted as a starting point, to prove; may change). Unknowns are marked `TODO(question)`.
 
@@ -18,9 +18,10 @@ Content tags: **confirmed** (validated by the user), **proposed** (to decide), *
 
 | Done (confirmed) | Remaining in concept |
 |---|---|
-| GDD foundations: premise, verbs, pillars 1 to 5, pitch, audience and platform | Validate the living [GDD](design/gdd.md) and close the open review items (T20) |
-| Every design decision, including duration and cut order ([decision log](design/decisions/README.md)) | Review the sheets against the decisions (T6) |
-| Slime art direction "Specimen", materials validated in a Blender test | Concept gate review (T28), then the user decides to move to pre-production |
+| GDD foundations: premise, verbs, pillars 1 to 5, pitch, audience and platform | Review the sheets against the decisions (T6) |
+| Every design decision, including duration and cut order ([decision log](design/decisions/README.md)) | Concept gate review (T28), then the user decides to move to pre-production |
+| Living [GDD](design/gdd.md) 1.0 validated (2026-12-07); remaining review items accepted as risks for pre-production | - |
+| Slime art direction "Specimen", materials validated in a Blender test | - |
 | Slime sheets v1, a base to modify ([character spec](design/slime-character.md)) | - |
 | Idea tests in Unreal (aspiration, Chaos stone, first cage) | - |
 
@@ -38,7 +39,7 @@ Any idea that serves none of the pillars is rejected or parked.
 
 | # | Pillar | Status |
 |---|---|---|
-| 1 | The body is the dashboard: size, state, dirt and core glow replace the UI | confirmed (wording differs from the GDD, C4) |
+| 1 | The body is the resource and the dashboard: its mass is spent, and its size, state, dirt and core replace the UI | confirmed (user, 2026-12-07; C4) |
 | 2 | Matter responds: properties react by rules in data, not by scripts | confirmed |
 | 3 | Understand by digesting: lore and progression through taste and digestion, not notes to collect | confirmed |
 | 4 | Free to experiment: no explicit help, clues in the world, several solutions per obstacle | confirmed ([DEC-07](design/decisions/DEC-07-no-explicit-help.md)) |
@@ -60,7 +61,7 @@ Any idea that serves none of the pillars is rejected or parked.
 
 | Topic | Value |
 |---|---|
-| Team | One person, Blueprint and C++; missing 2D and 3D art, animation, sound (GDD). Academic "fil rouge" project. Who makes final art and sound: TODO(question) Q5 |
+| Team | One person (Blueprint and C++, no 2D or 3D art, animation or sound skills), helped by AI agents and validating everything; sound and finishing by the user, free libraries or outside help if needed (confirmed, 2026-12-07). Academic "fil rouge" project |
 | Deadlines | TODO(question) Q6. The GDD sets no durations |
 | Budgets | Frame time, memory, triangles, texture size, build size: TODO(question) Q7 (ticket T2) |
 | Duration | Ceiling of 3 to 4 hours, decided, with a fixed cut order and a later review of the ceiling ([DEC-06](design/decisions/DEC-06-duration-and-cuts.md)) |
@@ -88,12 +89,10 @@ Design questions are tracked as decisions in the [decision log](design/decisions
 
 | # | Question | Status |
 |---|---|---|
-| Q5 | Team and roles: who is human, which agents are used, who makes final art, animation and sound? | Open |
 | Q6 | Deadlines: school milestones, jury, final delivery | Open |
 | Q7 | Budgets and minimum hardware | Open (T2) |
 | Q8 | Art direction conventions and naming: "Specimen" look rules, folder and asset naming | Open |
 | Q10 | Git LFS for `.uasset`, `.umap`, `.blend` and textures? (the GDD requires versioning from day one) | Open (T11) |
 | Q17 | "Build": assembly by sticking and freezing, or base customization? | Open (DEC-06 cuts build by assembly first but does not say what "build" covers) |
-| Q19 | Title "Volvacslime" confirmed? GDD version number and revision history to fix | Open (C1) |
 
-Closed here: Q9 (see Documentation), Q11 (the pending config changes were the editor agent setup, committed 2026-11-13), Q21 (the slime mesh in `Characters/Slime` is a test, see Phase), Q18 (creator: [DEC-18](design/decisions/DEC-18-creator-presence.md); slime: [DEC-15](design/decisions/DEC-15-slime-voice.md)). Moved to the decision log: Q12 (DEC-05), Q13 (DEC-06), Q14 (DEC-07), Q15 (DEC-08), Q16 (DEC-09), Q20 (DEC-10).
+Closed here: Q9 (see Documentation), Q11 (the pending config changes were the editor agent setup, committed 2026-11-13), Q21 (the slime mesh in `Characters/Slime` is a test, see Phase), Q18 (creator: [DEC-18](design/decisions/DEC-18-creator-presence.md); slime: [DEC-15](design/decisions/DEC-15-slime-voice.md)). Also closed: Q5 (team, see above) and Q19 (title "Volvacslime" confirmed; the living GDD is version 1.0). Moved to the decision log: Q12 (DEC-05), Q13 (DEC-06), Q14 (DEC-07), Q15 (DEC-08), Q16 (DEC-09), Q20 (DEC-10).

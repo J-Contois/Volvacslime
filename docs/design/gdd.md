@@ -2,13 +2,14 @@
 
 | Field | Value |
 |---|---|
-| Status | Draft (living document) |
+| Status | Approved (living document) |
+| Version | 1.0, validated by the user on 2026-12-07 |
 | Owner | game-designer (the user decides every design choice) |
 | Last updated | 2026-12-07 |
 | Source of truth for | The current design of the whole game, with every decided choice applied |
 | Related | [Bible](../PROJECT_BIBLE.md) (pitch, pillars, scope), [decision log](decisions/README.md), [slime character](slime-character.md), [consistency review](reviews/gdd-consistency-review.md), [original GDD v0.3](../reference/GDD_source_v0.3.txt) |
 
-**Summary.** A slime abandoned in a manor turned lab aspirates, tastes and digests matter to escape, or to understand where it comes from. Mass is its single resource, temperature changes its state, and digesting objects reveals the story. This document is the user's GDD v0.3 with every decided choice applied (see the decision log); everything else is still a proposal or to prototype, and the project is in the concept phase.
+**Summary.** A slime abandoned in a manor turned lab aspirates, tastes and digests matter to escape, or to understand where it comes from. Mass is its main resource and cohesion its effort energy, temperature changes its state, and digesting objects reveals the story. This document is the user's GDD v0.3 with every decided choice applied (see the decision log); everything else is still a proposal or to prototype (validating the document does not decide those rules), and the project is in the concept phase.
 
 How to read: every rule carries a tag, **confirmed** (validated by the user), **proposed** (to decide) or **to prototype** (a starting point to prove), and cites its source: a decision (DEC-NN), a review item (C, D, N, G) or a line of the original GDD (GDD l.N). Details live in the decision records and, later, the design briefs; this document summarizes and links them. It is updated in the same run as any decision or brief that changes the design.
 
@@ -61,7 +62,7 @@ Explore the building; every object the slime swallows is at once a tool, a clue 
 
 | System | Principle |
 |---|---|
-| Mass and cohesion | Mass is the single resource: life, size, belly capacity and strength. Cohesion is effort energy, spent by acting and recovered at rest; it stays in the design and the mass prototype decides whether it must be merged (user, 2026-12-07; C7, T4) |
+| Mass and cohesion | Mass is the main resource: life, size, belly capacity and strength. Cohesion is effort energy, spent by acting and recovered at rest; it stays in the design and the mass prototype decides whether it must be merged (user, 2026-12-07; C7, T4) |
 | Keep, taste, digest | Keep stores, taste reveals, digest destroys for mass (a toxic object removes it) plus at most one bonus; only digesting pays for an object ([DEC-04](decisions/DEC-04-digestion-output.md)) |
 | Objects and substances | Solids are aspirated, thrown and placed; liquids and powders are stored in reserve, spat and mixed |
 | States of matter | Four states by temperature: frozen, gelatinous (normal), hot liquid, burning; automatic return to gelatinous ([DEC-01](decisions/DEC-01-temperature-states.md)) |
@@ -303,14 +304,14 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 - **Cut order** (decided, [DEC-06](decisions/DEC-06-duration-and-cuts.md), first cut first): build by assembly, permanent mutations, combat and robots, endings down to 1 or 2, biomes down to 3 or 4, split merged with spit mass. Kept: verbs, mass, states, reactions, fragments.
 - **Robots:** out of the vertical slice ([DEC-03](decisions/DEC-03-dirt-and-robots.md), decided).
 - **Optional content:** the game must be complete without it. Combat stays minimal and property-based (freeze, stick, electrocute), never an enemy health bar. Enemies would be few and readable (security robots, pests, escaped samples).
-- **Phases:** the project is in the concept phase; the first GDD phase maps to pre-production. Both gates are in the [roadmap](../planning/roadmap.md).
+- **Phases:** the studio phases are the reference (C11); the project is in the concept phase and the first GDD phase maps to pre-production. Both gates are in the [roadmap](../planning/roadmap.md).
 
 ## 12. Open design questions
 
 - No decision record waits for the user.
 - Parameters left open inside decided records: the duration ceiling review and the split merge ([DEC-06](decisions/DEC-06-duration-and-cuts.md)), the "Find the creator" ending and the photo scene ([DEC-18](decisions/DEC-18-creator-presence.md)), dirt and stealth ([DEC-03](decisions/DEC-03-dirt-and-robots.md)), other fragment kinds and toxic values ([DEC-04](decisions/DEC-04-digestion-output.md)), drinking rules ([DEC-16](decisions/DEC-16-drinking-water.md)), belly crafting after the slice ([DEC-17](decisions/DEC-17-belly-crafting.md)), the "Look" reaction ([DEC-07](decisions/DEC-07-no-explicit-help.md)), recipe notebook and playtest fallbacks ([DEC-08](decisions/DEC-08-interface-elements.md)), core flash ([DEC-09](decisions/DEC-09-body-signals.md)), spit mass ([DEC-13](decisions/DEC-13-verb-hierarchy.md)), taste signs ([DEC-14](decisions/DEC-14-taste-output.md)), sounds ([DEC-15](decisions/DEC-15-slime-voice.md)).
-- Review items still open: see the [consistency review](reviews/gdd-consistency-review.md) (notably C7 cohesion merge, to prototype, C9 hunger, G4 taste input and risk, G12 threats and failure states).
-- Project questions (Q5 to Q19): see the [bible](../PROJECT_BIBLE.md#open-questions).
+- Review items still open are accepted risks, to settle in pre-production (user, 2026-12-07): see the [consistency review](reviews/gdd-consistency-review.md) (notably C7 cohesion merge, C9 hunger, G4 taste input and risk, G12 threats and failure states).
+- Project questions (Q6 to Q17): see the [bible](../PROJECT_BIBLE.md#open-questions).
 
 ## Glossary
 
@@ -322,7 +323,7 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 | Core | The emissive heart of the slime; colour = temperature, intensity = dirt, brief flash = event |
 | Core verbs | Aspirate, taste and digest |
 | Fragment | A memory revealed by digesting a story object |
-| Mass | The single resource: life, hunger, belly capacity, size and strength |
+| Mass | The main resource: life, hunger, belly capacity, size and strength |
 | Property | A tag on an object (hot, cold, humid, conductive, sticky, ...) that reacts by data rules |
 | Rest point | Where the slime saves, digests and rebuilds after a soft game over |
 | Substance | A liquid or powder, stored in reserve, spat and mixed |
@@ -333,7 +334,7 @@ Details specific to Unreal Engine 5.8 must be checked against Epic's documentati
 |---|---|
 | Pitch replaced by the user's pitch (tiny slime in a huge lab; aspirate, taste, digest; escape or understand origins) | Bible, confirmed (C2) |
 | Six verbs instead of three: aspirate, taste and digest as core; keep, spit and throw as secondary; spitting mass is the spit verb | [DEC-13](decisions/DEC-13-verb-hierarchy.md) |
-| Pillar 1 reads "the body is the dashboard"; pillar 4 "free to experiment" added | Bible (C4), [DEC-07](decisions/DEC-07-no-explicit-help.md) |
+| Pillar 1 reads "the body is the resource and the dashboard"; pillar 4 "free to experiment" added | Bible (C4), [DEC-07](decisions/DEC-07-no-explicit-help.md) |
 | Four states (frozen, gelatinous, hot liquid, burning) instead of liquid, frozen, vapor; vapor and vent flight removed; only hot liquid passes grids | [DEC-01](decisions/DEC-01-temperature-states.md) |
 | Body signals defined, with a brief core flash for events; hunger no longer makes the body dull | [DEC-09](decisions/DEC-09-body-signals.md) |
 | Dirt added as coating substances (mud insulates, soot dims the core), without suction penalty; robots out of the vertical slice; stealth set aside until the pre-production playtest | [DEC-03](decisions/DEC-03-dirt-and-robots.md) |

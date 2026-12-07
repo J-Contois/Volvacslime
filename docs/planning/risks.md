@@ -20,7 +20,7 @@
 | R6 | "No explicit help" makes puzzles unreadable | Medium | High | Diegetic clues; readability tests in T17 | level-designer |
 | R7 | Blueprint-only code hard to maintain | Medium | Medium | Conventions, reviews, C++ for hot paths if needed | unreal-engineer |
 | R8 | Binary asset conflicts in git; Git LFS unverified | Medium | Medium | T11 check; one owner per asset | build-engineer |
-| R9 | Deadlines and capacity unknown | High | High | Answer Q5 and Q6 | producer |
+| R9 | Deadlines and capacity unknown | High | High | Answer Q6 (Q5, the team, is answered) | producer |
 | R10 | Final animation, sound (including slime vocalisations, DEC-15) and music not available in time | Medium | Medium | Placeholders; early external brief (T18) | producer |
 | R11 | Pending config changes conflict with T3 | Low | Medium | T11 first | unreal-engineer |
 | R12 | Sheets v1 are a base to modify: modelling too early causes rework | High | Medium | T21 to T27 wait until the related decisions are settled; prototypes first | producer |
