@@ -18,6 +18,8 @@ import sys
 repo = pathlib.Path(__file__).resolve().parent.parent
 docs = repo / "docs"
 SKIP = {"templates", "reference"}
+# A bare table in French, kept without header so that Notion imports it as a database.
+TABLE_ONLY = docs / "planning" / "backlog.md"
 DOC_STATUS = {"Draft", "In review", "Approved", "Implemented", "Deprecated"}
 DECISION_STATUS = {"Open", "To confirm", "Agreed in principle", "Decided", "Superseded"}
 NAME = re.compile(r"^([a-z0-9]+(-[a-z0-9.]+)*\.md|README\.md|PROJECT_BIBLE\.md|DEC-\d\d-[a-z0-9-]+\.md)$")
@@ -40,13 +42,13 @@ def field(lines, name):
 
 def documents():
     for path in sorted(docs.rglob("*.md")):
-        if not SKIP & set(path.relative_to(docs).parts[:-1]):
+        if not SKIP & set(path.relative_to(docs).parts[:-1]) and path != TABLE_ONLY:
             yield path
 
 
 def main():
-    backlog = docs / "planning" / "backlog.md"
-    tickets = set(re.findall(r"^### (T\d+) - ", backlog.read_text(encoding="utf-8"), re.M)) if backlog.exists() else set()
+    ticket_file = docs / "planning" / "tickets.md"
+    tickets = set(re.findall(r"^### (T\d+) - ", ticket_file.read_text(encoding="utf-8"), re.M)) if ticket_file.exists() else set()
     decisions = {p.name[:6]: p for p in (docs / "design" / "decisions").glob("DEC-*.md")}
     count = 0
     for path in documents():

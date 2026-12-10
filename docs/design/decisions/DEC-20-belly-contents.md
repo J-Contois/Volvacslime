@@ -52,5 +52,5 @@ Do players understand that every object they see in the belly is one they aspira
 
 ## Impact
 - Documents: [GDD](../gdd.md), [character spec](../slime-character.md), [sheets review](../reviews/slime-sheets-v1-review.md), [decision log](README.md).
-- Backlog (producer): [backlog](../../planning/backlog.md) T21 still mentions the debris.
+- Backlog (producer): [backlog](../../planning/tickets.md) T21 still mentions the debris.
 - Art and rendering: the [asset sheet](../../assets/slime-specimen-asset-sheet.md) and the [rendering budget](../../techart/slime-prototype-rendering-budget.md) describe the debris; their owners update them and the prototype.

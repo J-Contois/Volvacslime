@@ -6,7 +6,7 @@
 | Owner | producer |
 | Last updated | 2026-12-10 |
 | Source of truth for | Project risks, their mitigation and owner |
-| Related | [Backlog](backlog.md), [roadmap](roadmap.md) |
+| Related | [Backlog](tickets.md), [roadmap](roadmap.md) |
 
 **Summary.** Twenty-two risks, two of them closed (R17, R20); the most urgent is the Block 1 demo due on 2026-12-18 (R22), then scope for a solo project without art or sound (R4), a calendar to 2027-05-07 with no margin (R9) and the cost of the Chaos and Substrate tech (R1, R2).
 

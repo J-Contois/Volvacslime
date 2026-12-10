@@ -1,4 +1,4 @@
-"""Mirror the backlog tickets to GitHub issues (one way: docs/planning/backlog.md stays the source of truth).
+"""Mirror the backlog tickets to GitHub issues (one way: docs/planning/tickets.md stays the source of truth).
 
 Usage (from anywhere):
   python Scripts/sync_github.py                 dry run: prints what would be created or updated, changes nothing
@@ -9,7 +9,7 @@ pushed, so the issue links resolve.
 
 Each ticket becomes the issue titled "TNN - <title>", found again by that prefix on later runs (no duplicates).
 The body holds the context, the acceptance criteria and a link to the backlog section; labels give the role,
-the size and the status. Tickets marked Done are closed. Edit tickets in backlog.md, never on GitHub.
+the size and the status. Tickets marked Done are closed. Edit tickets in tickets.md, never on GitHub.
 """
 import argparse
 import json
@@ -38,7 +38,7 @@ def labels_for(ticket):
 
 
 def body_for(ticket, repo_url, branch):
-    link = f"{repo_url}/blob/{branch}/docs/planning/backlog.md" if repo_url else "docs/planning/backlog.md"
+    link = f"{repo_url}/blob/{branch}/docs/planning/tickets.md" if repo_url else "docs/planning/tickets.md"
     criteria = "\n".join(f"- [ ] {c}" for c in ticket["criteria"]) or "- [ ] TODO(question)"
     return (f"Mirrored from [the backlog]({link}), the source of truth. Edit the ticket there, not here.\n\n"
             f"| Owner | Size | Status | Depends on | Waits for decision |\n|---|---|---|---|---|\n"

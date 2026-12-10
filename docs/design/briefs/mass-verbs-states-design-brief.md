@@ -6,7 +6,7 @@
 | Owner | game-designer |
 | Last updated | 2026-12-10 |
 | Source of truth for | Player-facing rules and tunables of mass, size, defeat, the six verbs and the temperature states |
-| Related | [Bible](../../PROJECT_BIBLE.md), GDD chapters [2](../gdd/02-core-gameplay.md), [5](../gdd/05-character.md), [6](../gdd/06-mechanics-and-systems.md) and [7](../gdd/07-world-and-levels.md), [decision log](../decisions/README.md), [DEC-29](../decisions/DEC-29-cage-exits.md), tickets T4, T5, T7, T30, T32 in the [backlog](../../planning/backlog.md) |
+| Related | [Bible](../../PROJECT_BIBLE.md), GDD chapters [2](../gdd/02-core-gameplay.md), [5](../gdd/05-character.md), [6](../gdd/06-mechanics-and-systems.md) and [7](../gdd/07-world-and-levels.md), [decision log](../decisions/README.md), [DEC-29](../decisions/DEC-29-cage-exits.md), tickets T4, T5, T7, T30, T32 in the [backlog](../../planning/tickets.md) |
 
 **Summary.** Mass is the slime's only resource: it sets the size step, what the belly holds, what the body weighs and when the slime is defeated. This brief turns the GDD into numbered, testable rules and data tunables for the cage prototypes (mass T4, verbs T5, built on the T30 architecture), the two cage exits decided on 2026-12-10 (DEC-29: swell at the trough, or melt under the heat lamp and pass the pipe grille) and the states (T7, hot liquid now needed in the cage). Only rules tagged with a decision are settled; every number is a starting point to prototype.
 

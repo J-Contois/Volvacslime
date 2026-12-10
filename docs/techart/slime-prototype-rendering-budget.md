@@ -6,7 +6,7 @@
 | Owner | technical-artist |
 | Last updated | 2026-12-09 |
 | Source of truth for | The provisional rendering budget of the disposable Specimen prototype, the rendering side of the T21 prerequisites, and the material, shader and lighting proposal for a version 2 |
-| Related | [Asset sheet](../assets/slime-specimen-asset-sheet.md) (mesh, shape, current Unreal materials), [showcase level](../levels/asset-showcase.md), [sheets review](../design/reviews/slime-sheets-v1-review.md), [character spec](../design/slime-character.md), [bible](../PROJECT_BIBLE.md), [backlog](../planning/backlog.md) (T1, T2, T21, T24), slime sheets 1 to 4 and 6 |
+| Related | [Asset sheet](../assets/slime-specimen-asset-sheet.md) (mesh, shape, current Unreal materials), [showcase level](../levels/asset-showcase.md), [sheets review](../design/reviews/slime-sheets-v1-review.md), [character spec](../design/slime-character.md), [bible](../PROJECT_BIBLE.md), [backlog](../planning/tickets.md) (T1, T2, T21, T24), slime sheets 1 to 4 and 6 |
 | Source path | Mesh files: see the [asset sheet](../assets/slime-specimen-asset-sheet.md); the only material texture is the disposable hybrid test texture, generated in the editor |
 | Export path | See the asset sheet |
 | Unreal path | /Game/_Volvacslime/Characters/SlimeSpecimen/ (version 1 mesh and prototype materials), /Game/_Volvacslime/Characters/SlimeSpecimen/V2/ (rebuilt mesh and stage 1 materials); folder convention: TODO(question) Q8 |

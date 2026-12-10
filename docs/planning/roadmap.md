@@ -6,7 +6,7 @@
 | Owner | producer |
 | Last updated | 2026-12-10 |
 | Source of truth for | Milestones, the three course-block deliveries and their calendar, the proposed cuts, the scope of the vertical slice as planned, the course-block mapping tables, the concept exit gate and the pre-production exit gate |
-| Related | [Bible](../PROJECT_BIBLE.md), [backlog](backlog.md) (to-do by course block), [risks](risks.md), [DEC-06](../design/decisions/DEC-06-duration-and-cuts.md), [DEC-10](../design/decisions/DEC-10-cage-and-phases.md), [DEC-29](../design/decisions/DEC-29-cage-exits.md) |
+| Related | [Bible](../PROJECT_BIBLE.md), [backlog](tickets.md) (to-do by course block), [risks](risks.md), [DEC-06](../design/decisions/DEC-06-duration-and-cuts.md), [DEC-10](../design/decisions/DEC-10-cage-and-phases.md), [DEC-29](../design/decisions/DEC-29-cage-exits.md) |
 
 **Summary.** The user presents three course blocks: Block 1 on 2026-12-18, Block 2 on a date still unknown between January and May 2027, Block 3 with the final delivery on 2027-05-07 at the earliest (user, 2026-12-10). Block 1 is a five-minute playable loop built in eight days from the current prototype ([DEC-30](../design/decisions/DEC-30-block-1-demo-loop.md)); the melt-and-grille exit and other items move after it. Blocks 2 and 3 fit by 2027-05-07 only with every proposed cut and no margin; Jalons 4 to 6 are undated.
 

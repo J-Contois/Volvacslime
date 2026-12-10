@@ -6,7 +6,7 @@
 | Owner | producer (the user decides the phase change) |
 | Last updated | 2026-12-07 |
 | Source of truth for | Whether the concept exit gate is met |
-| Related | [Roadmap](roadmap.md), [bible](../PROJECT_BIBLE.md), [backlog](backlog.md) T28, [risks](risks.md) |
+| Related | [Roadmap](roadmap.md), [bible](../PROJECT_BIBLE.md), [backlog](tickets.md) T28, [risks](risks.md) |
 
 **Summary.** APPROVE: every concept exit criterion was met, and the user moved the project to pre-production on 2026-12-07. The finding that matters most for what comes next is that deadlines are unknown (Q6), so pre-production cannot be scheduled yet.
 

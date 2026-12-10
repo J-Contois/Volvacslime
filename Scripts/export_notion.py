@@ -6,7 +6,7 @@ Owner: build-engineer. Source of truth: docs/ (see docs/README.md).
 Output, generated and git-ignored (never edit by hand):
   exports/notion/pages/       every markdown document of docs/, folders kept,
                               file named after the document title  -> Notion: Import > Text & Markdown
-  exports/notion/databases/   Tickets, Risks, Milestones, Decisions -> Notion: Import > CSV
+  exports/notion/databases/   Backlog, Tickets, Risks, Milestones, Decisions -> Notion: Import > CSV
 """
 import csv
 import os
@@ -72,9 +72,9 @@ def title_of(path):
 
 
 def parse_tickets():
-    """Tickets of docs/planning/backlog.md as dicts (also used by Scripts/sync_github.py)."""
+    """Tickets of docs/planning/tickets.md as dicts (also used by Scripts/sync_github.py)."""
     found = []
-    for block in re.split(r"\n(?=### T\d+ - )", read("planning/backlog.md"))[1:]:
+    for block in re.split(r"\n(?=### T\d+ - )", read("planning/tickets.md"))[1:]:
         lines = block.splitlines()
         tid, name = re.match(r"### (T\d+) - (.*)", lines[0]).groups()
         row = next(l for l in lines if l.startswith("|") and not l.startswith(("| Owner", "|---")))
@@ -121,6 +121,8 @@ def main():
         dest.write_text(fix_links(src.read_text(encoding="utf-8"), src), encoding="utf-8", newline="")
         print(f"pages/{dest.relative_to(pages).as_posix()}")
 
+    write_csv("Backlog.csv", ["Task ID", "Task Name", "Type", "Sprint", "Priority", "Size", "Status", "Owner",
+                              "Support Owner", "Epic"], table(read("planning/backlog.md"), "| Task ID"))
     tickets()
     write_csv("Risks.csv", ["Name", "ID", "Probability", "Impact", "Mitigation", "Owner"],
               [[f"{r[0]} - {r[1]}", *r[:1], *r[2:]] for r in table(read("planning/risks.md"), "| Id | Risk")])

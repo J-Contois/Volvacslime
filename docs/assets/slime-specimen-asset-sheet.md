@@ -6,7 +6,7 @@
 | Owner | blender-artist |
 | Last updated | 2026-12-08 |
 | Source of truth for | How the DISPOSABLE PROTOTYPE base mesh of the slime "Specimen" is built and what it costs, and the proposed production plan of the full rebuild |
-| Related | [Character spec](../design/slime-character.md), [sheets review](../design/reviews/slime-sheets-v1-review.md), [rendering budget](../techart/slime-prototype-rendering-budget.md), [world scale decision](../design/decisions/DEC-12-world-scale-and-slime-size.md), [backlog](../planning/backlog.md) (T21, then T22, T23, T24) |
+| Related | [Character spec](../design/slime-character.md), [sheets review](../design/reviews/slime-sheets-v1-review.md), [rendering budget](../techart/slime-prototype-rendering-budget.md), [world scale decision](../design/decisions/DEC-12-world-scale-and-slime-size.md), [backlog](../planning/tickets.md) (T21, then T22, T23, T24) |
 | Source path | Art/Source/Slime/SK_Slime_Specimen_Proto_v03.blend (final; v01 and v02 are earlier iterations) |
 | Export path | Art/Export/Slime/SM_Slime_Specimen_Proto_v01.fbx (export version 1, made from source v03) |
 | Unreal path | /Game/_Volvacslime/Characters/SlimeSpecimen/SM_Slime_Specimen_Proto (imported; the old test mesh in /Game/_Volvacslime/Characters/Slime is not touched); placed in slot S01 of Lvl_AssetShowcase (docs/levels/asset-showcase.md); general naming rules still open: TODO(question) Q8 |
@@ -336,7 +336,7 @@ Grow and shrink only deform the body; the engine applies the step scale. The she
 
 ### What agents cannot do at final quality
 
-- **Final animation is human work** ([T18](../planning/backlog.md)): agents deliver scripted block-outs whose timing, weight and appeal are not final, and they cannot judge motion as a person does.
+- **Final animation is human work** ([T18](../planning/tickets.md)): agents deliver scripted block-outs whose timing, weight and appeal are not final, and they cannot judge motion as a person does.
 - The soft hand-drawn finish and ink outline of sheet 1, and the Cycles light behaviour of sheet 2, are approximated, not reproduced.
 - No sound is produced, only slots for it.
 - Gameplay integration (states, mass, verbs) stays in T4, T5, T7 and T26.

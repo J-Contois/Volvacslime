@@ -14,7 +14,7 @@
 1. [`PROJECT_BIBLE.md`](PROJECT_BIBLE.md): phase, pitch, pillars, scope, budgets, conventions, open questions. It wins over every other document.
 2. [`design/gdd.md`](design/gdd.md): the current design of the whole game.
 3. [`design/decisions/README.md`](design/decisions/README.md): every design decision and its status.
-4. [`planning/backlog.md`](planning/backlog.md): what is being built next.
+4. [`planning/backlog.md`](planning/backlog.md): the task table by sprint (in French, importable into Notion), and [`planning/tickets.md`](planning/tickets.md): the detail of the tickets.
 
 ## Map
 
@@ -33,7 +33,7 @@
 | `techart/` | technical-artist | Asset sheets for materials, VFX, lighting; rendering cost reports | [asset-sheet](templates/asset-sheet.md) |
 | `qa/` | qa-engineer | Test plans, bug reports, test pass and playtest reports | [test-plan](templates/test-plan.md), [bug-report](templates/bug-report.md), [test-pass-report](templates/test-pass-report.md), [playtest-report](templates/playtest-report.md) |
 | `ideas/` | idea-scout | Idea batches and the user's decisions | [idea-batch](templates/idea-batch.md) |
-| `planning/` | producer | `roadmap.md`, `backlog.md`, `risks.md`, phase gate reviews, external briefs | [external-brief](templates/external-brief.md), [review-report](templates/review-report.md) |
+| `planning/` | producer | `roadmap.md`, `backlog.md` (task table only, in French), `tickets.md`, `risks.md`, phase gate reviews, external briefs | [external-brief](templates/external-brief.md), [review-report](templates/review-report.md) |
 | `knowledge/` | technical-writer (build-engineer for build docs) | Architecture, onboarding, repository overview, changelog | [knowledge-page](templates/knowledge-page.md) |
 | `release/` | build-engineer | Release checklists | [release-checklist](templates/release-checklist.md) |
 | `audio/` | audio-designer | Audio specs, mixing notes, briefs for composers and sound designers | [external-brief](templates/external-brief.md) |
@@ -85,4 +85,4 @@ Edit the documents here, run the script, then import again.
 
 ## GitHub issues (prepared, not active)
 
-`python Scripts/sync_github.py` shows how the backlog tickets would be mirrored to GitHub issues (one way: `planning/backlog.md` stays the source). Nothing is created until the user approves `--apply`, which needs the GitHub CLI and `docs/` pushed to GitHub.
+`python Scripts/sync_github.py` shows how the backlog tickets would be mirrored to GitHub issues (one way: `planning/tickets.md` stays the source). Nothing is created until the user approves `--apply`, which needs the GitHub CLI and `docs/` pushed to GitHub.
