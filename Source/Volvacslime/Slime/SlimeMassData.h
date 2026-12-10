@@ -48,6 +48,18 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size", meta = (ClampMin = "0.05"))
 	float TransitionTime = 0.8f;
 
+	/** Mass gained per second while drinking, in kg. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Drink", meta = (ClampMin = "0"))
+	float DrinkMassPerSecond = 0.25f;
+
+	/** Mass lost each time the slime spits some of itself out, in kg. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Drink", meta = (ClampMin = "0"))
+	float SpitMassAmount = 0.5f;
+
+	/** Spitting never takes the slime below this mass, in kg. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Drink", meta = (ClampMin = "0"))
+	float SpitMassMinimumRemaining = 1.f;
+
 	/** Walk speed ratio when the total weight (body and kept objects) reaches the maximum mass. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Weight", meta = (ClampMin = "0.1", ClampMax = "1"))
 	float MinSpeedRatio = 0.5f;

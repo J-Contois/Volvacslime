@@ -58,6 +58,9 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Slime|Mass")
 	ESlimeSize GetSize() const { return static_cast<ESlimeSize>(Step); }
 
+	/** Tuning values in use. */
+	const USlimeMassData& GetData() const;
+
 	/** Step reached for a given mass, starting from the current step (applies the hysteresis). */
 	static int32 ComputeStep(const USlimeMassData& Data, float InMass, int32 CurrentStep);
 
@@ -78,7 +81,6 @@ protected:
 	TObjectPtr<USlimeMassData> Data;
 
 private:
-	const USlimeMassData& GetData() const;
 	void UpdateTargets();
 	void ApplyScale(float NewScale);
 	void ApplyWeightRatios();
