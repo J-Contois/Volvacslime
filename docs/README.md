@@ -4,7 +4,7 @@
 |---|---|
 | Status | Approved |
 | Owner | technical-writer |
-| Last updated | 2026-11-13 |
+| Last updated | 2026-12-09 |
 | Source of truth for | Where each document lives, who owns it, and how documents are written |
 
 **Summary.** The repository is the source of truth for every technical document. Notion receives a copy that the user imports by hand from `exports/notion/`. Each folder has one owner role; other roles ask the owner (through the studio lead) instead of editing.
@@ -22,7 +22,7 @@
 |---|---|---|---|
 | `PROJECT_BIBLE.md` | producer | Project bible | (single file) |
 | `reference/` | user (read-only for agents) | User material kept as received: GDD source, its markdown conversion, slime sheets | none |
-| `design/gdd.md` | game-designer | Living game design document: the original GDD with every decided choice applied, plus the glossary; updated in the same run as any decision or brief change | [gdd](templates/gdd.md) |
+| `design/gdd.md`, `design/gdd/` | game-designer | Living game design document: `gdd.md` is the index, `gdd/` holds one file per chapter (the original GDD with every decided choice applied, plus the glossary and the changes); updated in the same run as any decision or brief change | [gdd](templates/gdd.md) |
 | `design/slime-character.md` | game-designer | Character spec from the slime sheets | (single file) |
 | `design/briefs/` | game-designer | Design briefs, one per feature | [design-brief](templates/design-brief.md) |
 | `design/decisions/` | game-designer records, the user decides | Decision records `DEC-NN-<topic>.md` and the decision log | [decision-record](templates/decision-record.md) |

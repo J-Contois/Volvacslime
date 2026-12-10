@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft |
 | Owner | producer |
-| Last updated | 2026-12-07 |
+| Last updated | 2026-12-10 |
 | Source of truth for | Phase, pitch, pillars, audience, platform, team, budgets, conventions and open project questions |
 | Related | [Documentation index](README.md), [decision log](design/decisions/README.md), [GDD](design/gdd.md), [roadmap](planning/roadmap.md) |
 
@@ -19,9 +19,9 @@ Content tags: **confirmed** (validated by the user), **proposed** (to decide), *
 | First work | Then |
 |---|---|
 | Hardware target and budgets (T2), design brief on mass, verbs and states (T10), repository conventions and Git LFS (T11) | Prototype mass and size, the verbs, states, reactions and dirt (T4, T5, T7 to T9) |
-| School deadlines (Q6), needed to date the milestones | Cage greybox, first version of the vertical slice ([DEC-10](design/decisions/DEC-10-cage-and-phases.md), T13) |
+| School deadlines (Q6), needed to date the milestones | Greybox of the central lab room with the cage on a table (the cage is only the spawn point), first version of the vertical slice and the whole slice until the first playtest, with the other rooms as candidates scoped after it ([DEC-10](design/decisions/DEC-10-cage-and-phases.md), [DEC-29](design/decisions/DEC-29-cage-exits.md), T13) |
 
-Slime production from the sheets (T22 to T27) stays scheduled later.
+On 2026-12-08 the user asked for a full rebuild of the slime from the sheets, with animations, as a staged and disposable prototype ([production plan](assets/slime-specimen-asset-sheet.md#production-plan-full-rebuild-proposed)). Only stage 1 (rest mesh and materials, T21) is approved for now; the later stages and the other slime production tickets (T22 to T27) wait for the user. This is not a phase change.
 
 ## Pitch
 
@@ -90,5 +90,6 @@ Design questions are tracked as decisions in the [decision log](design/decisions
 | Q8 | Art direction conventions and naming: "Specimen" look rules, folder and asset naming | Open |
 | Q10 | Git LFS for `.uasset`, `.umap`, `.blend` and textures? (the GDD requires versioning from day one) | Open (T11) |
 | Q17 | "Build": assembly by sticking and freezing, or base customization? | Open (DEC-06 cuts build by assembly first but does not say what "build" covers) |
+| Q22 | Stray as a reference: GDD chapter 3 cites it, but it is not in the confirmed reference list above; add it, or drop it from the GDD? | Open, awaiting the user (review N23, U10) |
 
 Closed here: Q9 (see Documentation), Q11 (the pending config changes were the editor agent setup, committed 2026-11-13), Q21 (the slime mesh in `Characters/Slime` is a test, see Phase), Q18 (creator: [DEC-18](design/decisions/DEC-18-creator-presence.md); slime: [DEC-15](design/decisions/DEC-15-slime-voice.md)). Also closed: Q5 (team, see above) and Q19 (title "Volvacslime" confirmed; the living GDD is version 1.0). Moved to the decision log: Q12 (DEC-05), Q13 (DEC-06), Q14 (DEC-07), Q15 (DEC-08), Q16 (DEC-09), Q20 (DEC-10).

@@ -5,7 +5,7 @@
 | Status | Decided |
 | Decided by | user, 2026-11-13 (size model) and 2026-12-07 (one body scaled) |
 | Owner | game-designer |
-| Last updated | 2026-12-07 |
+| Last updated | 2026-12-10 |
 | Related | [GDD](../gdd.md) sections 3, 5 and 10, [sheets review](../reviews/slime-sheets-v1-review.md) choice 2, review items D3, D4, N7; tickets T4, T14, T21, T22, T26, T27 |
 
 **Summary.** The slime's mass stays continuous and drives a slight visible swell inside the current size step; the size that decides what fits changes only at step thresholds, with hysteresis. The vertical slice uses three steps (small, normal, large) made of one body scaled uniformly; the five sheet steps remain values to tune later.
@@ -33,6 +33,7 @@ Content tags: the model is confirmed; step values, thresholds, hysteresis and sw
 - Mass thresholds, after the cage measurement (T27). The step sizes and the world scale are set by [DEC-12](DEC-12-world-scale-and-slime-size.md) (decided, 2026-11-14).
 - Hysteresis width and swell amplitude: to prototype.
 - Whether different proportions per step are wanted later, by bones (T22).
+- Proposed exception to rule 5, needed by the cage exit by swelling ([DEC-29](DEC-29-cage-exits.md), user 2026-12-10): growth blocked only by growth-breakable objects whose `GrowthBreakStep` is at or below the target step happens and breaks them; any other blocked growth is still refused ([brief](../briefs/mass-verbs-states-design-brief.md) rule 50). To decide.
 - Which of the five sheet steps the three slice steps map to: answered in [DEC-12](DEC-12-world-scale-and-slime-size.md), x0.5, x1 and x1.5 (12, 24 and 36 cm).
 
 ## Options considered
@@ -47,7 +48,7 @@ Content tags: the model is confirmed; step values, thresholds, hysteresis and sw
 Not applicable: decided by the user, who chose the recommended option C with three steps for the vertical slice. It serves pillar 1 (mass always readable) and pillar 4 (predictable thresholds, so experimenting is not frustrating).
 
 ## Parameters
-`SizeStepScales` (initial from sheet 3: 0.5, 1, 1.5, 2, 2.5; the slice uses three of them, TODO), `SizeStepMassThresholds` (TODO), `SizeStepHysteresis` (TODO), `SizeStepTransitionTime` (0.8 s, sheet 6), `InStepScaleVariation` (TODO).
+`SizeStepScales` (0.5, 1, 1.5 for the slice steps, x2 and x2.5 later; see the parameters of [DEC-12](DEC-12-world-scale-and-slime-size.md)), `SizeStepMassThresholds` (TODO), `SizeStepHysteresis` (TODO), `SizeStepTransitionTime` (0.8 s, sheet 6), `InStepScaleVariation` (TODO).
 
 ## Playtest question
 Does the player know, before trying, whether the slime will fit through an opening?
