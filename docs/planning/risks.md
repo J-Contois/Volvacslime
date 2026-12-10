@@ -8,7 +8,7 @@
 | Source of truth for | Project risks, their mitigation and owner |
 | Related | [Backlog](backlog.md), [roadmap](roadmap.md) |
 
-**Summary.** Twenty-one risks, two of them closed (R17, R20); the highest are scope for a solo project without art or sound (R4), unknown deadlines (R9), the cost of the Chaos and Substrate tech (R1, R2) and, since the cage exits of DEC-29, building the hot liquid state early (R18).
+**Summary.** Twenty-one risks, two of them closed (R17, R20); the highest are scope for a solo project without art or sound (R4), the 2027-05-07 delivery that cannot hold the three course blocks (R9), the cost of the Chaos and Substrate tech (R1, R2) and, since the cage exits of DEC-29, building the hot liquid state early (R18).
 
 | Id | Risk | Probability | Impact | Mitigation | Owner |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | R6 | "No explicit help" makes puzzles unreadable | Medium | High | Diegetic clues; simple cage, tutorial by discovery from the lab room on, with no explicit help (DEC-07, DEC-21, DEC-29); readability tests in T17 | level-designer |
 | R7 | Blueprint-only code hard to maintain | Medium | Medium | Conventions, reviews, C++ for hot paths if needed | unreal-engineer |
 | R8 | Binary asset conflicts in git; Git LFS unverified | Medium | Medium | T11 check; one owner per asset | build-engineer |
-| R9 | Deadlines and capacity unknown | High | High | Answer Q6 (Q5, the team, is answered) | producer |
+| R9 | The 2027-05-07 delivery cannot hold the three course blocks: at backlog sizes and 70 percent load only Block 1 fits, with Sprint 10 near 90 percent | High | High | Proposed cuts in the [roadmap](roadmap.md) (T31 reduced, T12 folded into T32, T14 reduced, one T15 pass, Blocks 2 and 3 after the delivery); answer Q6 (other school dates, weekly capacity); re-plan at the end of each sprint | producer |
 | R10 | Final animation, sound (including slime vocalisations, DEC-15) and music not available in time | Medium | Medium | Placeholders; early external brief (T18); no music in the cage (DEC-23), music for later rooms undecided | producer |
 | R11 | Pending config changes conflict with T3 | Low | Medium | T11 first | unreal-engineer |
 | R12 | Sheets v1 are a base to modify: modelling too early causes rework | High | Medium | Rebuild opened stage by stage at the user's request (stage 1 only, T21), disposable; later stages and T22 to T27 wait for the user | producer |

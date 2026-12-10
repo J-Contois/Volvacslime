@@ -19,7 +19,7 @@ Content tags: **confirmed** (validated by the user), **proposed** (to decide), *
 | First work | Then |
 |---|---|
 | Hardware target and budgets (T2), design brief on mass, verbs and states (T10), repository conventions and Git LFS (T11) | Prototype mass and size, the verbs, states, reactions and dirt (T4, T5, T7 to T9) |
-| School deadlines (Q6), needed to date the milestones | Greybox of the central lab room with the cage on a table (the cage is only the spawn point), first version of the vertical slice and the whole slice until the first playtest, with the other rooms as candidates scoped after it ([DEC-10](design/decisions/DEC-10-cage-and-phases.md), [DEC-29](design/decisions/DEC-29-cage-exits.md), T13) |
+| Other school dates (Q6); the final delivery is 2027-05-07 at the earliest | Greybox of the central lab room with the cage on a table (the cage is only the spawn point), first version of the vertical slice and the whole slice until the first playtest, with the other rooms as candidates scoped after it ([DEC-10](design/decisions/DEC-10-cage-and-phases.md), [DEC-29](design/decisions/DEC-29-cage-exits.md), T13) |
 
 On 2026-12-08 the user asked for a full rebuild of the slime from the sheets, with animations, as a staged and disposable prototype ([production plan](assets/slime-specimen-asset-sheet.md#production-plan-full-rebuild-proposed)). Only stage 1 (rest mesh and materials, T21) is approved for now; the later stages and the other slime production tickets (T22 to T27) wait for the user. This is not a phase change.
 
@@ -58,7 +58,7 @@ Any idea that serves none of the pillars is rejected or parked.
 | Topic | Value |
 |---|---|
 | Team | One person (Blueprint and C++, no 2D or 3D art, animation or sound skills), helped by AI agents and validating everything; sound and finishing by the user, free libraries or outside help if needed (confirmed, 2026-12-07). Academic "fil rouge" project |
-| Deadlines | TODO(question) Q6. The GDD sets no durations |
+| Deadlines | Final school delivery on 2027-05-07 at the earliest (user, 2026-12-10); the other school dates are TODO(question) Q6. Sprint calendar and proposed cuts in the [roadmap](planning/roadmap.md) |
 | Budgets | Frame time, memory, triangles, texture size, build size: TODO(question) Q7 (ticket T2) |
 | Duration | Ceiling of 3 to 4 hours, decided, with a fixed cut order and a later review of the ceiling ([DEC-06](design/decisions/DEC-06-duration-and-cuts.md)) |
 
@@ -85,7 +85,7 @@ Design questions are tracked as decisions in the [decision log](design/decisions
 
 | # | Question | Status |
 |---|---|---|
-| Q6 | Deadlines: school milestones, jury, final delivery | Open |
+| Q6 | Deadlines: school milestones and jury (final delivery 2027-05-07 at the earliest, user 2026-12-10), and weekly capacity | Open |
 | Q7 | Budgets and minimum hardware | Open (T2) |
 | Q8 | Art direction conventions and naming: "Specimen" look rules, folder and asset naming | Open |
 | Q10 | Git LFS for `.uasset`, `.umap`, `.blend` and textures? (the GDD requires versioning from day one) | Open (T11) |

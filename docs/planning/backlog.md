@@ -14,7 +14,7 @@ Ticket format: a heading `TNN - Title`, one table row (Owner, Size, Status, Depe
 
 ## To-do by course block
 
-Order inside a block is the work order; each block's tickets can start as soon as their dependencies are done, so blocks overlap. School dates are unknown (Q6, B1): sizes only, planned at about 70 percent load ([roadmap](roadmap.md)). Every block keeps its evidence for the school in `docs/` (captures and numbers) and the agent prompts in the studio log.
+Order inside a block is the work order; each block's tickets can start as soon as their dependencies are done, so blocks overlap. The final delivery is 2027-05-07 at the earliest; the other school dates are unknown (Q6, B1). Sprints, dates and the proposed cuts for that delivery are in the [roadmap](roadmap.md), planned at about 70 percent load; T30 is approved before T4 starts. Every block keeps its evidence for the school in `docs/` (captures and numbers) and the agent prompts in the studio log.
 
 ### Block 0 - Cross-cutting prerequisites
 
@@ -115,7 +115,7 @@ From the [completeness review](../design/reviews/gdd-completeness-review.md#verd
 | 5 | Music in the rooms after the cage (the cage has none, DEC-23) | T18 music part, T43 later rooms | Before T18 is sent |
 | 7 | The C++ and Blueprint split | T30 proposes it; T4, T31, T5 wait for the user's approval of T30 | After T30 |
 | 8 | Target hardware (Q7) | T2, then T3, T34, T35, T38 | Before T2 closes |
-| 9 | The three school dates (B1, Q6) | Roadmap dates and the order of demos | Before dates are set |
+| 9 | The Block 2 and Block 3 school dates and weekly capacity (B1, Q6); final delivery 2027-05-07 at the earliest | Confirming the proposed cuts and dating Jalons 3 to 6 | Before Sprint 4 |
 | 11 | Movement rules: jump by step, climbing, fall damage, pushing, speed and jump formulas (G14; the owner proposes, the user validates; that kept weight slows the slime is answered above) | T4, T10 tunables, T13 route down from the table | Before T13 closes |
 | 15 | The other proposed rules of DEC-29: growth breaks the cage as an exception to DEC-02, the lamp never burns, the liquid lasts the way, trough as evident exit | T32, T45 | Before T45 and T32 start |
 | 16 | Where the pipe ends (on the table or lower), its length and the longest way from the beam to the grille | T13, T27 | Before T13 closes |
@@ -332,7 +332,7 @@ Concept (closed on 2026-12-07): T6, T20 and T28 are done; T21 was done as a user
 - **Context:** gameplay changes need QA before a milestone closes.
 - **Acceptance criteria:**
   - [ ] Test plan in `docs/qa/` covering mass, the six verbs, states and reactions, dirt, camera and destruction.
-  - [ ] One test pass report per milestone M2 to M4, with bugs filed.
+  - [ ] One test pass report per demo milestone (M2 for the Block 1 demo, then M3 for the Block 2 and Block 3 demos), with bugs filed; M2 has a single pass (proposed cut).
 
 ### T16 - Build baseline (Windows)
 
@@ -561,7 +561,7 @@ Created on 2026-12-09 from the [completeness review](../design/reviews/gdd-compl
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| producer with unreal-engineer | S | Backlog | T32, T14, T15, T16 | School date (Q6) |
+| producer with unreal-engineer | S | Backlog | T32, T14, T15, T16 | - (Sprint 10, delivered on 2027-05-07) |
 
 - **Context:** culminating deliverable of course Block 1.
 - **Acceptance criteria:**
@@ -713,5 +713,5 @@ Created on 2026-12-09 from the [completeness review](../design/reviews/gdd-compl
 ## GitHub setup (to create after approval)
 
 - **Labels:** `role:design`, `role:level`, `role:unreal`, `role:build`, `role:art`, `role:techart`, `role:qa`, `role:docs`, `role:marketing`, `owner:human`, `idea`, `bug`, `severity:blocker`, `severity:major`, `severity:minor`, `size:S`, `size:M`, `size:L`, `prio:1`, `prio:2`, `prio:3`, `blocked`, `needs-design`.
-- **Milestones:** as in the [roadmap](roadmap.md) (dates TODO).
+- **Milestones:** as in the [roadmap](roadmap.md) (M1 and M2 dated; M3 to M6 undated).
 - Existing issues, milestones and PRs were not read: duplicates not checked.
