@@ -2,9 +2,9 @@
 |---|---|---|---|---|---|---|---|---|---|
 | TK-0001 | Le joueur démarre dans la cage, sans texte de debug à l'écran | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | Socle technique cœur MVP |
 | TK-0002 | Le jeu se lance en dehors d'Unreal (premier build Windows d'essai) | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | Socle technique cœur MVP |
-| TK-0003 | Le slime a une masse qui détermine sa taille : petit, normal ou grand (composant C++) | Dev | Sprint 1 | P0 | S | Backlog | Dev BP/Gameplay | IA | Socle technique cœur MVP |
+| TK-0003 | Le slime a une masse qui détermine sa taille : petit, normal ou grand (composant C++) | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Socle technique cœur MVP |
 | TK-0004 | Le joueur dispose d'une touche pour aspirer, cracher, lancer et boire | Dev | Sprint 1 | P0 | XS | En cours | Dev BP/Gameplay | IA | Socle technique cœur MVP |
-| TK-0005 | Le slime grossit ou rétrécit à vue d'œil, et ralentit quand il est chargé | Dev | Sprint 1 | P0 | S | Backlog | Dev BP/Gameplay | IA | Boucle de gameplay |
+| TK-0005 | Le slime grossit ou rétrécit à vue d'œil, et ralentit quand il est chargé | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0006 | Le joueur boit à l'abreuvoir pour grossir et recrache de la masse pour rétrécir | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0007 | Le joueur aspire l'objet visé et le garde dans son ventre, jamais à travers un mur | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0008 | Le joueur recrache ou lance un objet gardé là où il vise | Dev | Sprint 1 | P0 | XS | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
