@@ -11,6 +11,7 @@
 #include "Slime/SlimeMassData.h"
 
 const FName USlimeDrinkComponent::WaterSourceTag(TEXT("WaterSource"));
+const FName USlimeDrinkComponent::BodyTag(TEXT("SlimeBody"));
 
 USlimeDrinkComponent::USlimeDrinkComponent()
 {
@@ -22,26 +23,57 @@ void USlimeDrinkComponent::BeginPlay()
 {
 	Super::BeginPlay();
 	MassComponent = GetOwner()->FindComponentByClass<USlimeMassComponent>();
+	Body = GetOwner()->FindComponentByTag<USceneComponent>(BodyTag);
+	if (Body)
+	{
+		BodyBaseScale = Body->GetRelativeScale3D();
+	}
 }
 
 void USlimeDrinkComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* ThisTickFunction)
 {
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
-	if (MassComponent && IsWaterInReach())
+	// A full slime stops drinking, so the pulse stops too.
+	const bool bIsDrinking = bButtonHeld && MassComponent
+		&& MassComponent->GetMass() < MassComponent->GetData().MaxMass
+		&& IsWaterInReach();
+	if (bIsDrinking)
 	{
 		MassComponent->AddMass(MassComponent->GetData().DrinkMassPerSecond * DeltaTime);
+	}
+
+	ApplyPulse(DeltaTime, bIsDrinking);
+
+	if (!bButtonHeld && PulseWeight <= 0.f)
+	{
+		SetComponentTickEnabled(false);
 	}
 }
 
 void USlimeDrinkComponent::StartDrinking()
 {
+	bButtonHeld = true;
 	SetComponentTickEnabled(true);
 }
 
 void USlimeDrinkComponent::StopDrinking()
 {
-	SetComponentTickEnabled(false);
+	// The tick stops by itself once the pulse has faded out.
+	bButtonHeld = false;
+}
+
+void USlimeDrinkComponent::ApplyPulse(float DeltaTime, bool bIsDrinking)
+{
+	PulseWeight = FMath::FInterpConstantTo(PulseWeight, bIsDrinking ? 1.f : 0.f, DeltaTime, 1.f / PulseFadeTime);
+	PulsePhase = PulseWeight > 0.f ? FMath::Fmod(PulsePhase + DeltaTime * PulsesPerSecond * UE_TWO_PI, UE_TWO_PI) : 0.f;
+
+	if (Body)
+	{
+		// Squash and stretch: taller means narrower. Only the visible body moves, not the collision.
+		const float Wave = FMath::Sin(PulsePhase) * PulseStrength * PulseWeight;
+		Body->SetRelativeScale3D(BodyBaseScale * FVector(1.f - Wave * 0.5f, 1.f - Wave * 0.5f, 1.f + Wave));
+	}
 }
 
 bool USlimeDrinkComponent::SpitMass()

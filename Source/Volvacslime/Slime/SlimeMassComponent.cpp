@@ -136,18 +136,9 @@ int32 USlimeMassComponent::ComputeStep(const USlimeMassData& InData, float InMas
 	return Result;
 }
 
-float USlimeMassComponent::ComputeScale(const USlimeMassData& InData, float InMass, int32 InStep)
+float USlimeMassComponent::ComputeScale(const USlimeMassData& InData, float InMass)
 {
-	if (!InData.StepScales.IsValidIndex(InStep))
-	{
-		return 1.f;
-	}
-
-	const float Low = InData.StepThresholds.IsValidIndex(InStep - 1) ? InData.StepThresholds[InStep - 1] : InData.MinMass;
-	const float High = InData.StepThresholds.IsValidIndex(InStep) ? InData.StepThresholds[InStep] : InData.MaxMass;
-	const float Alpha = FMath::GetRangePct(Low, High, InMass);
-	const float Swell = FMath::Lerp(-InData.InStepScaleVariation, InData.InStepScaleVariation, FMath::Clamp(Alpha, 0.f, 1.f));
-	return InData.StepScales[InStep] * (1.f + Swell);
+	return InData.ScaleByMass.GetRichCurveConst()->Eval(InMass, 1.f);
 }
 
 const USlimeMassData& USlimeMassComponent::GetData() const
@@ -158,7 +149,7 @@ const USlimeMassData& USlimeMassComponent::GetData() const
 void USlimeMassComponent::UpdateTargets()
 {
 	const USlimeMassData& Tuning = GetData();
-	TargetScale = ComputeScale(Tuning, Mass, Step);
+	TargetScale = ComputeScale(Tuning, Mass);
 	// Load goes from 0 (start weight or lighter) to 1 (maximum mass or heavier).
 	TargetLoad = FMath::Clamp(FMath::GetRangePct(Tuning.StartMass, Tuning.MaxMass, GetTotalWeight()), 0.f, 1.f);
 	SetComponentTickEnabled(true);

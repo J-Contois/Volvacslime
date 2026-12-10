@@ -12,7 +12,7 @@
 | Id | Topic | Status | Decided | Current answer |
 |---|---|---|---|---|
 | [DEC-01](DEC-01-temperature-states.md) | Temperature states | Decided | 2026-11-10, 2026-12-10 | Four sheet states (frozen, gelatinous, hot liquid, burning); vapor dropped; a state lasts by how far the temperature went, shown by the core colour |
-| [DEC-02](DEC-02-size-model.md) | Size model | Decided | 2026-11-13, 2026-12-07 | Hybrid: continuous mass with a slight swell, 3 size steps for the slice made of one body scaled uniformly |
+| [DEC-02](DEC-02-size-model.md) | Size model | Decided | 2026-11-13, 2026-12-07, 2026-12-10 | Hybrid: continuous mass and body scale, 3 size steps for gameplay rules in the slice, one body scaled uniformly |
 | [DEC-03](DEC-03-dirt-and-robots.md) | Dirt and robots | Decided | 2026-11-10, 2026-12-07 | Coatings as substances (mud insulates, soot dims the core), washed in water or by melting; no suction penalty; no robots in the slice; stealth set aside until the pre-production playtest |
 | [DEC-04](DEC-04-digestion-output.md) | Digestion output | Decided | 2026-12-07, 2026-12-09 | Mass (toxic removes it) plus at most one bonus; metal and glass not digestible; slice: mass and 1 to 3 fragments per room (sentence, diagram, photo, badge or access card; no voice); temporary properties later |
 | [DEC-05](DEC-05-tone.md) | Tone | Decided | 2026-11-10 | Unsettling and poetic world, attaching but not cute creature |

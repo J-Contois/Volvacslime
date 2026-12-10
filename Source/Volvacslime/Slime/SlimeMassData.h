@@ -3,6 +3,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Curves/CurveFloat.h"
 #include "Engine/DataAsset.h"
 #include "SlimeMassData.generated.h"
 
@@ -16,6 +17,17 @@ class VOLVACSLIME_API USlimeMassData : public UDataAsset
 	GENERATED_BODY()
 
 public:
+	USlimeMassData()
+	{
+		// The three sizes of DEC-12 (x0.5, x1, x1.5) at 1, 3 and 5 kg, linear in between.
+		FRichCurve* Curve = ScaleByMass.GetRichCurve();
+		Curve->AddKey(0.5f, 0.45f);
+		Curve->AddKey(1.f, 0.5f);
+		Curve->AddKey(3.f, 1.f);
+		Curve->AddKey(5.f, 1.5f);
+		Curve->AddKey(8.f, 1.6f);
+	}
+
 	/** Lowest mass the slime can have, in kg. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Mass", meta = (ClampMin = "0"))
 	float MinMass = 0.5f;
@@ -28,21 +40,17 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Mass", meta = (ClampMin = "0"))
 	float StartMass = 3.f;
 
-	/** Mass at which the slime reaches the normal step, then the large step. */
+	/** Body scale for a given mass (kg). The scale follows the mass continuously. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size")
+	FRuntimeFloatCurve ScaleByMass;
+
+	/** Mass at which the slime reaches the normal step, then the large step. Steps drive gameplay rules. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size")
 	TArray<float> StepThresholds = { 2.f, 4.f };
 
-	/** Body scale of each step: small, normal, large. One more entry than the thresholds. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size")
-	TArray<float> StepScales = { 0.5f, 1.f, 1.5f };
-
-	/** The slime only shrinks a step below the threshold minus this ratio, so it never flickers. */
+	/** The slime only goes down a step below the threshold minus this ratio, so it never flickers. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size", meta = (ClampMin = "0", ClampMax = "0.5"))
 	float StepHysteresis = 0.1f;
-
-	/** Slight swell inside a step: 0.08 means from -8% to +8%. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size", meta = (ClampMin = "0", ClampMax = "0.3"))
-	float InStepScaleVariation = 0.08f;
 
 	/** Approximate duration of a size or speed change, in seconds. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Size", meta = (ClampMin = "0.05"))
@@ -50,7 +58,7 @@ public:
 
 	/** Mass gained per second while drinking, in kg. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Drink", meta = (ClampMin = "0"))
-	float DrinkMassPerSecond = 0.25f;
+	float DrinkMassPerSecond = 1.f;
 
 	/** Mass lost each time the slime spits some of itself out, in kg. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Drink", meta = (ClampMin = "0"))

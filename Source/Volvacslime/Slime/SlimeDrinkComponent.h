@@ -11,7 +11,8 @@ class USlimeMassComponent;
 /**
  * Lets the slime drink water to gain mass and spit mass out to lose it (DEC-16).
  * A water source is any actor with the "WaterSource" tag.
- * The component only ticks while the drink button is held.
+ * While the slime drinks, its body (the scene component tagged "SlimeBody") pulses.
+ * The component only ticks while the drink button is held or the pulse is fading out.
  */
 UCLASS(ClassGroup = (Slime), meta = (BlueprintSpawnableComponent))
 class VOLVACSLIME_API USlimeDrinkComponent : public UActorComponent
@@ -38,6 +39,7 @@ public:
 	bool IsWaterInReach() const;
 
 	static const FName WaterSourceTag;
+	static const FName BodyTag;
 
 protected:
 	virtual void BeginPlay() override;
@@ -50,7 +52,29 @@ protected:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Drink", meta = (ClampMin = "5", ClampMax = "180"))
 	float ViewHalfAngle = 60.f;
 
+	/** How much the body stretches at each pulse: 0.1 means 10% taller. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Drink|Pulse", meta = (ClampMin = "0", ClampMax = "0.5"))
+	float PulseStrength = 0.12f;
+
+	/** Pulses per second. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Drink|Pulse", meta = (ClampMin = "0"))
+	float PulsesPerSecond = 2.5f;
+
+	/** Time for the pulse to start and to fade out, in seconds. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Drink|Pulse", meta = (ClampMin = "0.01"))
+	float PulseFadeTime = 0.2f;
+
 private:
+	void ApplyPulse(float DeltaTime, bool bIsDrinking);
+
 	UPROPERTY(Transient)
 	TObjectPtr<USlimeMassComponent> MassComponent;
+
+	UPROPERTY(Transient)
+	TObjectPtr<USceneComponent> Body;
+
+	FVector BodyBaseScale = FVector::OneVector;
+	float PulseWeight = 0.f;
+	float PulsePhase = 0.f;
+	bool bButtonHeld = false;
 };

@@ -21,9 +21,12 @@ bool FSlimeMassStepsTest::RunTest(const FString& Parameters)
 	TestEqual(TEXT("Low mass is the small step"), Step(1.f, 1), 0);
 	TestEqual(TEXT("A large gain can skip a step"), Step(8.f, 0), 2);
 
-	TestEqual(TEXT("Start mass has the normal scale"), USlimeMassComponent::ComputeScale(Data, 3.f, 1), 1.f, 0.001f);
-	TestTrue(TEXT("More mass swells inside a step"),
-		USlimeMassComponent::ComputeScale(Data, 3.5f, 1) > USlimeMassComponent::ComputeScale(Data, 2.5f, 1));
+	const auto Scale = [&Data](float Mass) { return USlimeMassComponent::ComputeScale(Data, Mass); };
+
+	TestEqual(TEXT("Small slime at 1 kg"), Scale(1.f), 0.5f, 0.001f);
+	TestEqual(TEXT("Start mass has the normal scale"), Scale(3.f), 1.f, 0.001f);
+	TestEqual(TEXT("Large slime at 5 kg"), Scale(5.f), 1.5f, 0.001f);
+	TestEqual(TEXT("The scale is continuous across a step threshold"), Scale(4.01f) - Scale(3.99f), 0.005f, 0.001f);
 	return true;
 }
 

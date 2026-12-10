@@ -5,7 +5,7 @@
 | Status | Decided |
 | Decided by | user, 2026-12-07 |
 | Owner | game-designer (writes the record; the user decides) |
-| Last updated | 2026-12-07 |
+| Last updated | 2026-12-10 |
 | Related | [GDD](../gdd.md) section 2, [DEC-04](DEC-04-digestion-output.md), [DEC-06](DEC-06-duration-and-cuts.md), [DEC-16](DEC-16-drinking-water.md), review items C3 and N5; tickets T5, T10, T25 |
 
 **Summary.** Aspirate, taste and digest are the core verbs; keep, spit and throw are secondary, and spitting mass is the same verb as spitting. In production, aspirate, spit and throw are tuned first, then taste and digest.
@@ -38,7 +38,10 @@ Spitting mass is not a seventh verb: it is the spit verb.
 - What the ranking changes for the cut order.
 - Rules of spitting mass: amount, lower limit, and whether the spat mass can be taken back; it is the way back after growing ([DEC-16](DEC-16-drinking-water.md)).
 - What becomes of the split uses once "split" is merged with spitting mass, the last item of the cut order ([DEC-06](DEC-06-duration-and-cuts.md), decided).
-- How the input chooses between spitting an object and spitting mass (G6).
+- ~~How the input chooses between spitting an object and spitting mass (G6).~~ Answered on 2026-12-10, see below.
+
+## Input for spitting mass
+User, 2026-12-10, after playing the prototype, did not want one button for both: with an object in the belly, the slime could not spit mass. The user chose the key « A » (AZERTY layout). The right mouse button only spits kept objects; A only spits mass. The verb ranking above does not change.
 
 ## Options considered
 

@@ -64,8 +64,8 @@ public:
 	/** Step reached for a given mass, starting from the current step (applies the hysteresis). */
 	static int32 ComputeStep(const USlimeMassData& Data, float InMass, int32 CurrentStep);
 
-	/** Body scale for a given mass inside a given step. */
-	static float ComputeScale(const USlimeMassData& Data, float InMass, int32 InStep);
+	/** Body scale for a given mass. */
+	static float ComputeScale(const USlimeMassData& Data, float InMass);
 
 	UPROPERTY(BlueprintAssignable, Category = "Slime|Mass")
 	FSlimeMassChanged OnMassChanged;

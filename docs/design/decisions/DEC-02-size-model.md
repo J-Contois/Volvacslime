@@ -29,6 +29,8 @@ Option C, the hybrid, as proposed. The user: « Je suis pour ta proposition "Hyb
 
 Content tags: the model is confirmed; step values, thresholds, hysteresis and swell amplitude are to prototype.
 
+**Amended, 2026-12-10: the body scale follows the mass continuously.** After playing the drinking prototype, where the size barely moved and then jumped at a threshold, the user chose « En continu ». This replaces rule 2 (slight swell inside a step): the visible scale now follows the mass over the whole range, with x0.5, x1 and x1.5 reached at 1, 3 and 5 kg (to prototype). Rules 3 to 6 hold: the three steps and their thresholds still decide gameplay rules. Consequence to check when openings are built: inside a step the body is no longer a single size, so an opening has to be measured against the largest body of its step.
+
 ## Still open
 - Mass thresholds, after the cage measurement (T27). The step sizes and the world scale are set by [DEC-12](DEC-12-world-scale-and-slime-size.md) (decided, 2026-11-14).
 - Hysteresis width and swell amplitude: to prototype.
