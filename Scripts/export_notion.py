@@ -9,9 +9,12 @@ Output, generated and git-ignored (never edit by hand):
   exports/notion/databases/   Tickets, Risks, Milestones, Decisions -> Notion: Import > CSV
 """
 import csv
+import os
 import pathlib
 import re
 import shutil
+from pathlib import Path
+from urllib.parse import quote, unquote
 
 repo = pathlib.Path(__file__).resolve().parent.parent
 docs = repo / "docs"
@@ -96,11 +99,26 @@ def main():
     pages.mkdir(parents=True)
     dbs.mkdir(parents=True)
 
-    for src in sorted(docs.rglob("*.md")):
-        rel = src.relative_to(docs)
-        dest = pages / rel.parent / f"{title_of(src)}.md"
+    # Pages are renamed to their H1 title, so relative .md links are rewritten to the renamed target.
+    sources = sorted(docs.rglob("*.md"))
+    renamed = {src.resolve(): (src.relative_to(docs).parent / f"{title_of(src)}.md") for src in sources}
+
+    def fix_links(text, src):
+        def repl(m):
+            label, target, anchor = m.group(1), m.group(2), m.group(3) or ""
+            if re.match(r"[a-z][a-z0-9+.-]*:", target, re.I):
+                return m.group(0)
+            new = renamed.get((src.parent / unquote(target)).resolve())
+            if new is None:
+                return m.group(0)
+            rel_link = Path(os.path.relpath(new, renamed[src.resolve()].parent)).as_posix()
+            return f"[{label}]({quote(rel_link, safe='/')}{anchor})"
+        return re.sub(r"\[([^\]]*)\]\(([^)#\s]+\.md)(#[^)\s]*)?\)", repl, text)
+
+    for src in sources:
+        dest = pages / renamed[src.resolve()]
         dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(src, dest)
+        dest.write_text(fix_links(src.read_text(encoding="utf-8"), src), encoding="utf-8", newline="")
         print(f"pages/{dest.relative_to(pages).as_posix()}")
 
     tickets()
