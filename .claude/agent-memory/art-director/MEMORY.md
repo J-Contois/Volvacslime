@@ -1,0 +1,2 @@
+- [Parallel art proposals need a split](parallel-art-proposals-need-a-split.md) — fix geometry vs shader before briefing; check resemblance, not only figures
+- [Documents are recorded by members](documents-are-recorded-by-members.md) — art-director cannot write under docs/; give the text to the owning member

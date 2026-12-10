@@ -1,1 +1,4 @@
 - [No shell for docs check](tooling-no-shell.md) — check_docs.py cannot run here; self-check its rules by hand and report it
+- [Grep brace glob misses files](tooling-grep-brace-glob.md) — search each docs folder by path, not with a {a,b}/** glob
+- [Guard blocks other roles](tooling-guard-blocks-other-roles.md) — edits outside docs/design/ are refused even if the brief asks; report exact strings
+- [Check before editing](workflow-check-before-editing.md) — a brief may already be applied; diff items against the doc and verify ticket ids

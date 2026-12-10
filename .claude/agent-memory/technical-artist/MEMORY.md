@@ -1,0 +1,1 @@
+- [Tooling pitfalls](feedback_tooling_pitfalls.md) — DefaultEngine.ini grep, no PIL, no scratchpad writes, UE material scripting quirks, turn budget
