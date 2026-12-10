@@ -7,7 +7,7 @@
 | Last updated | 2026-12-10 |
 | Source of truth for | The list of design decisions and their status |
 
-**Summary.** Twenty-eight decisions are settled (DEC-01 to DEC-09 and DEC-11 to DEC-29, DEC-17 for the vertical slice), some with parameters still open in their record; DEC-10 is settled for a first version. DEC-29 (2026-12-10) replaced the cage exits and superseded rules 2 to 4 of DEC-26 and rule 7 of DEC-16; its proposals (growth breaking the cage, the lamp, the cage content) wait for the user.
+**Summary.** Twenty-nine decisions are settled (DEC-01 to DEC-09 and DEC-11 to DEC-30, DEC-17 for the vertical slice), some with parameters still open in their record; DEC-10 is settled for a first version. DEC-29 (2026-12-10) replaced the cage exits and superseded rules 2 to 4 of DEC-26 and rule 7 of DEC-16; its proposals (growth breaking the cage, the lamp, the cage content) wait for the user.
 
 | Id | Topic | Status | Decided | Current answer |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [DEC-27](DEC-27-progression-keys.md) | What opens the way between rooms | Decided | 2026-12-09 | Kept objects and world states open the way; temporary properties are tools, not keys |
 | [DEC-28](DEC-28-defeat-and-respawn.md) | Defeat and respawn | Decided | 2026-12-10 | Minimum mass is the only defeat: the slime shrinks to a drop, then rebuilds at the last rest point reached, without losing progress; kept objects fall where it lost |
 | [DEC-29](DEC-29-cage-exits.md) | Cage exits and the lab opening section | Decided | 2026-12-10 | The cage is the spawn point on a table of the central lab room; two exits replace the old ones: swell by drinking at a trough and break the cage, or melt under a heat lamp and pass the pipe grille; the large step breaks the cage; the lamp beam falls on the sleeping spot, away from the pipe; the slime wakes and rebuilds beside the beam; spitting and eating are met outside the cage; the lab room starts a discovery that goes on in every room |
+| [DEC-30](DEC-30-block-1-demo-loop.md) | Gameplay loop of the Block 1 demo | Decided | 2026-12-10 | Four steps to leave the lab, all about choosing your size: break the cage, fetch a fuse through a narrow opening, power the console, load the door's pressure plate (two ways); end screen and replay |
 
 ## How to add a decision
 

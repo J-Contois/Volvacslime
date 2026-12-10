@@ -14,7 +14,7 @@ Ticket format: a heading `TNN - Title`, one table row (Owner, Size, Status, Depe
 
 ## To-do by course block
 
-Order inside a block is the work order; each block's tickets can start as soon as their dependencies are done, so blocks overlap. The final delivery is 2027-05-07 at the earliest; the other school dates are unknown (Q6, B1). Sprints, dates and the proposed cuts for that delivery are in the [roadmap](roadmap.md), planned at about 70 percent load; T30 is approved before T4 starts. Every block keeps its evidence for the school in `docs/` (captures and numbers) and the agent prompts in the studio log.
+Order inside a block is the work order; each block's tickets can start as soon as their dependencies are done, so blocks overlap. Course Block 1 is presented on 2026-12-18 and the final delivery is 2027-05-07 at the earliest; the Block 2 date is unknown (Q6, B1). Days, sprints and the proposed cuts are in the [roadmap](roadmap.md); until 2026-12-18 its day-by-day plan overrides the work order below. Every block keeps its evidence for the school in `docs/` (captures and numbers) and the agent prompts in the studio log.
 
 ### Block 0 - Cross-cutting prerequisites
 
@@ -43,8 +43,8 @@ Order inside a block is the work order; each block's tickets can start as soon a
 | 11 | T33 Block 1 demo: physics-based gameplay prototype | producer | S | T32, T14, T15, T16 | Culminating deliverable |
 | 12 | T7, T8 Frozen and burning states, reactions from data (later rooms) | unreal-engineer | M, M | T45; T7 | Physics, architecture; cut first if load passes 70 percent ([DEC-10](../design/decisions/DEC-10-cage-and-phases.md)) |
 
-- **Deliverable:** the lab room with the cage, left by both exits, on a packaged build (T33).
-- **Evidence:** the architecture spec with its C++/Blueprint split diagram, the Chaos spike numbers (frame time against fragments), a capture of each exit, the T15 pass report.
+- **Deliverable on 2026-12-18:** the playable loop of [DEC-30](../design/decisions/DEC-30-block-1-demo-loop.md), from the cage to the lab exit door, on a packaged build (T33). The melt-and-grille exit (T45) follows after that date.
+- **Evidence:** the one-page architecture spec with its C++/Blueprint split diagram, the frame time of the cage break, a recorded run of the exit.
 - **Critical path:** T10, T30, T4, T31, T45, T32, T33 (T12 runs beside T4; T5 and T13 beside T31 and T45).
 
 ### Block 2 - Real-time rendering
@@ -115,7 +115,7 @@ From the [completeness review](../design/reviews/gdd-completeness-review.md#verd
 | 5 | Music in the rooms after the cage (the cage has none, DEC-23) | T18 music part, T43 later rooms | Before T18 is sent |
 | 7 | The C++ and Blueprint split | T30 proposes it; T4, T31, T5 wait for the user's approval of T30 | After T30 |
 | 8 | Target hardware (Q7) | T2, then T3, T34, T35, T38 | Before T2 closes |
-| 9 | The Block 2 and Block 3 school dates and weekly capacity (B1, Q6); final delivery 2027-05-07 at the earliest | Confirming the proposed cuts and dating Jalons 3 to 6 | Before Sprint 4 |
+| 9 | The Block 2 school date and weekly capacity (B1, Q6); Block 1 on 2026-12-18, final delivery 2027-05-07 at the earliest | Ordering the work of Sprints 1 to 6 and confirming the proposed cuts | Before Sprint 1 |
 | 11 | Movement rules: jump by step, climbing, fall damage, pushing, speed and jump formulas (G14; the owner proposes, the user validates; that kept weight slows the slime is answered above) | T4, T10 tunables, T13 route down from the table | Before T13 closes |
 | 15 | The other proposed rules of DEC-29: growth breaks the cage as an exception to DEC-02, the lamp never burns, the liquid lasts the way, trough as evident exit | T32, T45 | Before T45 and T32 start |
 | 16 | Where the pipe ends (on the table or lower), its length and the longest way from the beam to the grille | T13, T27 | Before T13 closes |
@@ -332,7 +332,7 @@ Concept (closed on 2026-12-07): T6, T20 and T28 are done; T21 was done as a user
 - **Context:** gameplay changes need QA before a milestone closes.
 - **Acceptance criteria:**
   - [ ] Test plan in `docs/qa/` covering mass, the six verbs, states and reactions, dirt, camera and destruction.
-  - [ ] One test pass report per demo milestone (M2 for the Block 1 demo, then M3 for the Block 2 and Block 3 demos), with bugs filed; M2 has a single pass (proposed cut).
+  - [ ] One test pass report per block demo from Block 2 on (M2, then M3), with bugs filed (proposed cut); the Block 1 demo of 2026-12-18 gets a smoke test only (proposed).
 
 ### T16 - Build baseline (Windows)
 
@@ -561,12 +561,12 @@ Created on 2026-12-09 from the [completeness review](../design/reviews/gdd-compl
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| producer with unreal-engineer | S | Backlog | T32, T14, T15, T16 | - (Sprint 10, delivered on 2027-05-07) |
+| producer with unreal-engineer | S | Backlog | T32 (growth exit only), T16 | - (presented on 2026-12-18) |
 
-- **Context:** culminating deliverable of course Block 1.
+- **Context:** culminating deliverable of course Block 1, presented on 2026-12-18. Scope set by [DEC-30](../design/decisions/DEC-30-block-1-demo-loop.md).
 - **Acceptance criteria:**
-  - [ ] A packaged build where the cage is left by both exits (growth and break; melt and pass the grille) with no stuck object in 10 minutes.
-  - [ ] Evidence pack in `docs/` linked from the roadmap: architecture spec, Chaos spike numbers, one capture per exit, T15 pass report.
+  - [ ] A packaged build where the player breaks the cage, fetches the fuse through the narrow opening, powers the console, opens the exit door with the pressure plate and reaches the end screen (the melt-and-grille exit follows with T45).
+  - [ ] Evidence pack in `docs/` linked from the roadmap: one-page architecture spec, frame time of the cage break, a recorded run.
   - [ ] The user accepts the demo.
 
 ### T34 - Rendering experiments on the lab room and cage
@@ -688,7 +688,7 @@ Created on 2026-12-09 from the [completeness review](../design/reviews/gdd-compl
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| producer | S | Backlog | T39, T41, T42, T15, T16 | School date (Q6) |
+| producer | S | Backlog | T39, T41, T42, T15, T16 | - (planned for 2027-05-07) |
 
 - **Context:** culminating deliverable of course Block 3. Playtest question from [DEC-28](../design/decisions/DEC-28-defeat-and-respawn.md): after a defeat, does the player understand from the body why it happened, and want to try again rather than feel punished? From [DEC-29](../design/decisions/DEC-29-cage-exits.md): does a player who finds the trough first still try the lamp and pipe, and does breaking the cage after a few seconds of drinking feel found rather than stumbled on?
 - **Acceptance criteria:**

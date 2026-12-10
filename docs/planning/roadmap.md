@@ -8,12 +8,12 @@
 | Source of truth for | Milestones, the three course-block deliveries and their calendar, the proposed cuts, the scope of the vertical slice as planned, the course-block mapping tables, the concept exit gate and the pre-production exit gate |
 | Related | [Bible](../PROJECT_BIBLE.md), [backlog](backlog.md) (to-do by course block), [risks](risks.md), [DEC-06](../design/decisions/DEC-06-duration-and-cuts.md), [DEC-10](../design/decisions/DEC-10-cage-and-phases.md), [DEC-29](../design/decisions/DEC-29-cage-exits.md) |
 
-**Summary.** The user presents three course blocks: Block 1 on 2026-12-18, Block 2 on a date still unknown between January and May 2027, Block 3 with the final delivery on 2027-05-07 at the earliest (user, 2026-12-10). Block 1 is a reduced cage demo built in eight days from the current prototype; the melt-and-grille exit and other items move after it (proposed). Blocks 2 and 3 fit by 2027-05-07 only with every proposed cut and no margin; Jalons 4 to 6 are undated.
+**Summary.** The user presents three course blocks: Block 1 on 2026-12-18, Block 2 on a date still unknown between January and May 2027, Block 3 with the final delivery on 2027-05-07 at the earliest (user, 2026-12-10). Block 1 is a five-minute playable loop built in eight days from the current prototype ([DEC-30](../design/decisions/DEC-30-block-1-demo-loop.md)); the melt-and-grille exit and other items move after it. Blocks 2 and 3 fit by 2027-05-07 only with every proposed cut and no margin; Jalons 4 to 6 are undated.
 
 ## Calendar and feasibility (proposed)
 
 - **Starting point (unreal-engineer read-only audit, 2026-12-10):** movement and jump work; aspiration pulls and absorbs but ignores walls and can take the wrong object; absorbed objects never reach the inventory; spit, throw, taste, digest, mass and size are absent; item data is empty on every placed object; Chaos exists only as a standalone stone; the cage is static meshes with no exit and the PlayerStart is outside the lab; the C++ module is empty; the only packaged build dates from 2026-09-18; all Blueprints compile; one editor crash of unknown cause; uncommitted asset changes probably hold a compile fix.
-- **Block 1 (2026-12-11 to 2026-12-18):** about 5 to 6.25 days of work in 6 working days, with the weekend of 12-12 and 12-13 as the only buffer (see Jalon 1).
+- **Block 1 (2026-12-11 to 2026-12-18):** the loop of DEC-30 takes all eight days, weekend of 12-12 and 12-13 included, with almost no buffer (see Jalon 1).
 - **Sprints after Block 1:** two weeks each (proposed), from Monday 2026-12-21. Sprint 1: 2026-12-21 to 2027-01-01; Sprint 2: 01-04 to 01-15; Sprint 3: 01-18 to 01-29; Sprint 4: 02-01 to 02-12; Sprint 5: 02-15 to 02-26; Sprint 6: 03-01 to 03-12; Sprint 7: 03-15 to 03-26; Sprint 8: 03-29 to 04-09; Sprint 9: 04-12 to 04-23; Sprint 10: 04-26 to 05-07 (delivery).
 - **Capacity assumption:** 10 working days per sprint, 7 planned (70 percent rule), so 70 planned days to 2027-05-07; real weekly hours and school holidays are TODO(question) (Q6).
 - **Load (backlog sizes at their low end: S 1 day, M 5 days, L 10 days):** Block 1 items moved after 2026-12-18 about 38 days, Block 2 about 37, Block 3 about 26: about 101 days against 70.
@@ -34,7 +34,7 @@
 | Id | Name | Playable goal | Notes |
 |---|---|---|---|
 | M0 | Concept: foundations lock | Pitch, pillars, audience and platform approved; living GDD validated | Done on 2026-12-07 |
-| M1 | Socle technique et prototype (Block 1) | The slime spawns in the cage, aspirates, keeps, spits or throws, drinks to grow, breaks the cage and gets out, on a packaged build | 2026-12-11 to 2026-12-18; presented on 2026-12-18 |
+| M1 | Socle technique et prototype (Block 1) | A five-minute loop to leave the lab by choosing your size (cage, fuse, console, pressure plate), on a packaged build | 2026-12-11 to 2026-12-18; presented on 2026-12-18 |
 | M2 | First playable (Block 2) | Both cage exits in the lab room greybox, rendered at the frame target with the minimum VFX and lighting | Sprints 1 to 6, 2026-12-21 to 2027-03-12; Block 2 date unknown |
 | M3 | Vertical slice (Block 3) | The lab room from wake-up to E3 with staging and sound, played by two outside testers; pre-production gate | Sprints 7 to 10, 2027-03-15 to 2027-05-07 |
 | M4 | Alpha (feature complete) | Every system kept by the cut order playable end to end in the scoped rooms | Sprints 11 to 22, undated |
@@ -43,22 +43,27 @@
 
 ## Jalon 1 : Socle Technique & Prototype (2026-12-11 to 2026-12-18)
 
-- **Objective:** turn the current prototype into a playable cage demo for course Block 1: the slime's mass drives its size, the verbs work, and growing breaks the cage. Player intent: experiment in the cage and get out by growing.
+- **Objective:** deliver a playable loop of about five minutes for course Block 1 ([DEC-30](../design/decisions/DEC-30-block-1-demo-loop.md)): leave the lab by choosing your size. Player intent: experiment with a body that is big and heavy or small and nimble.
+- **The loop:** break the cage by drinking and growing; spit mass to shrink and fetch a fuse through a narrow opening; spit the fuse into the console; load the door's pressure plate, by drinking again or by throwing heavy objects on it; end screen with the time and a replay button.
 - **Key deliverables (day by day):**
-  - 2026-12-11 (Fri): current changes committed by the user, PlayerStart moved into the cage, debug print spam removed, a test package built on day 1; then the mass component started (T11 status check, T16).
-  - 2026-12-12 to 12-13 (weekend): buffer only; used if the 12-11 package fails or the editor crash returns.
-  - 2026-12-14 (Mon): C++ mass component with a data asset holding the 12, 24 and 36 cm steps (DEC-12), one automation test passing, and the one-page architecture spec for the user (T30, T4).
-  - 2026-12-15 (Tue): aspiration fixed with a line-of-sight check, absorbed objects listed in a working inventory, item data assets filled on the placed objects (T5, T31 aspiratable body).
-  - 2026-12-16 (Wed): spit and throw; drinking at the trough and digesting give mass, size scales with mass, kept weight slows the slime (DEC-25); taste as a placeholder flash (T5, T4).
-  - 2026-12-17 (Thu): Chaos cage wall that breaks when the slime reaches the large step, frame time measured (T32 growth exit, T12 folded in, proposed).
-  - 2026-12-18 (Fri): packaged build, smoke test and a recorded run as fallback, then the presentation (T33).
-- **Cut from this demo (proposed):** the melt-and-grille exit (T45, moved to Sprint 1, not dropped), hunger, defeat and respawn, choosing an object in the belly, camera work (T14), data-table reaction rules.
+  - 2026-12-11 (Fri): current changes committed by the user, PlayerStart moved into the cage, debug print spam removed, a test package built; C++ mass component with its data asset (12, 24 and 36 cm steps, DEC-12) (T16, T30, T4).
+  - 2026-12-12 (Sat): size follows mass: drinking at the trough grows, spitting mass shrinks (DEC-16).
+  - 2026-12-13 (Sun): aspiration fixed with a line-of-sight check, a working inventory, spit and throw; kept weight slows the slime (DEC-25) (T5).
+  - 2026-12-14 (Mon): the cage breaks at the large step (Chaos), frame time measured (T32, T12 folded in).
+  - 2026-12-15 (Tue): narrow opening, fuse and console socket.
+  - 2026-12-16 (Wed): pressure plate, exit door, end screen and replay; the whole loop is playable from start to end.
+  - 2026-12-17 (Thu): one outside tester, fixes, one-page architecture spec, packaged build (T30, T33).
+  - 2026-12-18 (Fri): recorded run as fallback, then the presentation (T33).
+- **Not in this demo:** the melt-and-grille exit (T45, built after, not dropped), taste, hunger, defeat and respawn, camera work (T14), data-table reaction rules.
+- **If late:** the Chaos break becomes a scripted opening of the cage, unless the course requires Chaos.
 - **Definition of Done:**
   - [ ] A packaged build from 2026-12-11 starts (T16).
-  - [ ] The automation test of the mass component passes, and the spec is handed to the user (T30).
-  - [ ] Aspiration never takes an object behind a wall, and every absorbed object appears in the inventory list.
-  - [ ] Spitting or throwing a kept object sends it out, and kept objects slow the slime.
-  - [ ] Drinking at the trough moves the slime from 24 to 36 cm, and at 36 cm the cage wall breaks and the slime walks out (T4, T32).
+  - [ ] The automation test of the mass component passes, and the architecture spec is handed to the user (T30).
+  - [ ] Aspiration never takes an object behind a wall, and every absorbed object appears in the inventory.
+  - [ ] Drinking moves the slime from 24 to 36 cm and breaks the cage; spitting mass shrinks it enough to pass the narrow opening, which refuses a bigger slime.
+  - [ ] The console stays off until the fuse is in its socket.
+  - [ ] The exit door opens with each of the two plate solutions, and stays closed below the weight.
+  - [ ] A player who has never seen the demo finishes it, then can replay it without restarting the program.
   - [ ] A packaged build of the demo and a recorded run exist on 2026-12-18 (T33).
 
 ## Jalon 2 : First Playable (Sprints 1 to 6)
