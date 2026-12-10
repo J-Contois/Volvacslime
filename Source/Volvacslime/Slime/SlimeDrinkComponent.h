@@ -6,13 +6,15 @@
 #include "Components/ActorComponent.h"
 #include "SlimeDrinkComponent.generated.h"
 
+class ASlimeSpitBlob;
 class USlimeMassComponent;
 
 /**
  * Lets the slime drink water to gain mass and spit mass out to lose it (DEC-16).
  * A water source is any actor with the "WaterSource" tag.
- * While the slime drinks, its body (the scene component tagged "SlimeBody") pulses.
- * The component only ticks while the drink button is held or the pulse is fading out.
+ * The body (the scene component tagged "SlimeBody") pulses while drinking and jolts when spitting,
+ * and each spit throws a blob of slime.
+ * The component only ticks while the drink button is held or the body is still moving.
  */
 UCLASS(ClassGroup = (Slime), meta = (BlueprintSpawnableComponent))
 class VOLVACSLIME_API USlimeDrinkComponent : public UActorComponent
@@ -64,8 +66,30 @@ protected:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Drink|Pulse", meta = (ClampMin = "0.01"))
 	float PulseFadeTime = 0.2f;
 
+	/** How much the body flattens when spitting: 0.3 means 30% shorter at most. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Spit|Jolt", meta = (ClampMin = "0", ClampMax = "0.5"))
+	float JoltStrength = 0.35f;
+
+	/** Wobbles per second during the jolt. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Spit|Jolt", meta = (ClampMin = "0"))
+	float JoltsPerSecond = 5.f;
+
+	/** Time for the body to settle after spitting, in seconds. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Spit|Jolt", meta = (ClampMin = "0.05"))
+	float JoltDuration = 0.6f;
+
+	/** Blob thrown at each spit. None throws nothing. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Spit|Blob")
+	TSubclassOf<ASlimeSpitBlob> BlobClass;
+
+	/** Launch speed of the blob, in cm per second. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Spit|Blob", meta = (ClampMin = "0"))
+	float BlobSpeed = 150.f;
+
 private:
-	void ApplyPulse(float DeltaTime, bool bIsDrinking);
+	/** Applies the drinking pulse and the spitting jolt to the visible body. */
+	void AnimateBody(float DeltaTime, bool bIsDrinking);
+	void ThrowBlob() const;
 
 	UPROPERTY(Transient)
 	TObjectPtr<USlimeMassComponent> MassComponent;
@@ -76,5 +100,6 @@ private:
 	FVector BodyBaseScale = FVector::OneVector;
 	float PulseWeight = 0.f;
 	float PulsePhase = 0.f;
+	float JoltTimeLeft = 0.f;
 	bool bButtonHeld = false;
 };
