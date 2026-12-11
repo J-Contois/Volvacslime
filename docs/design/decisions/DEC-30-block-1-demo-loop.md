@@ -30,5 +30,4 @@ The user first said of the reduced plan « Ce n'est pas assez, il me faut une vr
 
 ## Consequences
 - New work for the demo: spitting mass, the narrow opening, a fuse socket on the console, a pressure plate, a door and an end screen.
-- It does not fit without working on 2026-12-12 and 12-13, with almost no margin. If late, the Chaos break is replaced first by a scripted opening of the cage, unless the course requires Chaos.
-- As built (2026-12-11), the cage breaks by throwing its separate pieces with physics, without a Chaos fracture. TODO(question): does the course require Chaos?
+- It does not fit without working on 2026-12-12 and 12-13, with almost no margin. The course requires Chaos (user, 2026-12-11), so the cage break is not replaced by a scripted opening if the work is late.

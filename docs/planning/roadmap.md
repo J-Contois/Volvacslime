@@ -50,13 +50,13 @@
   - 2026-12-11 (Fri): current changes committed by the user, PlayerStart moved into the cage, debug print spam removed, a test package built; C++ mass component with its data asset (12, 24 and 36 cm steps, DEC-12) (T16, T30, T4).
   - 2026-12-12 (Sat): size follows mass: drinking at the trough grows, spitting mass shrinks (DEC-16).
   - 2026-12-13 (Sun): aspiration fixed with a line-of-sight check, a working inventory, spit and throw; kept weight slows the slime (DEC-25) (T5).
-  - 2026-12-14 (Mon): the cage breaks at the large step (built on 2026-12-11 with pieces thrown by physics, not Chaos fracture); frame time still to measure (T32, T12 folded in).
+  - 2026-12-14 (Mon): the cage breaks at the large step (Chaos, built on 2026-12-11); frame time still to measure (T32, T12 folded in).
   - 2026-12-15 (Tue): narrow opening, fuse and console socket.
   - 2026-12-16 (Wed): pressure plate, exit door, end screen and replay; the whole loop is playable from start to end.
   - 2026-12-17 (Thu): one outside tester, fixes, one-page architecture spec, packaged build (T30, T33).
   - 2026-12-18 (Fri): recorded run as fallback, then the presentation (T33).
 - **Not in this demo:** the melt-and-grille exit (T45, built after, not dropped), taste, hunger, defeat and respawn, camera work (T14), data-table reaction rules.
-- **Chaos:** the cage break does not use it. TODO(question): does the course require Chaos in the Block 1 demo?
+- **Chaos:** the course requires it (user, 2026-12-11), so the cage break uses it and is not to be replaced by a scripted opening.
 - **Definition of Done:**
   - [ ] A packaged build from 2026-12-11 starts (T16).
   - [ ] The automation test of the mass component passes, and the architecture spec is handed to the user (T30).

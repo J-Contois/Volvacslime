@@ -8,7 +8,7 @@
 | TK-0006 | Le joueur boit à l'abreuvoir pour grossir et recrache de la masse pour rétrécir | Dev | Sprint 1 | P0 | XS | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0007 | Le joueur aspire l'objet visé et le garde dans son ventre, jamais à travers un mur | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0008 | Le joueur recrache ou lance un objet gardé là où il vise | Dev | Sprint 1 | P0 | XS | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
-| TK-0009 | Le slime devenu grand casse la cage et sort (pièces projetées par la physique) | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
+| TK-0009 | Le slime devenu grand casse la cage et sort (destruction Chaos) | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0010 | Le joueur rétrécit pour récupérer un fusible et le crache dans la console, qui s'allume | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | Game Designer | Boucle de gameplay |
 | TK-0011 | La porte de sortie s'ouvre quand la plaque porte assez de poids | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | Game Designer | Boucle de gameplay |
 | TK-0012 | Le joueur qui sort voit son temps et peut rejouer | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | UI/UX |

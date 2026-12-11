@@ -28,7 +28,7 @@
 | Drinking to grow, spitting mass to shrink | `USlimeDrinkComponent` | C++ |
 | Spat blob and its puddle | `ASlimeSpitBlob`, `BP_SlimeSpitBlob` | C++ and Blueprint |
 | Trail left on the ground | `BPC_SlimeTrail` | Blueprint |
-| Cage broken by the large slime | `ASlimeBreakableCage` | C++ |
+| Cage broken by the large slime, with Chaos destruction | `ASlimeBreakableCage`, geometry collections in `Level/Props/Cage/Chaos` | C++ |
 
 Controls are listed in [GDD chapter 3](../design/gdd/03-camera-and-controls.md).
 
