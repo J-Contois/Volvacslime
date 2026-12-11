@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft (nothing created on GitHub yet) |
 | Owner | producer |
-| Last updated | 2026-12-10 |
+| Last updated | 2026-12-11 |
 | Source of truth for | Tickets: context, acceptance criteria, owner, size, dependencies; the to-do by course block |
 | Related | [Roadmap](roadmap.md), [risks](risks.md), [decision log](../design/decisions/README.md), [GDD completeness review](../design/reviews/gdd-completeness-review.md) |
 
@@ -172,11 +172,11 @@ Concept (closed on 2026-12-07): T6, T20 and T28 are done; T21 was done as a user
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| unreal-engineer | L | Backlog | T10, T30 | - (step values set by DEC-12; thresholds to prototype); movement: inbox 11 |
+| unreal-engineer | L | In progress | T10, T30 | - (step values set by DEC-12; thresholds to prototype); movement: inbox 11 |
 
 - **Context:** mass is the single resource (life, hunger, capacity, size, strength). The game designer supplies the brief (T10). Prototype.
 - **Acceptance criteria:**
-  - [ ] Mass is continuous and drives a slight swell of the body inside the current size step; three steps (small, normal, large) decide what fits ([DEC-02](../design/decisions/DEC-02-size-model.md)).
+  - [x] Mass is continuous and drives a slight swell of the body inside the current size step; three steps (small, normal, large) decide what fits ([DEC-02](../design/decisions/DEC-02-size-model.md)).
   - [ ] Step changes use hysteresis; growth into a larger step is refused without room, with "too tight" feedback.
   - [ ] Step values, thresholds, hysteresis and swell amplitude are data parameters (step values 12 / 24 / 36 cm set by [DEC-12](../design/decisions/DEC-12-world-scale-and-slime-size.md); thresholds, hysteresis and swell amplitude still to prototype).
   - [ ] Belly capacity is tuned by mass; total weight (slime plus kept objects) slows the slime and lowers its jump, while size follows mass alone ([DEC-25](../design/decisions/DEC-25-kept-object-weight.md); formulas proposed, inbox 11).
@@ -192,7 +192,7 @@ Concept (closed on 2026-12-07): T6, T20 and T28 are done; T21 was done as a user
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| unreal-engineer | L | Backlog | T10, T4, T30 | - |
+| unreal-engineer | L | In progress | T10, T4, T30 | - |
 
 - **Context:** existing `BPC_AspirationComponent`, `BPC_TargetDetectionComponent`, `BPC_Inventory` and the Aspirable channel. The GDD asks a cone, size against free belly mass, heavy objects dragged, fixed objects resisting (C17). Verbs and their ranking: [DEC-13](../design/decisions/DEC-13-verb-hierarchy.md); digestion: [DEC-04](../design/decisions/DEC-04-digestion-output.md); taste: [DEC-14](../design/decisions/DEC-14-taste-output.md); interface: [DEC-08](../design/decisions/DEC-08-interface-elements.md). Prototype.
 - **Acceptance criteria:**
@@ -296,7 +296,7 @@ Concept (closed on 2026-12-07): T6, T20 and T28 are done; T21 was done as a user
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| level-designer | L | Backlog | T10, T5 (started) | Rooms part only: not in the slice before the first playtest (DEC-10); inbox 1, 2, 3 (placement) and 11 still open |
+| level-designer | L | In progress | T10, T5 (started) | Rooms part only: not in the slice before the first playtest (DEC-10); inbox 1, 2, 3 (placement) and 11 still open |
 
 - **Context:** the central lab room with the cage on a table is the first version of the vertical slice and the whole slice until the first playtest (DEC-10, [DEC-29](../design/decisions/DEC-29-cage-exits.md)). The cage is only the spawn point and holds the sleeping spot, trough, heat lamp, pipe and grille; spitting and eating are met outside it. The tutorial starts here and goes on through the game, with clues in the world and no explicit help (DEC-07, [DEC-21](../design/decisions/DEC-21-cage-and-room-discovery.md)). The building runs on backup power ([DEC-26](../design/decisions/DEC-26-building-power-state.md)). Doors open with kept objects and world states, not properties ([DEC-27](../design/decisions/DEC-27-progression-keys.md)). Layout rules: [GDD section 7](../design/gdd/07-world-and-levels.md), [section 6](../design/gdd/06-mechanics-and-systems.md#interactive-objects-of-the-cage-proposed) and [brief](../design/briefs/mass-verbs-states-design-brief.md) rules 50 to 57. A defeated slime rebuilds at the last rest point reached ([DEC-28](../design/decisions/DEC-28-defeat-and-respawn.md)), which in the cage is the sleeping spot, beside the heat lamp beam and not in it (answered 2026-12-10, inbox 14, [DEC-29](../design/decisions/DEC-29-cage-exits.md)).
 - **Acceptance criteria:**
@@ -525,7 +525,7 @@ Created on 2026-12-09 from the [completeness review](../design/reviews/gdd-compl
 |---|---|---|---|---|
 | unreal-engineer; the user approves | M | Backlog | T10, T11 | - |
 
-- **Context:** course Block 1 asks to show a coherent modular Blueprint/C++ architecture; GDD [section 6](../design/gdd/06-mechanics-and-systems.md#interactive-objects-of-the-cage-proposed) lists the shared pieces and [section 10](../design/gdd/10-technical-direction.md) the approach; the split is open (inbox question 7). The C++ module is empty today.
+- **Context:** course Block 1 asks to show a coherent modular Blueprint/C++ architecture; GDD [section 6](../design/gdd/06-mechanics-and-systems.md#interactive-objects-of-the-cage-proposed) lists the shared pieces and [section 10](../design/gdd/10-technical-direction.md) the approach; the split is open (inbox question 7). The C++ module already holds the prototype mass, drinking, spit blob and breakable cage classes ([repository](../knowledge/repository-overview.md)), written before this spec.
 - **Acceptance criteria:**
   - [ ] Technical spec in `docs/specs/` from its template: each shared piece, the mass model, the verbs and the world-event bus, marked C++ or Blueprint with the reason.
   - [ ] Data assets and data tables named for tuning values and reaction rules.
@@ -547,7 +547,7 @@ Created on 2026-12-09 from the [completeness review](../design/reviews/gdd-compl
 
 | Owner | Size | Status | Depends on | Waits for decision |
 |---|---|---|---|---|
-| unreal-engineer | L | Backlog | T31, T45, T5, T12, T13 | Growth exception to DEC-02 (inbox 15) |
+| unreal-engineer | L | In progress | T31, T45, T5, T12, T13 | Growth exception to DEC-02 (inbox 15) |
 
 - **Context:** the small breakable cage and its trough, heat lamp, pipe and grille, with the two exits of [DEC-29](../design/decisions/DEC-29-cage-exits.md) (by size: drink, grow to the large step, break the cage; by state: melt under the lamp, cross the pipe, pass the grille). Rules: GDD section 6 and [brief](../design/briefs/mass-verbs-states-design-brief.md) rules 50 to 57. Nothing else is in the cage. The state behaviour itself is T45.
 - **Acceptance criteria:**

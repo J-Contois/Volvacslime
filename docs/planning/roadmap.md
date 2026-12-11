@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft (proposed calendar and cuts, waiting for the user) |
 | Owner | producer |
-| Last updated | 2026-12-10 |
+| Last updated | 2026-12-11 |
 | Source of truth for | Milestones, the three course-block deliveries and their calendar, the proposed cuts, the scope of the vertical slice as planned, the course-block mapping tables, the concept exit gate and the pre-production exit gate |
 | Related | [Bible](../PROJECT_BIBLE.md), [backlog](tickets.md) (to-do by course block), [risks](risks.md), [DEC-06](../design/decisions/DEC-06-duration-and-cuts.md), [DEC-10](../design/decisions/DEC-10-cage-and-phases.md), [DEC-29](../design/decisions/DEC-29-cage-exits.md) |
 
@@ -45,21 +45,22 @@
 
 - **Objective:** deliver a playable loop of about five minutes for course Block 1 ([DEC-30](../design/decisions/DEC-30-block-1-demo-loop.md)): leave the lab by choosing your size. Player intent: experiment with a body that is big and heavy or small and nimble.
 - **The loop:** break the cage by drinking and growing; spit mass to shrink and fetch a fuse through a narrow opening; spit the fuse into the console; load the door's pressure plate, by drinking again or by throwing heavy objects on it; end screen with the time and a replay button.
+- **Progress (2026-12-11):** built and tried in the editor: mass and size, drinking and spitting mass, aspiration, keeping, spitting and throwing objects, the modelled cage and its break. Still to build: narrow opening, fuse, console, pressure plate, exit door, end screen, debug text removal and a packaged build.
 - **Key deliverables (day by day):**
   - 2026-12-11 (Fri): current changes committed by the user, PlayerStart moved into the cage, debug print spam removed, a test package built; C++ mass component with its data asset (12, 24 and 36 cm steps, DEC-12) (T16, T30, T4).
   - 2026-12-12 (Sat): size follows mass: drinking at the trough grows, spitting mass shrinks (DEC-16).
   - 2026-12-13 (Sun): aspiration fixed with a line-of-sight check, a working inventory, spit and throw; kept weight slows the slime (DEC-25) (T5).
-  - 2026-12-14 (Mon): the cage breaks at the large step (Chaos), frame time measured (T32, T12 folded in).
+  - 2026-12-14 (Mon): the cage breaks at the large step (built on 2026-12-11 with pieces thrown by physics, not Chaos fracture); frame time still to measure (T32, T12 folded in).
   - 2026-12-15 (Tue): narrow opening, fuse and console socket.
   - 2026-12-16 (Wed): pressure plate, exit door, end screen and replay; the whole loop is playable from start to end.
   - 2026-12-17 (Thu): one outside tester, fixes, one-page architecture spec, packaged build (T30, T33).
   - 2026-12-18 (Fri): recorded run as fallback, then the presentation (T33).
 - **Not in this demo:** the melt-and-grille exit (T45, built after, not dropped), taste, hunger, defeat and respawn, camera work (T14), data-table reaction rules.
-- **If late:** the Chaos break becomes a scripted opening of the cage, unless the course requires Chaos.
+- **Chaos:** the cage break does not use it. TODO(question): does the course require Chaos in the Block 1 demo?
 - **Definition of Done:**
   - [ ] A packaged build from 2026-12-11 starts (T16).
   - [ ] The automation test of the mass component passes, and the architecture spec is handed to the user (T30).
-  - [ ] Aspiration never takes an object behind a wall, and every absorbed object appears in the inventory.
+  - [x] Aspiration never takes an object behind a wall, and every absorbed object appears in the inventory.
   - [ ] Drinking moves the slime from 24 to 36 cm and breaks the cage; spitting mass shrinks it enough to pass the narrow opening, which refuses a bigger slime.
   - [ ] The console stays off until the fuse is in its socket.
   - [ ] The exit door opens with each of the two plate solutions, and stays closed below the weight.

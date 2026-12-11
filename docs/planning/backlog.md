@@ -1,6 +1,6 @@
 | Task ID | Task Name | Type | Sprint | Priority | Size | Status | Owner | Support Owner | Epic |
 |---|---|---|---|---|---|---|---|---|---|
-| TK-0001 | Le joueur démarre dans la cage, sans texte de debug à l'écran | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | Socle technique cœur MVP |
+| TK-0001 | Le joueur démarre dans la cage, sans texte de debug à l'écran | Dev | Sprint 1 | P0 | XS | En cours | Dev BP/Gameplay | IA | Socle technique cœur MVP |
 | TK-0002 | Le jeu se lance en dehors d'Unreal (premier build Windows d'essai) | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | Socle technique cœur MVP |
 | TK-0003 | Le slime a une masse qui détermine sa taille : petit, normal ou grand (composant C++) | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Socle technique cœur MVP |
 | TK-0004 | Le joueur dispose d'une touche pour aspirer, cracher, lancer et boire | Dev | Sprint 1 | P0 | XS | En cours | Dev BP/Gameplay | IA | Socle technique cœur MVP |
@@ -8,13 +8,16 @@
 | TK-0006 | Le joueur boit à l'abreuvoir pour grossir et recrache de la masse pour rétrécir | Dev | Sprint 1 | P0 | XS | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0007 | Le joueur aspire l'objet visé et le garde dans son ventre, jamais à travers un mur | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0008 | Le joueur recrache ou lance un objet gardé là où il vise | Dev | Sprint 1 | P0 | XS | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
-| TK-0009 | Le slime devenu grand casse la cage et sort (destruction Chaos) | Dev | Sprint 1 | P0 | S | Backlog | Dev BP/Gameplay | IA | Boucle de gameplay |
+| TK-0009 | Le slime devenu grand casse la cage et sort (pièces projetées par la physique) | Dev | Sprint 1 | P0 | S | Terminé | Dev BP/Gameplay | IA | Boucle de gameplay |
 | TK-0010 | Le joueur rétrécit pour récupérer un fusible et le crache dans la console, qui s'allume | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | Game Designer | Boucle de gameplay |
 | TK-0011 | La porte de sortie s'ouvre quand la plaque porte assez de poids | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | Game Designer | Boucle de gameplay |
 | TK-0012 | Le joueur qui sort voit son temps et peut rejouer | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | UI/UX |
 | TK-0013 | Le jury comprend en une page ce qui est en C++ et ce qui est en Blueprint | Dev | Sprint 1 | P0 | XS | Backlog | Dev BP/Gameplay | IA | Socle technique cœur MVP |
 | QA-0001 | Une personne extérieure termine la démo, et ce qui l'a bloquée est corrigé | QA | Sprint 1 | P0 | S | Backlog | Testeur QA | Dev BP/Gameplay | Qualité |
 | QA-0002 | La démo finale est prête pour le jury, avec une vidéo de secours | QA | Sprint 1 | P0 | XS | Backlog | Testeur QA | Dev BP/Gameplay | Qualité |
+| ART-0042 | Le slime a son modèle 3D provisoire (version 2) dans le jeu | Graphic | Sprint 1 | P1 | S | Terminé | Graphiste 3D/Animateur | IA | DA |
+| ART-0043 | Le slime laisse une traînée au sol quand il se déplace | Graphic | Sprint 1 | P2 | XS | Terminé | Graphiste 3D/Animateur | IA | Effets visuels |
+| ART-0044 | Le slime palpite quand il boit ; quand il crache de la masse, il sursaute et lance une goutte qui laisse une flaque | Graphic | Sprint 1 | P1 | XS | Terminé | Graphiste 3D/Animateur | IA | Effets visuels |
 | GD-0001 | On sait comment le slime se déplace, goûte et se reconstruit après une défaite | Design | Sprint 2 | P0 | S | Backlog | Game Designer | IA | Boucle de gameplay |
 | GD-0002 | On sait sur quel PC le jeu doit tourner et avec quelles limites de performance | Design | Sprint 2 | P0 | XS | Backlog | Game Designer | Dev BP/Gameplay | Socle technique cœur MVP |
 | GD-0004 | On sait si le slime peut grossir dans la cage et combien de temps il reste liquide | Design | Sprint 2 | P0 | XS | Backlog | Game Designer | Dev BP/Gameplay | Boucle de gameplay |
@@ -28,9 +31,9 @@
 | GD-0003 | On sait où s'arrête le tutoriel et où le joueur découvre cracher et manger | Design | Sprint 3 | P0 | XS | Backlog | Game Designer | IA | Niveaux |
 | GD-0005 | Un plan avec les dimensions décrit la cage et le laboratoire avant de les construire | Design | Sprint 3 | P1 | S | Backlog | Game Designer | IA | Niveaux |
 | GD-0006 | On sait si la caméra recule d'un coup à chaque taille ou progressivement | Design | Sprint 3 | P1 | XS | Backlog | Game Designer | Dev BP/Gameplay | Caméra |
-| TK-0020 | Le joueur peut descendre de la table et parcourir le laboratoire (volumes simples) | Dev | Sprint 3 | P0 | M | Backlog | Dev BP/Gameplay | Game Designer | Niveaux |
-| ART-0002 | La cage et l'abreuvoir ont leur vrai modèle 3D | Graphic | Sprint 3 | P1 | L | Backlog | Graphiste 3D/Animateur | IA | DA |
-| ART-0003 | La lampe chauffante, le tuyau et la grille ont leur vrai modèle 3D | Graphic | Sprint 3 | P1 | M | Backlog | Graphiste 3D/Animateur | IA | DA |
+| TK-0020 | Le joueur peut descendre de la table et parcourir le laboratoire (volumes simples) | Dev | Sprint 3 | P0 | M | En cours | Dev BP/Gameplay | Game Designer | Niveaux |
+| ART-0002 | La cage et l'abreuvoir ont leur vrai modèle 3D | Graphic | Sprint 3 | P1 | L | Terminé | Graphiste 3D/Animateur | IA | DA |
+| ART-0003 | La lampe chauffante, le tuyau et la grille ont leur vrai modèle 3D | Graphic | Sprint 3 | P1 | M | Terminé | Graphiste 3D/Animateur | IA | DA |
 | TK-0021 | Le joueur se réveille à côté du faisceau et peut sortir par l'une des deux voies | Dev | Sprint 3 | P0 | S | Backlog | Dev BP/Gameplay | Game Designer | Niveaux |
 | TK-0022 | La caméra reste lisible que le slime soit petit, normal ou grand | Dev | Sprint 4 | P1 | S | Backlog | Dev BP/Gameplay | IA | Caméra |
 | TK-0023 | Le joueur vise avec un réticule et voit la trajectoire avant de lancer | Dev | Sprint 4 | P1 | M | Backlog | Dev BP/Gameplay | IA | UI/UX |

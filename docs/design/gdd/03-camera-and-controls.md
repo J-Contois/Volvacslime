@@ -4,7 +4,7 @@
 |---|---|
 | Status | Approved (living document) |
 | Owner | game-designer (the user decides every design choice) |
-| Last updated | 2026-12-09 |
+| Last updated | 2026-12-11 |
 | Source of truth for | GDD section 3: the low gameplay camera, its rules and the controls |
 | Related | [GDD index](../gdd.md), previous: [2. Core gameplay](02-core-gameplay.md), next: [4. Game loops](04-game-loops.md) |
 
@@ -16,4 +16,16 @@ Low and close camera that adapts to the slime's mass (confirmed): the player mus
 - **Aim mode:** a held input moves the camera over the shoulder, for precise aspiration or throws. The reticle and the trajectory appear only in aim mode (decided, [DEC-08](../decisions/DEC-08-interface-elements.md)).
 - **Comfort:** slight camera lag, adjustable impact shake, option to reduce it.
 
-Controls: input actions exist for aspirate, interact, jump, move and look ([repository](../../knowledge/repository-overview.md)). The full scheme (keyboard and mouse, gamepad on PC) is open (G6).
+Controls of the current prototype (keyboard and mouse, to prototype):
+
+| Input | Action |
+|---|---|
+| Mouse | Look |
+| Movement keys | Move |
+| Space | Jump |
+| E | Interact |
+| Left mouse button (hold) | Aspirate an object, or drink when facing water |
+| Right mouse button | Spit a kept object |
+| A | Spit some body mass |
+
+The full scheme, gamepad on PC included, is open (G6).

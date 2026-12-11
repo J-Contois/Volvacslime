@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft |
 | Owner | producer |
-| Last updated | 2026-12-10 |
+| Last updated | 2026-12-11 |
 | Source of truth for | Project risks, their mitigation and owner |
 | Related | [Backlog](tickets.md), [roadmap](roadmap.md) |
 
@@ -33,4 +33,4 @@
 | R19 | The cage breaks after a few seconds of drinking, so the player stumbles out before finding the lamp and pipe | Medium | Medium | Drinking rate in data (T4); playtest question of DEC-29 checked in T17 | game-designer |
 | R20 | Closed: the beam covering the sleeping spot, where the slime wakes and rebuilds, would melt it at every wake-up and rebuild | - | - | Closed on 2026-12-10: the slime wakes and rebuilds beside the beam, not in it ([DEC-29](../design/decisions/DEC-29-cage-exits.md), answer « Oui, à côté ») | game-designer |
 | R21 | The short liquid time limits the layout: the way from the beam through the pipe to the grille must stay within about 190 cm, or the slime cools before it passes | Medium | Medium | Melt time, hold time and liquid speed in data (T45); distances checked in T13 and T27; never stuck (brief rule 49, proposed) | level-designer |
-| R22 | The Block 1 demo is due on 2026-12-18: the DEC-30 loop takes all eight days, weekend included, from a prototype with no C++, no mass or spit, a cage without exit, no recent packaged build and one editor crash of unknown cause | High | High | Day-by-day plan in the [roadmap](roadmap.md); commit and test package on 2026-12-11; whole loop playable by 2026-12-16; fallback: present from the editor with a recorded run, and drop the Chaos break for a scripted opening of the cage | unreal-engineer |
+| R22 | The Block 1 demo is due on 2026-12-18: the DEC-30 loop takes all eight days, weekend included, with the fuse, console, plate, door and end screen still to build on 2026-12-11, no recent packaged build and one editor crash of unknown cause | High | High | Day-by-day plan in the [roadmap](roadmap.md); commit and test package on 2026-12-11; whole loop playable by 2026-12-16; fallback: present from the editor with a recorded run | unreal-engineer |

@@ -5,7 +5,7 @@
 | Status | Decided (for the Block 1 demo of 2026-12-18) |
 | Decided by | user, 2026-12-10 |
 | Owner | game-designer (writes the record; the user decides) |
-| Last updated | 2026-12-10 |
+| Last updated | 2026-12-11 |
 | Related | GDD chapters [4](../gdd/04-game-loops.md), [7](../gdd/07-world-and-levels.md); [roadmap](../../planning/roadmap.md); [DEC-02](DEC-02-size-model.md), [DEC-16](DEC-16-drinking-water.md), [DEC-25](DEC-25-kept-object-weight.md), [DEC-27](DEC-27-progression-keys.md), [DEC-29](DEC-29-cage-exits.md); tickets T31, T32, T33 |
 
 **Summary.** The Block 1 demo is a short level of about five minutes with one goal, leaving the lab, and one tension: a big slime breaks and weighs but is slow, a small one passes narrow openings but cannot actuate anything. Four steps in a row: break the cage, fetch a fuse through a narrow opening, power the console, load the pressure plate of the exit door.
@@ -31,3 +31,4 @@ The user first said of the reduced plan « Ce n'est pas assez, il me faut une vr
 ## Consequences
 - New work for the demo: spitting mass, the narrow opening, a fuse socket on the console, a pressure plate, a door and an end screen.
 - It does not fit without working on 2026-12-12 and 12-13, with almost no margin. If late, the Chaos break is replaced first by a scripted opening of the cage, unless the course requires Chaos.
+- As built (2026-12-11), the cage breaks by throwing its separate pieces with physics, without a Chaos fracture. TODO(question): does the course require Chaos?
