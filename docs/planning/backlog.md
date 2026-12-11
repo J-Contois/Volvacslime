@@ -18,6 +18,7 @@
 | ART-0042 | Le slime a son modèle 3D provisoire (version 2) dans le jeu | Graphic | Sprint 1 | P1 | S | Terminé | Graphiste 3D/Animateur | IA | DA |
 | ART-0043 | Le slime laisse une traînée au sol quand il se déplace | Graphic | Sprint 1 | P2 | XS | Terminé | Graphiste 3D/Animateur | IA | Effets visuels |
 | ART-0044 | Le slime palpite quand il boit ; quand il crache de la masse, il sursaute et lance une goutte qui laisse une flaque | Graphic | Sprint 1 | P1 | XS | Terminé | Graphiste 3D/Animateur | IA | Effets visuels |
+| TK-0071 | Le joueur lance le jeu depuis un menu principal (Jouer, Crédits, Quitter) | Dev | Sprint 1 | P1 | XS | Terminé | Dev BP/Gameplay | IA | UI/UX |
 | GD-0001 | On sait comment le slime se déplace, goûte et se reconstruit après une défaite | Design | Sprint 2 | P0 | S | Backlog | Game Designer | IA | Boucle de gameplay |
 | GD-0002 | On sait sur quel PC le jeu doit tourner et avec quelles limites de performance | Design | Sprint 2 | P0 | XS | Backlog | Game Designer | Dev BP/Gameplay | Socle technique cœur MVP |
 | GD-0004 | On sait si le slime peut grossir dans la cage et combien de temps il reste liquide | Design | Sprint 2 | P0 | XS | Backlog | Game Designer | Dev BP/Gameplay | Boucle de gameplay |

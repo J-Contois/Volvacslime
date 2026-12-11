@@ -29,6 +29,7 @@
 | Spat blob and its puddle | `ASlimeSpitBlob`, `BP_SlimeSpitBlob` | C++ and Blueprint |
 | Trail left on the ground | `BPC_SlimeTrail` | Blueprint |
 | Cage broken by the large slime, with Chaos destruction | `ASlimeBreakableCage`, geometry collections in `Level/Props/Cage/Chaos` | C++ |
+| Main menu (play, credits, quit) in its own level, the start map of the game | `Lvl_MainMenu`, `ASlimeMainMenu`, `USlimeMainMenuWidget`, `USlimeMenuButton`, layouts in `UI/WBP_MainMenu` and `UI/WBP_MenuButton` | C++ and Widget Blueprint |
 
 Controls are listed in [GDD chapter 3](../design/gdd/03-camera-and-controls.md).
 
@@ -38,6 +39,7 @@ Controls are listed in [GDD chapter 3](../design/gdd/03-camera-and-controls.md).
 |---|---|
 | `Slime` | Mass component and its data asset class, drink component, spit blob, mass automation test (`Volvacslime.Slime.MassSteps`) |
 | `Level` | Breakable cage |
+| `UI` | Main menu actor and widget base classes |
 
 The console command `Slime.AddMass <kg>` changes the mass while testing.
 
@@ -54,7 +56,8 @@ The console command `Slime.AddMass <kg>` changes the mass while testing.
 | `Characters/SlimeSpecimen` | Slime prototype meshes and materials; the character uses the V2 model |
 | `Characters/Mannequins` | Epic template assets |
 | `VFX` | Spit blob, puddle and trail materials |
-| `Level` | `Lvl_VolvacslimeMap`, on World Partition ([DEC-11](../design/decisions/DEC-11-world-partition.md)); `Lvl_AssetShowcase` test scene |
+| `UI` | `WBP_MainMenu`; `WBP_MenuButton`, the button every menu entry reuses (its look is edited in this one place); `BP_MenuSlime`, the scenery slime of the menu (mesh, glow and puddle, no gameplay) |
+| `Level` | `Lvl_VolvacslimeMap`, on World Partition ([DEC-11](../design/decisions/DEC-11-world-partition.md)); `Lvl_AssetShowcase` test scene; `Lvl_MainMenu`, the menu with a copy of the part of the lab its camera sees (changes to the lab are not carried over). The menu level uses `BP_MainMenuGameMode` (no pawn, no HUD), has no collision and no sun or sky |
 | `Level/Props/Cage` | Meshes and materials of the cage ([asset sheet](../assets/cage-asset-sheet.md)) |
 | `Level/LevelDesign/Materials` | Greybox materials |
 

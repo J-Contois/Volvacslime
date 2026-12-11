@@ -11,7 +11,7 @@ public class Volvacslime : ModuleRules
 		// Includes are written from the module root, for example "Slime/SlimeMassComponent.h".
 		PublicIncludePaths.Add(ModuleDirectory);
 
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput" });
+		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput", "UMG", "SlateCore" });
 
 		PrivateDependencyModuleNames.AddRange(new string[] { "GeometryCollectionEngine" });
 
