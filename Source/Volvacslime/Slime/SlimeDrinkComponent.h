@@ -84,7 +84,7 @@ protected:
 
 	/** Launch speed of the blob, in cm per second. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Slime|Spit|Blob", meta = (ClampMin = "0"))
-	float BlobSpeed = 150.f;
+	float BlobSpeed = 280.f;
 
 private:
 	/** Applies the drinking pulse and the spitting jolt to the visible body. */

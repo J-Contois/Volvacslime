@@ -8,6 +8,14 @@
 #include "GameFramework/ProjectileMovementComponent.h"
 #include "Kismet/GameplayStatics.h"
 
+namespace
+{
+	/** A surface flatter than this (about 45 degrees) counts as ground. */
+	constexpr float MinGroundNormalZ = 0.7f;
+	/** Speed away from a wall, so that the falling blob does not scrape it. */
+	constexpr float DropSpeed = 20.f;
+}
+
 ASlimeSpitBlob::ASlimeSpitBlob()
 {
 	PrimaryActorTick.bCanEverTick = false;
@@ -45,6 +53,16 @@ void ASlimeSpitBlob::Launch(const FVector& Velocity)
 
 void ASlimeSpitBlob::Splat(const FHitResult& Hit)
 {
+	// A wall or a ceiling does not hold the blob: it drops and leaves its puddle on the ground.
+	if (Hit.ImpactNormal.Z < MinGroundNormalZ)
+	{
+		// The movement component lets go of the actor when it stops, so it is given back.
+		Movement->SetUpdatedComponent(Collision);
+		Movement->Velocity = Hit.ImpactNormal * DropSpeed;
+		Movement->UpdateComponentVelocity();
+		return;
+	}
+
 	if (PuddleMaterial)
 	{
 		const float Radius = PuddleRadius * GetActorScale3D().Z;
