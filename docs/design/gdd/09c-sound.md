@@ -55,6 +55,6 @@ The alarm of E1, the short-circuit bang of E2 and the lock and pedal sounds belo
 - **Labelling:** every placeholder is marked as such in its asset name (marker set by the repository conventions, T11) so that none ships as final by mistake.
 
 ## Outside help for the final sound
-The final sound goes through an external brief (T18): it lives in `docs/planning/`, uses the [external brief template](../../templates/external-brief.md), is labelled owner human and is written by the producer. This GDD gives the content it needs: the sound list above, the tone references of the [bible](../../PROJECT_BIBLE.md) (Little Nightmares and Inside) and of [DEC-05](../decisions/DEC-05-tone.md), and the wordless voice rule of [DEC-15](../decisions/DEC-15-slime-voice.md). The brief itself is not written here.
+The final sound goes through an external brief (T18): it lives in `docs/planning/`, uses the [external brief template](../../agents/templates/external-brief.md), is labelled owner human and is written by the producer. This GDD gives the content it needs: the sound list above, the tone references of the [bible](../../PROJECT_BIBLE.md) (Little Nightmares and Inside) and of [DEC-05](../decisions/DEC-05-tone.md), and the wordless voice rule of [DEC-15](../decisions/DEC-15-slime-voice.md). The brief itself is not written here.
 
 **Block 3 coverage:** the sound list, the placeholder policy and the outside-help brief together cover the sound design requirement of Block 3.

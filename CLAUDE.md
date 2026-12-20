@@ -11,7 +11,7 @@ Read `docs/PROJECT_BIBLE.md` before any work. It holds the phase (pre-production
 
 ## Documentation
 
-Technical documents live in the repository; `docs/README.md` gives the folder of each document type, its owner, its template (`docs/templates/`) and the writing rules. Notion is a copy the user imports by hand from `exports/notion/` (`python Scripts/export_notion.py`): never write to Notion.
+Technical documents live in the repository; `docs/README.md` gives the folder of each document type, its owner, its template (`docs/agents/templates/`); `docs/agents/README.md` has the writing rules. Notion is a copy the user imports by hand from `exports/notion/` (`python Scripts/export_notion.py`): never write to Notion.
 
 ## How we work
 

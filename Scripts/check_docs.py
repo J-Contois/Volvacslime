@@ -1,9 +1,9 @@
-"""Check the project documentation against the writing rules of docs/README.md.
+"""Check the project documentation against the writing rules of docs/agents/README.md.
 
 Usage (from anywhere):  python Scripts/check_docs.py
 Owner: build-engineer. Read-only: it never changes a file. Exit code 0 when every check passes.
 
-Checks every markdown document of docs/ (templates and reference material excluded):
+Checks every markdown document of docs/ (templates, reference material and the course report excluded):
   - title "# <Subject> - <Document type>", header table with Status, Owner and Last updated, a Summary;
   - status value allowed for the document kind;
   - file name in lowercase kebab-case (README.md, PROJECT_BIBLE.md and DEC-NN-<topic>.md excepted);
@@ -18,6 +18,8 @@ import sys
 repo = pathlib.Path(__file__).resolve().parent.parent
 docs = repo / "docs"
 SKIP = {"templates", "reference"}
+# The course report of the user, written in French and kept as submitted.
+SKIP_FILES = {"slime-physics-sandbox-technical-doc.md"}
 # A bare table in French, kept without header so that Notion imports it as a database.
 TABLE_ONLY = docs / "planning" / "backlog.md"
 DOC_STATUS = {"Draft", "In review", "Approved", "Implemented", "Deprecated"}
@@ -42,7 +44,7 @@ def field(lines, name):
 
 def documents():
     for path in sorted(docs.rglob("*.md")):
-        if not SKIP & set(path.relative_to(docs).parts[:-1]) and path != TABLE_ONLY:
+        if not SKIP & set(path.relative_to(docs).parts[:-1]) and path != TABLE_ONLY and path.name not in SKIP_FILES:
             yield path
 
 

@@ -64,7 +64,7 @@ Any idea that serves none of the pillars is rejected or parked.
 
 ## Documentation
 
-- The repository is the source of truth; the map, ownership and writing rules are in the [documentation index](README.md).
+- The repository is the source of truth; the map and ownership are in the [documentation index](README.md) and the writing rules in [agents/README.md](agents/README.md).
 - The current design of the whole game is the living [GDD](design/gdd.md), kept up to date by the game-designer with every decision; the original GDD stays in `docs/reference/`.
 - Notion is a copy the user imports by hand from `exports/notion/`, built by `Scripts/export_notion.py`. Agents never write to Notion (user, 2026-11-12; closes Q9).
 - Everything in the repository is in English, except the user material in `docs/reference/` (user, 2026-11-12).
@@ -76,7 +76,7 @@ Any idea that serves none of the pillars is rejected or parked.
 - Prefixes to add: `M_` and `MI_` materials, `SM_` static meshes, `T_` textures, `WBP_` widgets, `ABP_` animation Blueprints, `DT_` data tables, `DA_` data assets.
 - Folders by function: `Components`, `Interfaces`, `Blueprints/<Category>`, `Level`. Folders owned by other studio roles (Maps, Materials, VFX): rename `Level` or map it to `Maps`? TODO(question).
 - Commits: `type(scope): subject`, as in the history. Branches: the studio suggests `feature/<issue>-<slug>`; the current branch `feature-chaosBuilding` differs. TODO(question).
-- Modeling: before any model, the artist proposes a single block or a modular model (reusable parts assembled to build the whole, such as floor tiles), with figures, and the user decides each time. Format: the [asset sheet template](templates/asset-sheet.md).
+- Modeling: before any model, the artist proposes a single block or a modular model (reusable parts assembled to build the whole, such as floor tiles), with figures, and the user decides each time. Format: the [asset sheet template](agents/templates/asset-sheet.md).
 - The repository state is described in [the repository page](knowledge/repository-overview.md).
 
 ## Open questions

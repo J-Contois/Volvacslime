@@ -44,4 +44,4 @@
 
 ## How to add a decision
 
-Copy [the template](../../templates/decision-record.md) to `DEC-NN-<topic>.md` with the next free number, add a row above, and link the decision from the documents it affects. Only the user moves a decision to Decided.
+Copy [the template](../../agents/templates/decision-record.md) to `DEC-NN-<topic>.md` with the next free number, add a row above, and link the decision from the documents it affects. Only the user moves a decision to Decided.
