@@ -1,0 +1,1 @@
+- [Blender MCP quirks](blender-mcp-quirks.md) - guard limits, wireframe render trick, look arguments, alpha pitfalls

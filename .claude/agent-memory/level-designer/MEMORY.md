@@ -1,0 +1,5 @@
+- UE python: `unreal.Color(r,g,b,a)` positional order is wrong (R and B swap); use keywords `Color(r=..,g=..,b=..)`. `set_text_render_color` needs `Color`, not `LinearColor`.
+- `ue_save_all` can be refused by the auto-mode classifier; save only your packages with `EditorLoadingAndSavingUtils.save_packages(dirty_map + dirty_content, False)` after checking the dirty list.
+- Screenshots: EngineWire `control_editor.screenshot` (params filename, location, rotation, waitForShaders) saves to `Saved/Screenshots/`; use `configure_viewport` setting=game_view enabled=true to hide editor icons. Yaw 180 camera looks -X and screen-right is -Y.
+- Text render actors: default text reads correctly from +X (right = -Y); floor labels use pitch 90.
+- The showcase level doc is `docs/levels/asset-showcase.md`; the Level versus Maps folder question is still open in the bible.

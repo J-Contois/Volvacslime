@@ -1,0 +1,7 @@
+{
+  "phase": "pre-production",
+  "add": [
+    "narrative-designer"
+  ],
+  "remove": []
+}

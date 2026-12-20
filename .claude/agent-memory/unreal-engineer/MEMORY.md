@@ -1,0 +1,1 @@
+- [Editor tool quirks](editor_tool_quirks.md) — working screenshot tool, FOV/game_view, level layout facts, actor listing pitfalls
